@@ -184,18 +184,32 @@
       "source": "https://www.last.fm/music/Elf+Traps/Elf+Traps"
     },
     {
+      "title": "Points of Light",
+      "artist": "Christian McBride & Ursa Major",
+      "date": "2026-11-25",
+      "tracks": 11,
+      "source": "https://www.last.fm/music/Christian+McBride+%26+Ursa+Major/Points+of+Light"
+    },
+    {
       "title": "Reflections - EP",
       "artist": "Charles Overton",
       "date": "2026-11-25",
-      "tracks": 5,
+      "tracks": 8,
       "source": "https://www.last.fm/music/Charles+Overton/Reflections+-+EP"
     },
     {
       "title": "The Midnight Hour: Lost Tapes JID028",
       "artist": "Adrian Younge & Ali Shaheed Muhammad",
       "date": "2026-11-25",
-      "tracks": 8,
+      "tracks": 12,
       "source": "https://www.last.fm/music/Adrian+Younge+%26+Ali+Shaheed+Muhammad/The+Midnight+Hour%3A+Lost+Tapes+JID028"
+    },
+    {
+      "title": "All the Beauties and Disasters",
+      "artist": "Exhaust, Camila Nebbia, Kit Downes & Andrew Lisle",
+      "date": "2026-11-28",
+      "tracks": 6,
+      "source": "https://www.last.fm/music/Exhaust%2C+Camila+Nebbia%2C+Kit+Downes+%26+Andrew+Lisle/All+the+Beauties+and+Disasters"
     }
   ],
   "films": [
@@ -326,6 +340,11 @@
     {
       "title": "contributions du 2026-11-26",
       "date": "2026-11-26",
+      "count": 1
+    },
+    {
+      "title": "contributions du 2026-11-28",
+      "date": "2026-11-28",
       "count": 1
     }
   ],
