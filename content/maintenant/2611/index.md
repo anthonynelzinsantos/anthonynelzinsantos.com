@@ -49,3 +49,4 @@ photos:
 - j’ai compris pourquoi les vendeurs de couteaux japonais glissaient des pansements dans leurs colis
 - j’ai gouté un café provenant de la région du [lac Tanganyika](https://fr.wikipedia.org/wiki/Lac_Tanganyika) en Zambie. Une nouvelle fois, la torréfaction de [Méo](https://www.meo.fr/produit/zambie-lac-tanganyica-grains-250g/) prévient toute subtilité, mais j’ai tout de même réussi à dégager une certaine acidité fruitée, quelque part entre la cerise cueillie trop tôt et la quetsche
 - j’ai vu Tigran Hamasyan accompagné par Yessaï Karapetian, Marc Karapetian et Arman Mnatsakanyan en concert à l’auditorium de Lyon
+- j’ai eu l’immense plaisir d’animer une édition de l’[IndieWeb Carnival](https://indieweb.org/IndieWeb_Carnival) autour du quiz [*Where you at?*](https://z1nz0l1n.com/26w44/)
