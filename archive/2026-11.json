@@ -208,8 +208,29 @@
       "title": "All the Beauties and Disasters",
       "artist": "Exhaust, Camila Nebbia, Kit Downes & Andrew Lisle",
       "date": "2026-11-28",
-      "tracks": 8,
+      "tracks": 12,
       "source": "https://www.last.fm/music/Exhaust%2C+Camila+Nebbia%2C+Kit+Downes+%26+Andrew+Lisle/All+the+Beauties+and+Disasters"
+    },
+    {
+      "title": "A Very Vulfy Christmas",
+      "artist": "Woody Goss",
+      "date": "2026-11-30",
+      "tracks": 8,
+      "source": "https://www.last.fm/music/Woody+Goss/A+Very+Vulfy+Christmas"
+    },
+    {
+      "title": "Christmas Vibes (Deluxe Edition)",
+      "artist": "Warren Wolf",
+      "date": "2026-11-30",
+      "tracks": 10,
+      "source": "https://www.last.fm/music/Warren+Wolf/Christmas+Vibes+(Deluxe+Edition)"
+    },
+    {
+      "title": "Never Too Soon",
+      "artist": "Joyce Moreno",
+      "date": "2026-11-30",
+      "tracks": 5,
+      "source": "https://www.last.fm/music/Joyce+Moreno/Never+Too+Soon"
     }
   ],
   "films": [
@@ -351,6 +372,11 @@
       "title": "contributions du 2026-11-29",
       "date": "2026-11-29",
       "count": 1
+    },
+    {
+      "title": "contributions du 2026-11-30",
+      "date": "2026-11-30",
+      "count": 2
     }
   ],
   "dispatches": [
@@ -425,6 +451,11 @@
       "title": "Jancarthier Voyages (Lyon)",
       "date": "2026-11-26",
       "source": "https://archityp.es/jancarthier-voyages-lyon/"
+    },
+    {
+      "title": "Cave de la cité (Meximieux)",
+      "date": "2026-11-29",
+      "source": "https://archityp.es/cave-de-la-cite-meximieux/"
     }
   ],
   "episodes": [],
