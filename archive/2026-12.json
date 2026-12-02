@@ -1,0 +1,38 @@
+{
+  "books": [],
+  "albums": [
+    {
+      "title": "Christmas Vibes (Deluxe Edition)",
+      "artist": "Warren Wolf",
+      "date": "2026-12-01",
+      "tracks": 5,
+      "source": "https://www.last.fm/music/Warren+Wolf/Christmas+Vibes+(Deluxe+Edition)"
+    },
+    {
+      "title": "Never Too Soon",
+      "artist": "Joyce Moreno",
+      "date": "2026-12-01",
+      "tracks": 5,
+      "source": "https://www.last.fm/music/Joyce+Moreno/Never+Too+Soon"
+    },
+    {
+      "title": "REQUESTS",
+      "artist": "Tsuyoshi Yamamoto Trio",
+      "date": "2026-12-01",
+      "tracks": 14,
+      "source": "https://www.last.fm/music/Tsuyoshi+Yamamoto+Trio/REQUESTS"
+    }
+  ],
+  "films": [],
+  "shows": [],
+  "contributions": [
+    {
+      "title": "contributions du 2026-12-01",
+      "date": "2026-12-01",
+      "count": 1
+    }
+  ],
+  "dispatches": [],
+  "architypes": [],
+  "episodes": []
+}
