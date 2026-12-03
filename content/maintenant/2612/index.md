@@ -12,3 +12,4 @@ tally: {"albums":3,"contributions":1}
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
 <!-- archive:fin -->
+- j’ai vu le quatuor à cordes nᵒ 1 et les cinq pièces pour quatuor à cordes d’Erwin Schulhoff, le quatuor à cordes nᵒ 3 de Viktor Ullmann, le thème et les variations pour quatuor à cordes de Hans Krása, ainsi que le quatuor à cordes nᵒ 2 « Lettres intimes » de Leoš Janáček interprétés (et commentés !) par le quatuor Bennewitz à la [salle Molière](https://fr.wikipedia.org/wiki/Salle_Moli%C3%A8re)
