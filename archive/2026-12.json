@@ -12,21 +12,28 @@
       "title": "Never Too Soon",
       "artist": "Joyce Moreno",
       "date": "2026-12-01",
-      "tracks": 5,
+      "tracks": 6,
       "source": "https://www.last.fm/music/Joyce+Moreno/Never+Too+Soon"
+    },
+    {
+      "title": "Off The Record",
+      "artist": "Makaya McCraven",
+      "date": "2026-12-01",
+      "tracks": 3,
+      "source": "https://www.last.fm/music/Makaya+McCraven/Off+The+Record"
     },
     {
       "title": "REQUESTS",
       "artist": "Tsuyoshi Yamamoto Trio",
       "date": "2026-12-01",
-      "tracks": 15,
+      "tracks": 23,
       "source": "https://www.last.fm/music/Tsuyoshi+Yamamoto+Trio/REQUESTS"
     },
     {
       "title": "Off The Record",
       "artist": "Makaya McCraven",
       "date": "2026-12-02",
-      "tracks": 9,
+      "tracks": 15,
       "source": "https://www.last.fm/music/Makaya+McCraven/Off+The+Record"
     },
     {
@@ -47,7 +54,7 @@
       "title": "Off The Record",
       "artist": "Makaya McCraven",
       "date": "2026-12-03",
-      "tracks": 10,
+      "tracks": 11,
       "source": "https://www.last.fm/music/Makaya+McCraven/Off+The+Record"
     }
   ],
@@ -66,6 +73,12 @@
     }
   ],
   "dispatches": [],
-  "architypes": [],
+  "architypes": [
+    {
+      "title": "Pier'Gilles Coiffeurs (Strasbourg)",
+      "date": "2026-12-02",
+      "source": "https://archityp.es/piergilles-coiffeurs-strasbourg/"
+    }
+  ],
   "episodes": []
 }
