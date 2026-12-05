@@ -5,13 +5,14 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":8,"contributions":2,"architypes":1}
+tally: {"albums":8,"séries":1,"contributions":27,"architypes":2}
 ---
 
 <!-- archive:début -->
 - [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et quatre autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
-- j’ai fait deux contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-- j’ai publié un architype sur [_Architypes_](https://archityp.es/)
+- [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _How to Get to Heaven from Belfast_
+- j’ai fait vingt-sept contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié deux architypes sur [_Architypes_](https://archityp.es/)
 <!-- archive:fin -->
 - j’ai vu le quatuor à cordes nᵒ 1 et les cinq pièces pour quatuor à cordes d’Erwin Schulhoff, le quatuor à cordes nᵒ 3 de Viktor Ullmann, le thème et les variations pour quatuor à cordes de Hans Krása, ainsi que le quatuor à cordes nᵒ 2 « Lettres intimes » de Leoš Janáček interprétés (et commentés !) par le quatuor Bennewitz à la [salle Molière](https://fr.wikipedia.org/wiki/Salle_Moli%C3%A8re)

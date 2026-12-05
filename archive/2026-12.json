@@ -59,7 +59,15 @@
     }
   ],
   "films": [],
-  "shows": [],
+  "shows": [
+    {
+      "title": "How to Get to Heaven from Belfast",
+      "season": 1,
+      "date": "2026-12-05",
+      "rating": 10,
+      "showId": 233079
+    }
+  ],
   "contributions": [
     {
       "title": "contributions du 2026-12-01",
@@ -70,6 +78,11 @@
       "title": "contributions du 2026-12-03",
       "date": "2026-12-03",
       "count": 1
+    },
+    {
+      "title": "contributions du 2026-12-05",
+      "date": "2026-12-05",
+      "count": 25
     }
   ],
   "dispatches": [],
@@ -78,6 +91,11 @@
       "title": "Pier'Gilles Coiffeurs (Strasbourg)",
       "date": "2026-12-02",
       "source": "https://archityp.es/piergilles-coiffeurs-strasbourg/"
+    },
+    {
+      "title": "Chemiserie Renzo (Strasbourg)",
+      "date": "2026-12-05",
+      "source": "https://archityp.es/chemiserie-renzo-strasbourg/"
     }
   ],
   "episodes": []

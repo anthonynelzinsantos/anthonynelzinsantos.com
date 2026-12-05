@@ -5,7 +5,7 @@ monthName: "mai"
 year: 2026
 date: "2026-05-01T12:00:00.000Z"
 month: "2026-05"
-tally: {"livres":2,"albums":41,"films":3,"séries":2,"contributions":36,"dispatches":5,"épisodes":1,"villes":1}
+tally: {"livres":2,"albums":41,"films":3,"séries":2,"contributions":52,"dispatches":5,"épisodes":1,"villes":1}
 aliases: ["/maintenant/mai-2026/","/now/mai-2026/"]
 photos:
   "2605-1.jpg": "Parce que pourquoi pas."
@@ -23,7 +23,7 @@ photos:
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Les Musiciens_ de Grégory Magne, _Wicked: For Good_ de Jon M. Chu et _The Phoenician Scheme_ de Wes Anderson
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 7 de _Bones_
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 1 à 5 de _30 Rock_
-- j’ai fait trente-six contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai fait cinquante-deux contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié cinq _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 <!-- archive:fin -->
