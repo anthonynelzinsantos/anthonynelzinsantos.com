@@ -6,6 +6,8 @@ year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
 tally: {"albums":8,"séries":1,"contributions":27,"architypes":2}
+photos:
+  "2612-1.jpg": "Avant, avant, Lion le melhor !"
 ---
 
 <!-- archive:début -->
