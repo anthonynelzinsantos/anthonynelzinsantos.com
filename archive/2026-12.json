@@ -77,15 +77,26 @@
     {
       "title": "contributions du 2026-12-03",
       "date": "2026-12-03",
-      "count": 1
+      "count": 2
     },
     {
       "title": "contributions du 2026-12-05",
       "date": "2026-12-05",
       "count": 25
+    },
+    {
+      "title": "contributions du 2026-12-06",
+      "date": "2026-12-06",
+      "count": 5
     }
   ],
-  "dispatches": [],
+  "dispatches": [
+    {
+      "title": "Where you at? The recap edition",
+      "date": "2026-12-06",
+      "source": "https://z1nz0l1n.com/26w49/"
+    }
+  ],
   "architypes": [
     {
       "title": "Pier'Gilles Coiffeurs (Strasbourg)",
