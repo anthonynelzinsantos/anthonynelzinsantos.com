@@ -5,13 +5,13 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":8,"séries":1,"contributions":33,"dispatches":1,"architypes":2,"concerts":2}
+tally: {"albums":10,"séries":1,"contributions":33,"dispatches":1,"architypes":2,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
 ---
 
 <!-- archive:début -->
-- [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et quatre autres albums
+- [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et six autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _How to Get to Heaven from Belfast_
 - j’ai fait trente-trois contributions sur [GitHub](https://github.com/anthonynelzinsantos)
