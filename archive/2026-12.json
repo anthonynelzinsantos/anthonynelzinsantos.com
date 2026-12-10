@@ -40,21 +40,21 @@
       "title": "Ananta: Spirit Of Coltrane",
       "artist": "Miguel Atwood-Ferguson",
       "date": "2026-12-03",
-      "tracks": 8,
+      "tracks": 13,
       "source": "https://www.last.fm/music/Miguel+Atwood-Ferguson/Ananta%3A+Spirit+Of+Coltrane"
     },
     {
       "title": "eine winterreise",
       "artist": "Michael Wollny",
       "date": "2026-12-03",
-      "tracks": 14,
+      "tracks": 20,
       "source": "https://www.last.fm/music/Michael+Wollny/eine+winterreise"
     },
     {
       "title": "Off The Record",
       "artist": "Makaya McCraven",
       "date": "2026-12-03",
-      "tracks": 11,
+      "tracks": 15,
       "source": "https://www.last.fm/music/Makaya+McCraven/Off+The+Record"
     },
     {
@@ -121,6 +121,11 @@
       "title": "Chemiserie Renzo (Strasbourg)",
       "date": "2026-12-05",
       "source": "https://archityp.es/chemiserie-renzo-strasbourg/"
+    },
+    {
+      "title": "Pâtisserie Riss (Strasbourg)",
+      "date": "2026-12-08",
+      "source": "https://archityp.es/patisserie-riss-strasbourg/"
     }
   ],
   "episodes": []
