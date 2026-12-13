@@ -61,15 +61,22 @@
       "title": "Now, Not Yet",
       "artist": "Musina",
       "date": "2026-12-08",
-      "tracks": 6,
+      "tracks": 8,
       "source": "https://www.last.fm/music/Musina/Now%2C+Not+Yet"
     },
     {
       "title": "Songs For Sinners",
       "artist": "Moses Boyd",
       "date": "2026-12-08",
-      "tracks": 12,
+      "tracks": 18,
       "source": "https://www.last.fm/music/Moses+Boyd/Songs+For+Sinners"
+    },
+    {
+      "title": "Trappings of Sleep",
+      "artist": "Qasim Naqvi, Caroline Davis & Grey McMurray",
+      "date": "2026-12-12",
+      "tracks": 8,
+      "source": "https://www.last.fm/music/Qasim+Naqvi%2C+Caroline+Davis+%26+Grey+McMurray/Trappings+of+Sleep"
     }
   ],
   "films": [],
@@ -80,6 +87,13 @@
       "date": "2026-12-05",
       "rating": 10,
       "showId": 233079
+    },
+    {
+      "title": "Dang!",
+      "season": 1,
+      "date": "2026-12-11",
+      "rating": 8,
+      "showId": 314478
     }
   ],
   "contributions": [
@@ -102,6 +116,11 @@
       "title": "contributions du 2026-12-06",
       "date": "2026-12-06",
       "count": 5
+    },
+    {
+      "title": "contributions du 2026-12-12",
+      "date": "2026-12-12",
+      "count": 10
     }
   ],
   "dispatches": [
@@ -126,7 +145,18 @@
       "title": "Pâtisserie Riss (Strasbourg)",
       "date": "2026-12-08",
       "source": "https://archityp.es/patisserie-riss-strasbourg/"
+    },
+    {
+      "title": "Passage assurances alsaciennes (Strasbourg)",
+      "date": "2026-12-11",
+      "source": "https://archityp.es/passage-assurances-alsaciennes-strasbourg/"
     }
   ],
-  "episodes": []
+  "episodes": [
+    {
+      "title": "#88 — Imagination augmentée",
+      "date": "2026-12-12",
+      "source": "https://abatonsrompus.fr/88/"
+    }
+  ]
 }
