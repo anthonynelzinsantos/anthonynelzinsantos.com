@@ -8,6 +8,8 @@ month: "2026-12"
 tally: {"albums":17,"séries":2,"contributions":51,"dispatches":1,"architypes":4,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
+  "2612-2.jpg": "Ce n’est pas un accident, c’est un « technicentre »."
+  "2612-3.jpg": "Des oreilles pour <s>Jake</s> les *drip bags*."
 ---
 
 <!-- archive:début -->
@@ -21,3 +23,5 @@ photos:
 <!-- archive:fin -->
 - j’ai vu le quatuor à cordes nᵒ 1 et les cinq pièces pour quatuor à cordes d’Erwin Schulhoff, le quatuor à cordes nᵒ 3 de Viktor Ullmann, le thème et les variations pour quatuor à cordes de Hans Krása, ainsi que le quatuor à cordes nᵒ 2 « Lettres intimes » de Leoš Janáček interprétés (et commentés !) par le quatuor Bennewitz à la [salle Molière](https://fr.wikipedia.org/wiki/Salle_Moli%C3%A8re)
 - j’ai vu *Le Messie, HWV 56* de Georg Friedrich Händel interprété par Lucy Crowe, Adèle Charvet, Lunga Eric Hallam et Ashley Riches accompagnés (comme toujours avec fougue et verve) par Le concert d’Astrée/Emmanuelle Haïm à l’auditorium de Lyon
+- j’ai enfin rencontré l’ensemble de mes collègues en chair et en os
+- j’ai découvert que l’Instant Pot faisait une merveilleuse yaourtière
