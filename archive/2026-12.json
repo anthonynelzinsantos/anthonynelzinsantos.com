@@ -75,36 +75,50 @@
       "title": "Trappings of Sleep",
       "artist": "Qasim Naqvi, Caroline Davis & Grey McMurray",
       "date": "2026-12-12",
-      "tracks": 8,
+      "tracks": 13,
       "source": "https://www.last.fm/music/Qasim+Naqvi%2C+Caroline+Davis+%26+Grey+McMurray/Trappings+of+Sleep"
     },
     {
       "title": "A Charlie Brown Christmas (Remastered 2026)",
       "artist": "Vince Guaraldi Trio",
       "date": "2026-12-13",
-      "tracks": 11,
+      "tracks": 18,
       "source": "https://www.last.fm/music/Vince+Guaraldi+Trio/A+Charlie+Brown+Christmas+(Remastered+2026)"
     },
     {
       "title": "Continuum II",
       "artist": "Víkingur Ólafsson",
       "date": "2026-12-13",
-      "tracks": 16,
+      "tracks": 22,
       "source": "https://www.last.fm/music/V%C3%ADkingur+%C3%93lafsson/Continuum+II"
+    },
+    {
+      "title": "Continuum II",
+      "artist": "Víkingur Ólafsson, Siggi String Quartet & Xun Yang",
+      "date": "2026-12-13",
+      "tracks": 4,
+      "source": "https://www.last.fm/music/V%C3%ADkingur+%C3%93lafsson%2C+Siggi+String+Quartet+%26+Xun+Yang/Continuum+II"
     },
     {
       "title": "Roma (Live)",
       "artist": "Keith Jarrett",
       "date": "2026-12-13",
-      "tracks": 12,
+      "tracks": 16,
       "source": "https://www.last.fm/music/Keith+Jarrett/Roma+(Live)"
     },
     {
       "title": "The Same River",
       "artist": "Steven Feifke",
       "date": "2026-12-13",
-      "tracks": 9,
+      "tracks": 13,
       "source": "https://www.last.fm/music/Steven+Feifke/The+Same+River"
+    },
+    {
+      "title": "Tea for three (feat. Gadi Lehavi & Ben Tiberio)",
+      "artist": "Ari Hoenig",
+      "date": "2026-12-15",
+      "tracks": 3,
+      "source": "https://www.last.fm/music/Ari+Hoenig/Tea+for+three+(feat.+Gadi+Lehavi+%26+Ben+Tiberio)"
     }
   ],
   "films": [],
