@@ -389,6 +389,21 @@
       "showId": 1911
     },
     {
+      "title": "The Big Bang Theory",
+      "season": 11,
+      "date": "2026-05-04",
+      "rating": 4,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 12,
+      "date": "2026-05-06",
+      "rating": 4,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
       "title": "30 Rock",
       "season": 1,
       "date": "2026-05-08",

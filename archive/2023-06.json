@@ -507,5 +507,20 @@
       "source": "https://abatonsrompus.fr/67/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Drops of God",
+      "season": 1,
+      "date": "2023-06-11",
+      "rating": 8,
+      "showId": 218961
+    },
+    {
+      "title": "The White Lotus",
+      "season": 2,
+      "date": "2023-06-12",
+      "rating": 4,
+      "showId": 111803
+    }
+  ]
 }

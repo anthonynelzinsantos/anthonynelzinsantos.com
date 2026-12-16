@@ -292,5 +292,20 @@
     }
   ],
   "episodes": [],
-  "shows": []
+  "shows": [
+    {
+      "title": "Poker Face",
+      "season": 2,
+      "date": "2025-10-14",
+      "rating": 8,
+      "showId": 120998
+    },
+    {
+      "title": "Slow Horses",
+      "season": 5,
+      "date": "2025-10-29",
+      "rating": 6,
+      "showId": 95480
+    }
+  ]
 }

@@ -513,7 +513,17 @@
     }
   ],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "date": "2023-03-12",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/everything-everywhere-all-at-once/",
+      "director": "Daniel Scheinert, Daniel Kwan",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [
@@ -579,5 +589,13 @@
     }
   ],
   "episodes": [],
-  "shows": []
+  "shows": [
+    {
+      "title": "Shrinking",
+      "season": 1,
+      "date": "2023-03-23",
+      "rating": 8,
+      "showId": 136311
+    }
+  ]
 }

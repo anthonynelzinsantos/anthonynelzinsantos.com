@@ -230,6 +230,13 @@
       "showId": 66573
     },
     {
+      "title": "Side Quest",
+      "season": 1,
+      "date": "2025-12-11",
+      "rating": 6,
+      "showId": 216412
+    },
+    {
       "title": "The Good Place",
       "season": 3,
       "date": "2025-12-11",
@@ -258,6 +265,13 @@
       "date": "2025-12-21",
       "rating": 8,
       "showId": 97645
+    },
+    {
+      "title": "Pluribus",
+      "season": 1,
+      "date": "2025-12-28",
+      "rating": 10,
+      "showId": 225171
     },
     {
       "title": "Solar Opposites",

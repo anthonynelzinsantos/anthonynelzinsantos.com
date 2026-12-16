@@ -1,7 +1,35 @@
 {
   "albums": [],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Madly in Life",
+      "year": 2020,
+      "date": "2022-07-09",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/madly-in-life/",
+      "director": "Raphaël Balboni, Ann Sirot",
+      "originalTitle": "Une vie démente"
+    },
+    {
+      "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
+      "year": 2021,
+      "date": "2022-07-09",
+      "rating": 5,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-french-dispatch-of-the-liberty-kansas/",
+      "director": "Wes Anderson",
+      "originalTitle": null
+    },
+    {
+      "title": "Sauvage",
+      "year": 2022,
+      "date": "2022-07-24",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/sauvage-2022/",
+      "director": "Nicolas Devienne",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [

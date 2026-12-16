@@ -688,7 +688,35 @@
     }
   ],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "The Duke",
+      "year": 2020,
+      "date": "2023-02-11",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-duke-2020/",
+      "director": "Roger Michell",
+      "originalTitle": null
+    },
+    {
+      "title": "Cycling with Molière",
+      "year": 2013,
+      "date": "2023-02-12",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/cycling-with-moliere/",
+      "director": "Philippe Le Guay",
+      "originalTitle": "Alceste à bicyclette"
+    },
+    {
+      "title": "Minions: The Rise of Gru",
+      "year": 2022,
+      "date": "2023-02-15",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/minions-the-rise-of-gru/",
+      "director": "Kyle Balda",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [

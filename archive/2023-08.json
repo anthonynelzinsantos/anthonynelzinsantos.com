@@ -438,6 +438,15 @@
   "books": [],
   "films": [
     {
+      "title": "A Man Called Otto",
+      "year": 2022,
+      "date": "2023-08-05",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/a-man-called-otto/",
+      "director": "Marc Forster",
+      "originalTitle": null
+    },
+    {
       "title": "Barbie",
       "year": 2023,
       "rating": 3,
@@ -513,5 +522,13 @@
       "source": "https://abatonsrompus.fr/68/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "The White Lotus",
+      "season": 1,
+      "date": "2023-08-15",
+      "rating": 8,
+      "showId": 111803
+    }
+  ]
 }

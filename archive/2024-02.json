@@ -432,6 +432,24 @@
       "date": "2024-02-03",
       "director": "Fernando Trueba, Javier Mariscal",
       "originalTitle": null
+    },
+    {
+      "title": "Four Weddings and a Funeral",
+      "year": 1994,
+      "date": "2024-02-04",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/four-weddings-and-a-funeral/",
+      "director": "Mike Newell",
+      "originalTitle": null
+    },
+    {
+      "title": "A Brighter Tomorrow",
+      "year": 2023,
+      "date": "2024-02-10",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/a-brighter-tomorrow-2023/",
+      "director": "Nanni Moretti",
+      "originalTitle": "Il sol dell'avvenire"
     }
   ],
   "dispatches": [],
@@ -484,5 +502,13 @@
     }
   ],
   "episodes": [],
-  "shows": []
+  "shows": [
+    {
+      "title": "Based on a True Story",
+      "season": 1,
+      "date": "2024-02-06",
+      "rating": 6,
+      "showId": 197373
+    }
+  ]
 }

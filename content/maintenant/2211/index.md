@@ -5,11 +5,12 @@ monthName: "novembre"
 year: 2022
 date: "2022-11-01T12:00:00.000Z"
 month: "2022-11"
-tally: {"contributions":37,"épisodes":2}
+tally: {"films":2,"contributions":37,"épisodes":2}
 aliases: ["/maintenant/novembre-2022/"]
 ---
 
 <!-- archive:début -->
+- [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Maigret_ de Patrice Leconte et _The King's Man_ de Matthew Vaughn
 - j’ai fait trente-sept contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré deux épisodes de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 <!-- archive:fin -->

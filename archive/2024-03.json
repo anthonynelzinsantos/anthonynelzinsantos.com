@@ -487,6 +487,24 @@
   "books": [],
   "films": [
     {
+      "title": "Anatomy of a Fall",
+      "year": 2023,
+      "date": "2024-03-10",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/anatomy-of-a-fall/",
+      "director": "Justine Triet",
+      "originalTitle": "Anatomie d'une chute"
+    },
+    {
+      "title": "A Haunting in Venice",
+      "year": 2023,
+      "date": "2024-03-16",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/a-haunting-in-venice/",
+      "director": "Kenneth Branagh",
+      "originalTitle": null
+    },
+    {
       "title": "Wicked Little Letters",
       "year": 2023,
       "date": "2024-03-17",

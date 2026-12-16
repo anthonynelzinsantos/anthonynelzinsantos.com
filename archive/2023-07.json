@@ -158,12 +158,39 @@
   "books": [],
   "films": [
     {
+      "title": "Coup de théâtre",
+      "year": 2023,
+      "date": "2023-07-01",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/coup-de-theatre/",
+      "director": "Antonin Niclass",
+      "originalTitle": null
+    },
+    {
       "title": "Asteroid City",
       "year": 2023,
       "rating": 3,
       "source": "https://boxd.it/8BRYsR",
       "date": "2023-07-07",
       "director": "Wes Anderson",
+      "originalTitle": null
+    },
+    {
+      "title": "Corazonada",
+      "year": 2022,
+      "date": "2023-07-09",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/corazonada-2022/",
+      "director": "José Manuel Cravioto",
+      "originalTitle": null
+    },
+    {
+      "title": "The Unbearable Weight of Massive Talent",
+      "year": 2022,
+      "date": "2023-07-14",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-unbearable-weight-of-massive-talent/",
+      "director": "Tom Gormican",
       "originalTitle": null
     }
   ],

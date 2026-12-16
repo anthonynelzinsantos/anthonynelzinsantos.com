@@ -313,6 +313,45 @@
       "showId": 1911
     },
     {
+      "title": "The Big Bang Theory",
+      "season": 7,
+      "date": "2026-03-01",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 8,
+      "date": "2026-03-07",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "Drops of God",
+      "season": 2,
+      "date": "2026-03-08",
+      "rating": 6,
+      "showId": 218961
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 9,
+      "date": "2026-03-09",
+      "rating": 6,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 10,
+      "date": "2026-03-14",
+      "rating": 6,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
       "title": "Bones",
       "season": 4,
       "date": "2026-03-23",

@@ -374,7 +374,44 @@
       "format": "paperback"
     }
   ],
-  "films": [],
+  "films": [
+    {
+      "title": "Elemental",
+      "year": 2023,
+      "date": "2024-01-06",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/elemental-2023/",
+      "director": "Peter Sohn",
+      "originalTitle": null
+    },
+    {
+      "title": "Indiana Jones and the Dial of Destiny",
+      "year": 2023,
+      "date": "2024-01-06",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/indiana-jones-and-the-dial-of-destiny/",
+      "director": "James Mangold",
+      "originalTitle": null
+    },
+    {
+      "title": "Love Life",
+      "year": 2022,
+      "date": "2024-01-13",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/love-life-2022/",
+      "director": "Koji Fukada",
+      "originalTitle": null
+    },
+    {
+      "title": "Role Play",
+      "year": 2023,
+      "date": "2024-01-13",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/role-play-2023/",
+      "director": "Thomas Vincent",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [

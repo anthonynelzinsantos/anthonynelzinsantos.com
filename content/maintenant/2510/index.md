@@ -5,7 +5,7 @@ monthName: "octobre"
 year: 2025
 date: "2025-10-01T12:00:00.000Z"
 month: "2025-10"
-tally: {"livres":5,"albums":32,"films":2,"contributions":1,"villes":5}
+tally: {"livres":5,"albums":32,"films":2,"séries":2,"contributions":1,"villes":5}
 aliases: ["/maintenant/octobre-2025/","/now/octobre-2025/"]
 ---
 
@@ -14,6 +14,7 @@ aliases: ["/maintenant/octobre-2025/","/now/octobre-2025/"]
 - [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Roulette_ d’Alfa Mist et vingt-cinq autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _MALIK_ de Venna et cinq autres albums
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Maigret et l'Affaire Saint-Fiacre_ de Jean Delannoy et _Il était une fois, une fois_ de Christian Merret-Palmair
+- [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 2 de _Poker Face_ et la saison 5 de _Slow Horses_
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
 <!-- archive:fin -->
 - j’ai parcouru 2 069 km en train pour me rendre à Paray-le-Monial, Bruxelles, Liège et Aachen

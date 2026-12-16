@@ -632,7 +632,26 @@
     }
   ],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "The Super Mario Bros. Movie",
+      "year": 2023,
+      "date": "2023-10-22",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-super-mario-bros-movie/",
+      "director": "Aaron Horvath, Michael Jelenic",
+      "originalTitle": null
+    },
+    {
+      "title": "The Revenge of the Shiny Shrimps",
+      "year": 2022,
+      "date": "2023-10-31",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-revenge-of-the-shiny-shrimps/",
+      "director": "Cédric Le Gallo, Maxime Govare",
+      "originalTitle": "La Revanche des Crevettes Pailletées"
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [
@@ -689,5 +708,13 @@
       "source": "https://abatonsrompus.fr/70/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Mininours",
+      "season": 1,
+      "date": "2023-10-28",
+      "rating": 8,
+      "showId": 197539
+    }
+  ]
 }

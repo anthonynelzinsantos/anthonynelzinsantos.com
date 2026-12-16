@@ -386,6 +386,13 @@
   ],
   "shows": [
     {
+      "title": "Widow's Bay",
+      "season": 1,
+      "date": "2026-07-06",
+      "rating": 6,
+      "showId": 270476
+    },
+    {
       "title": "Resident Alien",
       "season": 3,
       "date": "2026-07-14",

@@ -187,12 +187,60 @@
       "showId": 1911
     },
     {
+      "title": "The Big Bang Theory",
+      "season": 1,
+      "date": "2026-02-22",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
       "title": "Bones",
       "season": 2,
       "date": "2026-02-23",
       "rating": 6,
       "rewatch": true,
       "showId": 1911
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 3,
+      "date": "2026-02-24",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 2,
+      "date": "2026-02-24",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 4,
+      "date": "2026-02-26",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 6,
+      "date": "2026-02-27",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
+    },
+    {
+      "title": "The Big Bang Theory",
+      "season": 5,
+      "date": "2026-02-27",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1418
     }
   ]
 }

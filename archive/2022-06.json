@@ -3,12 +3,30 @@
   "books": [],
   "films": [
     {
+      "title": "House of Gucci",
+      "year": 2021,
+      "date": "2022-06-05",
+      "rating": 1,
+      "source": "https://letterboxd.com/z1nz0l1n/film/house-of-gucci/",
+      "director": "Ridley Scott",
+      "originalTitle": null
+    },
+    {
       "title": "La Chose Politique – Acte 1",
       "year": 2023,
       "rating": 2,
       "source": "https://boxd.it/8BRUeV",
       "date": "2022-06-05",
       "director": "Antonin Bachès",
+      "originalTitle": null
+    },
+    {
+      "title": "Free Guy",
+      "year": 2021,
+      "date": "2022-06-12",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/free-guy/",
+      "director": "Shawn Levy",
       "originalTitle": null
     }
   ],

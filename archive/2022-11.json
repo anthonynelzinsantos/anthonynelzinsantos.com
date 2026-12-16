@@ -1,7 +1,26 @@
 {
   "albums": [],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Maigret",
+      "year": 2022,
+      "date": "2022-11-17",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/maigret-2022/",
+      "director": "Patrice Leconte",
+      "originalTitle": null
+    },
+    {
+      "title": "The King's Man",
+      "year": 2021,
+      "date": "2022-11-22",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-kings-man/",
+      "director": "Matthew Vaughn",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [

@@ -496,6 +496,13 @@
   "episodes": [],
   "shows": [
     {
+      "title": "Shrinking",
+      "season": 2,
+      "date": "2025-01-01",
+      "rating": 8,
+      "showId": 136311
+    },
+    {
       "title": "SPY x FAMILY",
       "season": 1,
       "date": "2025-01-18",

@@ -569,7 +569,26 @@
     }
   ],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Love Actually",
+      "year": 2003,
+      "date": "2023-12-23",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/love-actually/",
+      "director": "Richard Curtis",
+      "originalTitle": null
+    },
+    {
+      "title": "Spider-Man: Across the Spider-Verse",
+      "year": 2023,
+      "date": "2023-12-25",
+      "rating": 5,
+      "source": "https://letterboxd.com/z1nz0l1n/film/spider-man-across-the-spider-verse/",
+      "director": "Justin K. Thompson, Kemp Powers, Joaquim Dos Santos",
+      "originalTitle": null
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [
@@ -661,5 +680,20 @@
       "source": "https://abatonsrompus.fr/72/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Platonic",
+      "season": 1,
+      "date": "2023-12-18",
+      "rating": 6,
+      "showId": 112211
+    },
+    {
+      "title": "Slow Horses",
+      "season": 3,
+      "date": "2023-12-27",
+      "rating": 8,
+      "showId": 95480
+    }
+  ]
 }

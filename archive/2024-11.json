@@ -796,6 +796,20 @@
   "episodes": [],
   "shows": [
     {
+      "title": "Slow Horses",
+      "season": 4,
+      "date": "2024-11-09",
+      "rating": 6,
+      "showId": 95480
+    },
+    {
+      "title": "Mininours",
+      "season": 3,
+      "date": "2024-11-16",
+      "rating": 4,
+      "showId": 197539
+    },
+    {
       "title": "The Diplomat",
       "season": 2,
       "date": "2024-11-17",

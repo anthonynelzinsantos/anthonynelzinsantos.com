@@ -536,6 +536,15 @@
       "originalTitle": null
     },
     {
+      "title": "Emilia Pérez",
+      "year": 2024,
+      "date": "2025-03-09",
+      "rating": 1,
+      "source": "https://letterboxd.com/z1nz0l1n/film/emilia-perez/",
+      "director": "Jacques Audiard",
+      "originalTitle": null
+    },
+    {
       "title": "Hercules",
       "year": 1997,
       "rating": 4,
@@ -556,6 +565,13 @@
       "date": "2025-03-02",
       "rating": 6,
       "showId": 216082
+    },
+    {
+      "title": "Severance",
+      "season": 2,
+      "date": "2025-03-20",
+      "rating": 8,
+      "showId": 95396
     },
     {
       "title": "Resident Alien",

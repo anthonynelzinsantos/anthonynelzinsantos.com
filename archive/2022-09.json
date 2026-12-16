@@ -1,7 +1,17 @@
 {
   "albums": [],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Parallel Mothers",
+      "year": 2021,
+      "date": "2022-09-22",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/parallel-mothers/",
+      "director": "Pedro Almodóvar",
+      "originalTitle": "Madres paralelas"
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [
@@ -98,5 +108,13 @@
       "source": "https://abatonsrompus.fr/52/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "House of the Dragon",
+      "season": 1,
+      "date": "2022-09-19",
+      "rating": 4,
+      "showId": 94997
+    }
+  ]
 }

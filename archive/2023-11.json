@@ -514,12 +514,30 @@
   "books": [],
   "films": [
     {
+      "title": "Suzume",
+      "year": 2022,
+      "date": "2023-11-01",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/suzume/",
+      "director": "Makoto Shinkai",
+      "originalTitle": "すずめの戸締まり"
+    },
+    {
       "title": "The Fabelmans",
       "year": 2022,
       "rating": 4,
       "source": "https://boxd.it/8BRWYV",
       "date": "2023-11-02",
       "director": "Steven Spielberg",
+      "originalTitle": null
+    },
+    {
+      "title": "Fingernails",
+      "year": 2023,
+      "date": "2023-11-05",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/fingernails/",
+      "director": "Christos Nikou",
       "originalTitle": null
     }
   ],
@@ -619,5 +637,13 @@
       "source": "https://abatonsrompus.fr/71/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Mininours",
+      "season": 2,
+      "date": "2023-11-20",
+      "rating": 6,
+      "showId": 197539
+    }
+  ]
 }

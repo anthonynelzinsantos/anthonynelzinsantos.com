@@ -30,7 +30,17 @@
     }
   ],
   "books": [],
-  "films": [],
+  "films": [
+    {
+      "title": "Employee of the Month",
+      "year": 2022,
+      "date": "2022-12-30",
+      "rating": 3,
+      "source": "https://letterboxd.com/z1nz0l1n/film/employee-of-the-month-2022-1/",
+      "director": "Jérôme Commandeur",
+      "originalTitle": "Irréductible"
+    }
+  ],
   "dispatches": [],
   "architypes": [],
   "contributions": [
@@ -77,5 +87,100 @@
       "source": "https://abatonsrompus.fr/57/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Frasier",
+      "season": 1,
+      "date": "2022-12-02",
+      "rating": 10,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 2,
+      "date": "2022-12-03",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 3,
+      "date": "2022-12-04",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 4,
+      "date": "2022-12-05",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 5,
+      "date": "2022-12-08",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 6,
+      "date": "2022-12-11",
+      "rating": 10,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 7,
+      "date": "2022-12-16",
+      "rating": 10,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 8,
+      "date": "2022-12-19",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 10,
+      "date": "2022-12-28",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 9,
+      "date": "2022-12-28",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Frasier",
+      "season": 11,
+      "date": "2022-12-29",
+      "rewatch": true,
+      "showId": 3452
+    },
+    {
+      "title": "Slow Horses",
+      "season": 2,
+      "date": "2022-12-30",
+      "rating": 10,
+      "showId": 95480
+    }
+  ]
 }

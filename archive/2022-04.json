@@ -78,5 +78,20 @@
       "source": "https://abatonsrompus.fr/42/"
     }
   ],
-  "shows": []
+  "shows": [
+    {
+      "title": "Severance",
+      "season": 1,
+      "date": "2022-04-07",
+      "rating": 10,
+      "showId": 95396
+    },
+    {
+      "title": "Slow Horses",
+      "season": 1,
+      "date": "2022-04-29",
+      "rating": 10,
+      "showId": 95480
+    }
+  ]
 }
