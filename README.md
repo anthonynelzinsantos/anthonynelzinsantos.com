@@ -55,7 +55,7 @@ Last.fm and Letterboxd also take a full export (a CSV, a folder) as an argument,
 Things to know:
 
 - **StoryGraph has no API.** Books only arrive from a CSV i pass by hand.
-- **Serializd has no official API.** The harvester uses the one its own apps use, so it can break without notice; when it does, the daily run carries on without shows. It logs seasons: a month says "j’ai vu la saison 2 de _Severance_", a season marked as a rewatch says "j’ai revu", and the counter counts shows, not seasons.
+- **Serializd has no official API.** The harvester uses the one its own apps use, so it can break without notice. It logs seasons: a month says "j’ai vu la saison 2 de _Severance_", a season marked as a rewatch says "j’ai revu", and the counter counts shows, not seasons.
 - **Albums, not tracks.** A run of plays with no gap over `LASTFM_GAP_HOURS` (6) and at least `LASTFM_MIN_TRACKS` (3) tracks counts as one listen.
 - **RSS feeds only go back so far** (24 items for Z1NZ0L1N and Architypes). Older months don't backfill themselves.
 - **Dates are when things happened**, not when i logged them.
@@ -130,7 +130,7 @@ A page that uses `piece` doesn't also get the automatic gallery.
 `.github/workflows/months.yml`:
 
 - on push to `main`: build and deploy;
-- every day at 17:00 UTC, or on manual dispatch: harvest, enrich, regenerate, commit, build and deploy.
+- every day at 17:00 UTC, or on manual dispatch: harvest, enrich, regenerate, commit, build and deploy. A harvester that fails only raises a warning on the run.
 
 Deploy is FTPS to Infomaniak. Secrets set on the repo: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `FTP_REMOTE_DIR`, `LASTFM_API_KEY`, `LASTFM_USER`, `LETTERBOXD_USER`.
 

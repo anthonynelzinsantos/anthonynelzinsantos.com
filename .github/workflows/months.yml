@@ -38,15 +38,11 @@ jobs:
           LASTFM_USER: ${{ secrets.LASTFM_USER }}
           LETTERBOXD_USER: ${{ secrets.LETTERBOXD_USER }}
         run: |
-          node scripts/harvest-lastfm.mjs
-          node scripts/harvest-letterboxd.mjs
-          node scripts/harvest-feeds.mjs
-          node scripts/harvest-github.mjs
-
-      - name: Harvest shows
-        if: github.event_name != 'push'
-        continue-on-error: true
-        run: node scripts/harvest-serializd.mjs
+          node scripts/harvest-lastfm.mjs     || echo "::warning::Last.fm harvest failed"
+          node scripts/harvest-letterboxd.mjs || echo "::warning::Letterboxd harvest failed"
+          node scripts/harvest-serializd.mjs  || echo "::warning::Serializd harvest failed"
+          node scripts/harvest-feeds.mjs      || echo "::warning::RSS feeds harvest failed"
+          node scripts/harvest-github.mjs     || echo "::warning::GitHub harvest failed"
 
       - name: Enrich films
         if: github.event_name != 'push'
