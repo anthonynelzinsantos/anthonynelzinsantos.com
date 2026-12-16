@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":17,"séries":2,"contributions":51,"dispatches":1,"architypes":4,"épisodes":1,"concerts":2}
+tally: {"albums":21,"séries":2,"contributions":65,"dispatches":1,"architypes":5,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
   "2612-2.jpg": "Ce n’est pas un accident, c’est un « technicentre »."
@@ -13,12 +13,12 @@ photos:
 ---
 
 <!-- archive:début -->
-- [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et treize autres albums
+- [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et dix-sept autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _How to Get to Heaven from Belfast_ et la saison 1 de _Dang!_
-- j’ai fait cinquante-et-une contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai fait soixante-cinq contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié un _dispatch_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
-- j’ai publié quatre architypes sur [_Architypes_](https://archityp.es/)
+- j’ai publié cinq architypes sur [_Architypes_](https://archityp.es/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 <!-- archive:fin -->
 - j’ai vu le quatuor à cordes nᵒ 1 et les cinq pièces pour quatuor à cordes d’Erwin Schulhoff, le quatuor à cordes nᵒ 3 de Viktor Ullmann, le thème et les variations pour quatuor à cordes de Hans Krása, ainsi que le quatuor à cordes nᵒ 2 « Lettres intimes » de Leoš Janáček interprétés (et commentés !) par le quatuor Bennewitz à la [salle Molière](https://fr.wikipedia.org/wiki/Salle_Moli%C3%A8re)

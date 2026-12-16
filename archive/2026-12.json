@@ -114,11 +114,39 @@
       "source": "https://www.last.fm/music/Steven+Feifke/The+Same+River"
     },
     {
+      "title": "Centenary Coltrane (The American Songbook)",
+      "artist": "Carl Winther, Rune Fog-Nielsen & Anders Mogensen",
+      "date": "2026-12-15",
+      "tracks": 7,
+      "source": "https://www.last.fm/music/Carl+Winther%2C+Rune+Fog-Nielsen+%26+Anders+Mogensen/Centenary+Coltrane+(The+American+Songbook)"
+    },
+    {
+      "title": "In the Arms of a True Believer",
+      "artist": "Oded Tzur",
+      "date": "2026-12-15",
+      "tracks": 6,
+      "source": "https://www.last.fm/music/Oded+Tzur/In+the+Arms+of+a+True+Believer"
+    },
+    {
+      "title": "Osmosis",
+      "artist": "Zohar & Adam",
+      "date": "2026-12-15",
+      "tracks": 10,
+      "source": "https://www.last.fm/music/Zohar+%26+Adam/Osmosis"
+    },
+    {
       "title": "Tea for three (feat. Gadi Lehavi & Ben Tiberio)",
       "artist": "Ari Hoenig",
       "date": "2026-12-15",
-      "tracks": 3,
+      "tracks": 11,
       "source": "https://www.last.fm/music/Ari+Hoenig/Tea+for+three+(feat.+Gadi+Lehavi+%26+Ben+Tiberio)"
+    },
+    {
+      "title": "The Sound Orchestra",
+      "artist": "Mathis Picard",
+      "date": "2026-12-15",
+      "tracks": 9,
+      "source": "https://www.last.fm/music/Mathis+Picard/The+Sound+Orchestra"
     }
   ],
   "films": [],
@@ -168,6 +196,16 @@
       "title": "contributions du 2026-12-13",
       "date": "2026-12-13",
       "count": 8
+    },
+    {
+      "title": "contributions du 2026-12-15",
+      "date": "2026-12-15",
+      "count": 10
+    },
+    {
+      "title": "contributions du 2026-12-16",
+      "date": "2026-12-16",
+      "count": 4
     }
   ],
   "dispatches": [
@@ -197,6 +235,11 @@
       "title": "Passage assurances alsaciennes (Strasbourg)",
       "date": "2026-12-11",
       "source": "https://archityp.es/passage-assurances-alsaciennes-strasbourg/"
+    },
+    {
+      "title": "Coiffure d’Alberto (Strasbourg)",
+      "date": "2026-12-14",
+      "source": "https://archityp.es/coiffure-dalberto-strasbourg/"
     }
   ],
   "episodes": [
