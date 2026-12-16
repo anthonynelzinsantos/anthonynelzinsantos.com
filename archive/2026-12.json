@@ -149,7 +149,17 @@
       "source": "https://www.last.fm/music/Mathis+Picard/The+Sound+Orchestra"
     }
   ],
-  "films": [],
+  "films": [
+    {
+      "title": "Yes Man",
+      "year": 2008,
+      "date": "2026-12-16",
+      "rating": 4,
+      "source": "https://letterboxd.com/z1nz0l1n/film/yes-man/",
+      "director": "Peyton Reed",
+      "originalTitle": null
+    }
+  ],
   "shows": [
     {
       "title": "How to Get to Heaven from Belfast",
@@ -205,7 +215,7 @@
     {
       "title": "contributions du 2026-12-16",
       "date": "2026-12-16",
-      "count": 17
+      "count": 18
     }
   ],
   "dispatches": [

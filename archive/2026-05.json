@@ -393,7 +393,8 @@
       "season": 11,
       "date": "2026-05-04",
       "rating": 4,
-      "showId": 1418
+      "showId": 1418,
+      "rewatch": true
     },
     {
       "title": "The Big Bang Theory",
