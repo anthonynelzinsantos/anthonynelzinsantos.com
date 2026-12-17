@@ -103,7 +103,7 @@
       "title": "Roma (Live)",
       "artist": "Keith Jarrett",
       "date": "2026-12-13",
-      "tracks": 16,
+      "tracks": 19,
       "source": "https://www.last.fm/music/Keith+Jarrett/Roma+(Live)"
     },
     {
@@ -147,6 +147,20 @@
       "date": "2026-12-15",
       "tracks": 9,
       "source": "https://www.last.fm/music/Mathis+Picard/The+Sound+Orchestra"
+    },
+    {
+      "title": "The Game Changer",
+      "artist": "Brandon Sanders",
+      "date": "2026-12-17",
+      "tracks": 8,
+      "source": "https://www.last.fm/music/Brandon+Sanders/The+Game+Changer"
+    },
+    {
+      "title": "The Work",
+      "artist": "The Charles Owens Trio",
+      "date": "2026-12-17",
+      "tracks": 8,
+      "source": "https://www.last.fm/music/The+Charles+Owens+Trio/The+Work"
     }
   ],
   "films": [
