@@ -117,35 +117,35 @@
       "title": "Centenary Coltrane (The American Songbook)",
       "artist": "Carl Winther, Rune Fog-Nielsen & Anders Mogensen",
       "date": "2026-12-15",
-      "tracks": 7,
+      "tracks": 11,
       "source": "https://www.last.fm/music/Carl+Winther%2C+Rune+Fog-Nielsen+%26+Anders+Mogensen/Centenary+Coltrane+(The+American+Songbook)"
     },
     {
       "title": "In the Arms of a True Believer",
       "artist": "Oded Tzur",
       "date": "2026-12-15",
-      "tracks": 6,
+      "tracks": 10,
       "source": "https://www.last.fm/music/Oded+Tzur/In+the+Arms+of+a+True+Believer"
     },
     {
       "title": "Osmosis",
       "artist": "Zohar & Adam",
       "date": "2026-12-15",
-      "tracks": 10,
+      "tracks": 14,
       "source": "https://www.last.fm/music/Zohar+%26+Adam/Osmosis"
     },
     {
       "title": "Tea for three (feat. Gadi Lehavi & Ben Tiberio)",
       "artist": "Ari Hoenig",
       "date": "2026-12-15",
-      "tracks": 11,
+      "tracks": 17,
       "source": "https://www.last.fm/music/Ari+Hoenig/Tea+for+three+(feat.+Gadi+Lehavi+%26+Ben+Tiberio)"
     },
     {
       "title": "The Sound Orchestra",
       "artist": "Mathis Picard",
       "date": "2026-12-15",
-      "tracks": 9,
+      "tracks": 13,
       "source": "https://www.last.fm/music/Mathis+Picard/The+Sound+Orchestra"
     },
     {
@@ -159,7 +159,7 @@
       "title": "The Work",
       "artist": "The Charles Owens Trio",
       "date": "2026-12-17",
-      "tracks": 8,
+      "tracks": 9,
       "source": "https://www.last.fm/music/The+Charles+Owens+Trio/The+Work"
     }
   ],
@@ -171,6 +171,15 @@
       "rating": 4,
       "source": "https://letterboxd.com/z1nz0l1n/film/yes-man/",
       "director": "Peyton Reed",
+      "originalTitle": null
+    },
+    {
+      "title": "The Name of the Rose",
+      "year": 1986,
+      "date": "2026-12-18",
+      "rating": 5,
+      "source": "https://letterboxd.com/z1nz0l1n/film/the-name-of-the-rose/",
+      "director": "Jean-Jacques Annaud",
       "originalTitle": null
     }
   ],
@@ -230,6 +239,11 @@
       "title": "contributions du 2026-12-16",
       "date": "2026-12-16",
       "count": 18
+    },
+    {
+      "title": "contributions du 2026-12-18",
+      "date": "2026-12-18",
+      "count": 66
     }
   ],
   "dispatches": [
@@ -264,6 +278,11 @@
       "title": "Coiffure d’Alberto (Strasbourg)",
       "date": "2026-12-14",
       "source": "https://archityp.es/coiffure-dalberto-strasbourg/"
+    },
+    {
+      "title": "Zuem Maïkäfer (Strasbourg)",
+      "date": "2026-12-17",
+      "source": "https://archityp.es/zuem-maikafer-strasbourg/"
     }
   ],
   "episodes": [
