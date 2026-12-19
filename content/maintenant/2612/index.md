@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":23,"films":2,"séries":2,"contributions":145,"dispatches":1,"architypes":6,"épisodes":1,"concerts":2}
+tally: {"albums":23,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":6,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
   "2612-2.jpg": "Ce n’est pas un accident, c’est un « technicentre »."
@@ -17,7 +17,8 @@ photos:
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Yes Man_ de Peyton Reed et _The Name of the Rose_ de Jean-Jacques Annaud
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _How to Get to Heaven from Belfast_ et la saison 1 de _Dang!_
-- j’ai fait cent-quarante-cinq contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _New Girl_
+- j’ai fait cent-soixante-trois contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié un _dispatch_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai publié six architypes sur [_Architypes_](https://archityp.es/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
