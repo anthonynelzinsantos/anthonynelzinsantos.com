@@ -161,6 +161,20 @@
       "date": "2026-12-17",
       "tracks": 9,
       "source": "https://www.last.fm/music/The+Charles+Owens+Trio/The+Work"
+    },
+    {
+      "title": "Scandinavian Christmas Bass",
+      "artist": "Hans Backenroth",
+      "date": "2026-12-20",
+      "tracks": 13,
+      "source": "https://www.last.fm/music/Hans+Backenroth/Scandinavian+Christmas+Bass"
+    },
+    {
+      "title": "tide/turn - EP",
+      "artist": "Jasmine Myra",
+      "date": "2026-12-20",
+      "tracks": 4,
+      "source": "https://www.last.fm/music/Jasmine+Myra/tide%2Fturn+-+EP"
     }
   ],
   "films": [
@@ -202,6 +216,14 @@
       "title": "New Girl",
       "season": 1,
       "date": "2026-12-19",
+      "rating": 8,
+      "rewatch": true,
+      "showId": 1420
+    },
+    {
+      "title": "New Girl",
+      "season": 2,
+      "date": "2026-12-20",
       "rating": 8,
       "rewatch": true,
       "showId": 1420
