@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":25,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":6,"épisodes":1,"concerts":2}
+tally: {"albums":25,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":7,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
   "2612-2.jpg": "Ce n’est pas un accident, c’est un « technicentre »."
@@ -20,7 +20,7 @@ photos:
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 1 et 2 de _New Girl_
 - j’ai fait cent-soixante-trois contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié un _dispatch_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
-- j’ai publié six architypes sur [_Architypes_](https://archityp.es/)
+- j’ai publié sept architypes sur [_Architypes_](https://archityp.es/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 <!-- archive:fin -->
 - j’ai vu le quatuor à cordes nᵒ 1 et les cinq pièces pour quatuor à cordes d’Erwin Schulhoff, le quatuor à cordes nᵒ 3 de Viktor Ullmann, le thème et les variations pour quatuor à cordes de Hans Krása, ainsi que le quatuor à cordes nᵒ 2 « Lettres intimes » de Leoš Janáček interprétés (et commentés !) par le quatuor Bennewitz à la [salle Molière](https://fr.wikipedia.org/wiki/Salle_Moli%C3%A8re)
