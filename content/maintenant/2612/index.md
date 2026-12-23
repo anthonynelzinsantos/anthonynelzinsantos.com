@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":25,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":7,"épisodes":1,"concerts":2}
+tally: {"albums":26,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":7,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
   "2612-2.jpg": "Ce n’est pas un accident, c’est un « technicentre »."
@@ -14,7 +14,7 @@ photos:
 
 <!-- archive:début -->
 - [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et vingt-et-un autres albums
-- [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et deux autres albums
+- [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et trois autres albums
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Yes Man_ de Peyton Reed et _The Name of the Rose_ de Jean-Jacques Annaud
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _How to Get to Heaven from Belfast_ et la saison 1 de _Dang!_
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 1 à 3 de _New Girl_
