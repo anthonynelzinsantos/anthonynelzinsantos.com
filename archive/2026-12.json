@@ -182,6 +182,48 @@
       "date": "2026-12-23",
       "tracks": 14,
       "source": "https://www.last.fm/music/Matt+Wilson/Matt+Wilson's+Christmas+Tree-O"
+    },
+    {
+      "title": "Nefelejcs",
+      "artist": "Àbáse",
+      "date": "2026-12-23",
+      "tracks": 14,
+      "source": "https://www.last.fm/music/%C3%80b%C3%A1se/Nefelejcs"
+    },
+    {
+      "title": "Nefelejcs",
+      "artist": "Àbáse & Kacsó Hanga",
+      "date": "2026-12-23",
+      "tracks": 4,
+      "source": "https://www.last.fm/music/%C3%80b%C3%A1se+%26+Kacs%C3%B3+Hanga/Nefelejcs"
+    },
+    {
+      "title": "A Charlie Brown Christmas (Remastered 2026)",
+      "artist": "Vince Guaraldi Trio",
+      "date": "2026-12-24",
+      "tracks": 11,
+      "source": "https://www.last.fm/music/Vince+Guaraldi+Trio/A+Charlie+Brown+Christmas+(Remastered+2026)"
+    },
+    {
+      "title": "A Charlie Brown Christmas: Live at The Jazz Estate",
+      "artist": "The Commercialists",
+      "date": "2026-12-24",
+      "tracks": 7,
+      "source": "https://www.last.fm/music/The+Commercialists/A+Charlie+Brown+Christmas%3A+Live+at+The+Jazz+Estate"
+    },
+    {
+      "title": "A Very Vulfy Christmas",
+      "artist": "Woody Goss",
+      "date": "2026-12-24",
+      "tracks": 8,
+      "source": "https://www.last.fm/music/Woody+Goss/A+Very+Vulfy+Christmas"
+    },
+    {
+      "title": "Scandinavian Christmas Bass",
+      "artist": "Hans Backenroth",
+      "date": "2026-12-24",
+      "tracks": 13,
+      "source": "https://www.last.fm/music/Hans+Backenroth/Scandinavian+Christmas+Bass"
     }
   ],
   "films": [
@@ -338,6 +380,11 @@
       "title": "Coiffure Maurice-Corinne (Strasbourg)",
       "date": "2026-12-20",
       "source": "https://archityp.es/coiffure-maurice-corinne-strasbourg/"
+    },
+    {
+      "title": "Zuem Stadtwappe (Strasbourg)",
+      "date": "2026-12-23",
+      "source": "https://archityp.es/zuem-stadtwappe-strasbourg/"
     }
   ],
   "episodes": [
