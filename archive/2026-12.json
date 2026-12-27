@@ -252,6 +252,20 @@
       "date": "2026-12-25",
       "tracks": 3,
       "source": "https://www.last.fm/music/Jeff+Morrow+%26+Peanuts/Snoopy+Presents%3A+12+Days+of+Snoopy+(Original+Apple+TV+Soundtrack)"
+    },
+    {
+      "title": "A Charlie Brown Christmas: Live at The Jazz Estate",
+      "artist": "The Commercialists",
+      "date": "2026-12-27",
+      "tracks": 10,
+      "source": "https://www.last.fm/music/The+Commercialists/A+Charlie+Brown+Christmas%3A+Live+at+The+Jazz+Estate"
+    },
+    {
+      "title": "CHROMA",
+      "artist": "Tyreek McDole",
+      "date": "2026-12-27",
+      "tracks": 10,
+      "source": "https://www.last.fm/music/Tyreek+McDole/CHROMA"
     }
   ],
   "films": [
@@ -413,6 +427,11 @@
       "title": "Zuem Stadtwappe (Strasbourg)",
       "date": "2026-12-23",
       "source": "https://archityp.es/zuem-stadtwappe-strasbourg/"
+    },
+    {
+      "title": "Caisse d’épargne (Strasbourg)",
+      "date": "2026-12-26",
+      "source": "https://archityp.es/caisse-depargne-strasbourg/"
     }
   ],
   "episodes": [
