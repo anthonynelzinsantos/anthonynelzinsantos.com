@@ -36,7 +36,7 @@ One JSON file per month, `archive/<YYYY-MM>.json`, with one shelf per source:
 
 The shelf order is set once, in `SHELVES` in `scripts/lib.mjs`, and mirrored in `layouts/_partials/tally-order.html`. If i reorder one, i reorder both.
 
-Harvesters can be re-run safely: the same item on the same day is never counted twice, and a later run fills in what an earlier one lacked. Repeats (`relu`, `revu`, `réécouté`) aren't stored; they're worked out from the whole archive.
+Harvesters can be re-run safely: the same item on the same day is never counted twice, and a later run fills in what an earlier one lacked. Repeats (`relu`, `revu`, `réécouté`) aren't stored; they're worked out from the whole archive, plus the rewatch box on Letterboxd and Serializd.
 
 ### Harvesting
 

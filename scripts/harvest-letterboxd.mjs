@@ -28,6 +28,7 @@ async function fromRSS() {
 			year: year ? Number(year) : undefined,
 			date: new Date(date).toISOString().slice(0, 10),
 			rating: rating ? Math.round(Number(rating)) : undefined,
+			rewatch: field(it, "letterboxd:rewatch") === "Yes" || undefined,
 			source: field(it, "link"),
 		});
 	}
@@ -50,6 +51,7 @@ async function fromCSV(arg) {
 			year: year ? Number(year) : undefined,
 			date,
 			rating: rating ? Math.round(Number(rating)) : undefined,
+			rewatch: col(l, "Rewatch") === "Yes" || undefined,
 			source: col(l, "Letterboxd URI") || undefined,
 		});
 	}
