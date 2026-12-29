@@ -223,7 +223,7 @@
       "title": "A Charlie Brown Christmas (Remastered 2026)",
       "artist": "Vince Guaraldi Trio",
       "date": "2026-12-24",
-      "tracks": 11,
+      "tracks": 18,
       "source": "https://www.last.fm/music/Vince+Guaraldi+Trio/A+Charlie+Brown+Christmas+(Remastered+2026)"
     },
     {
@@ -237,14 +237,14 @@
       "title": "A Very Vulfy Christmas",
       "artist": "Woody Goss",
       "date": "2026-12-24",
-      "tracks": 8,
+      "tracks": 10,
       "source": "https://www.last.fm/music/Woody+Goss/A+Very+Vulfy+Christmas"
     },
     {
       "title": "Scandinavian Christmas Bass",
       "artist": "Hans Backenroth",
       "date": "2026-12-24",
-      "tracks": 13,
+      "tracks": 19,
       "source": "https://www.last.fm/music/Hans+Backenroth/Scandinavian+Christmas+Bass"
     },
     {
@@ -253,6 +253,13 @@
       "date": "2026-12-25",
       "tracks": 3,
       "source": "https://www.last.fm/music/Oscar+Peterson/An+Oscar+Peterson+Christmas"
+    },
+    {
+      "title": "Matt Wilson's Christmas Tree-O",
+      "artist": "Matt Wilson",
+      "date": "2026-12-25",
+      "tracks": 3,
+      "source": "https://www.last.fm/music/Matt+Wilson/Matt+Wilson's+Christmas+Tree-O"
     },
     {
       "title": "Merry & Bright",
@@ -279,7 +286,7 @@
       "title": "A Charlie Brown Christmas: Live at The Jazz Estate",
       "artist": "The Commercialists",
       "date": "2026-12-27",
-      "tracks": 10,
+      "tracks": 11,
       "source": "https://www.last.fm/music/The+Commercialists/A+Charlie+Brown+Christmas%3A+Live+at+The+Jazz+Estate"
     },
     {
@@ -350,6 +357,14 @@
       "rating": 6,
       "rewatch": true,
       "showId": 1420
+    },
+    {
+      "title": "New Girl",
+      "season": 4,
+      "date": "2026-12-29",
+      "rating": 6,
+      "rewatch": true,
+      "showId": 1420
     }
   ],
   "contributions": [
@@ -402,6 +417,11 @@
       "title": "contributions du 2026-12-19",
       "date": "2026-12-19",
       "count": 17
+    },
+    {
+      "title": "contributions du 2026-12-29",
+      "date": "2026-12-29",
+      "count": 3
     }
   ],
   "dispatches": [
