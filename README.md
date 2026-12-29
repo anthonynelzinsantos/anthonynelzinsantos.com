@@ -28,6 +28,7 @@ One JSON file per month, `archive/<YYYY-MM>.json`, with one shelf per source:
 | Shelf                                  | Source                | Script                   |
 | -------------------------------------- | --------------------- | ------------------------ |
 | `books`                                | StoryGraph CSV export | `harvest-storygraph.mjs` |
+| `trips`                                | Viaduct CSV export    | `harvest-viaduct.mjs`    |
 | `albums`                               | Last.fm               | `harvest-lastfm.mjs`     |
 | `films`                                | Letterboxd            | `harvest-letterboxd.mjs` |
 | `shows`                                | Serializd             | `harvest-serializd.mjs`  |
@@ -47,6 +48,7 @@ node scripts/harvest-serializd.mjs
 node scripts/harvest-feeds.mjs                       # or: dispatches | architypes | episodes
 node scripts/harvest-github.mjs                      # or: 2011 2012 … (one year at a time)
 node scripts/harvest-storygraph.mjs ~/Downloads/export.csv
+node scripts/harvest-viaduct.mjs ~/Downloads/viaduct-trips.csv
 node scripts/enrich-films.mjs                        # director and original title
 ```
 
@@ -55,6 +57,7 @@ Last.fm and Letterboxd also take a full export (a CSV, a folder) as an argument,
 Things to know:
 
 - **StoryGraph has no API.** Books only arrive from a CSV i pass by hand.
+- **Viaduct has no API either.** Trains arrive from a full CSV export i pass by hand. Lyon (Puschendorf and Langenzenn in 2003) and stops under two hours don't count as visits, and planned or undated trips are left out. To change a month's train line, i copy it below the generated block and edit it: mine then replaces the generated one. `villes` is filled in from the trips, and a higher number i typed stays.
 - **Serializd has no official API.** The harvester uses the one its own apps use, so it can break without notice. It logs seasons: a month says "j’ai vu la saison 2 de _Severance_", a season marked as a rewatch says "j’ai revu", and the counter counts shows, not seasons.
 - **Albums, not tracks.** A run of plays with no gap over `LASTFM_GAP_HOURS` (6) and at least `LASTFM_MIN_TRACKS` (3) tracks counts as one listen.
 - **RSS feeds only go back so far** (24 items for Z1NZ0L1N and Architypes). Older months don't backfill themselves.

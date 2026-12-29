@@ -136,5 +136,16 @@
       "source": "https://abatonsrompus.fr/47/"
     }
   ],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2022-07-28",
+      "km": 68,
+      "city": "Mâcon"
+    },
+    {
+      "date": "2022-07-30",
+      "km": 68
+    }
+  ]
 }

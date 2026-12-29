@@ -123,5 +123,16 @@
       "source": "https://abatonsrompus.fr/49/"
     }
   ],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2022-08-06",
+      "km": 72,
+      "city": "Firminy"
+    },
+    {
+      "date": "2022-08-06",
+      "km": 72
+    }
+  ]
 }

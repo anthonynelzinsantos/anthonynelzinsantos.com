@@ -16,4 +16,5 @@ aliases: ["/maintenant/aout-2023/"]
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _The White Lotus_
 - j’ai fait cinquante-et-une contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 571 km en train pour rentrer à Lyon
 <!-- archive:fin -->

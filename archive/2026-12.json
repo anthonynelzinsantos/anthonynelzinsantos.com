@@ -464,5 +464,16 @@
       "date": "2026-12-12",
       "source": "https://abatonsrompus.fr/88/"
     }
+  ],
+  "trips": [
+    {
+      "date": "2026-12-23",
+      "km": 435,
+      "city": "Paris"
+    },
+    {
+      "date": "2026-12-27",
+      "km": 435
+    }
   ]
 }

@@ -815,5 +815,12 @@
       "rating": 2,
       "showId": 82596
     }
+  ],
+  "trips": [
+    {
+      "date": "2024-09-23",
+      "km": 11,
+      "city": "Feyzin"
+    }
   ]
 }

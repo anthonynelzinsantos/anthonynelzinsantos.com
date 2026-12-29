@@ -19,8 +19,9 @@ aliases: ["/maintenant/mars-2026/","/now/mars-2026/"]
 - j’ai fait vingt-cinq contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié cinq _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 1 727 km en train pour me rendre plusieurs fois à Paris
 <!-- archive:fin -->
-- j’ai pris le poste de *design & digital learning manager* au sein du service "Ingénierie et innovation pédagogiques" d’[Apave](https://www.apave.com/fr-FR/Vos-besoins/Former-vos-equipes)
-- j’ai parcouru 1 727 km en train pour me rendre plusieurs fois à Paris et 872 km en avion pour me rendre à Bordeaux
+- j’ai parcouru 872 km en avion pour me rendre à Bordeaux
+- j’ai pris le poste de *design & digital learning manager* au sein du service « Ingénierie et innovation pédagogiques » d’[Apave](https://www.apave.com/fr-FR/Vos-besoins/Former-vos-equipes)
 - j’ai vu le *Concerto pour piano n° 1 en si bémol mineur* de Piotr Ilyitch Tchaïkovski et le *Concerto pour orchestre* de Béla Bartók interprétés par Marie-Ange Nguci accompagnée de l’Orchestre national de Lyon/Dinis Sousa à l’auditorium de Lyon
 - j’ai vu Brad Mehldau et Christian McBride en concert à l’auditorium de Lyon

@@ -97,5 +97,21 @@
     }
   ],
   "episodes": [],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2020-07-10",
+      "km": 31,
+      "city": "Villefranche-sur-Saône"
+    },
+    {
+      "date": "2020-07-17",
+      "km": 623,
+      "city": "Le Mans"
+    },
+    {
+      "date": "2020-07-18",
+      "km": 623
+    }
+  ]
 }

@@ -5,7 +5,7 @@ monthName: "octobre"
 year: 2023
 date: "2023-10-01T12:00:00.000Z"
 month: "2023-10"
-tally: {"albums":90,"films":2,"séries":1,"contributions":75,"épisodes":1}
+tally: {"albums":90,"films":2,"séries":1,"contributions":75,"épisodes":1,"villes":1}
 aliases: ["/maintenant/octobre-2023/"]
 ---
 
@@ -16,4 +16,5 @@ aliases: ["/maintenant/octobre-2023/"]
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Mininours_
 - j’ai fait soixante-quinze contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 395 km en train pour me rendre à Thonon-les-Bains
 <!-- archive:fin -->

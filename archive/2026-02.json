@@ -242,5 +242,16 @@
       "rewatch": true,
       "showId": 1418
     }
+  ],
+  "trips": [
+    {
+      "date": "2026-02-13",
+      "km": 325,
+      "city": "Marseille"
+    },
+    {
+      "date": "2026-02-17",
+      "km": 325
+    }
   ]
 }

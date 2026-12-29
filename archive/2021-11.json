@@ -68,5 +68,24 @@
       "source": "https://abatonsrompus.fr/29/"
     }
   ],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2021-11-01",
+      "km": 404
+    },
+    {
+      "date": "2021-11-01",
+      "km": 108
+    },
+    {
+      "date": "2021-11-01",
+      "km": 166,
+      "city": "Barcelone"
+    },
+    {
+      "date": "2021-11-06",
+      "km": 652
+    }
+  ]
 }

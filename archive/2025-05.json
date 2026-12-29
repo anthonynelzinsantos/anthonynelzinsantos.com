@@ -603,5 +603,16 @@
       "rating": 4,
       "showId": 273212
     }
+  ],
+  "trips": [
+    {
+      "date": "2025-05-02",
+      "km": 201,
+      "city": "Moulins-sur-Allier"
+    },
+    {
+      "date": "2025-05-04",
+      "km": 191
+    }
   ]
 }

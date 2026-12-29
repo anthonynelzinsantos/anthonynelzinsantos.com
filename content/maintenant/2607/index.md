@@ -24,8 +24,8 @@ photos:
 - j’ai publié quatre _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai publié dix architypes sur [_Architypes_](https://archityp.es/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 1 185 km en train pour me rendre à Paris, Vienne et Grenoble
 <!-- archive:fin -->
-- j’ai parcouru 1 188 km en train pour me rendre à Paris, Vienne et Seyssins
 - j’ai vu Terence Blanchard et Ravi Coltrane accompagnés par Tom Oren, Charles Altura, David Ginyard et Jaylen Petinaud en concert à Jazz à Vienne
 - j’ai vu Marcus Miller, Bill Evans, Mike Stern, Mino Cinelu, Russell Gunn, Brett Williams et Anwar Marshall en concert à Jazz à Vienne
 - j’ai vu James Andrews, Anne Paceo, Sélène Saint-Aimé et Tiss Rodriguez en concert à Jazz à Vienne

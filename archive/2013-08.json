@@ -441,5 +441,60 @@
   "architypes": [],
   "contributions": [],
   "episodes": [],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2013-08-03",
+      "km": 335,
+      "city": "Sète"
+    },
+    {
+      "date": "2013-08-04",
+      "km": 462,
+      "city": "Vintimille"
+    },
+    {
+      "date": "2013-08-05",
+      "km": 144
+    },
+    {
+      "date": "2013-08-05",
+      "km": 18,
+      "city": "Recco"
+    },
+    {
+      "date": "2013-08-06",
+      "km": 2,
+      "city": "Recco"
+    },
+    {
+      "date": "2013-08-07",
+      "km": 141,
+      "city": "Milan"
+    },
+    {
+      "date": "2013-08-07",
+      "km": 20,
+      "city": "Gênes"
+    },
+    {
+      "date": "2013-08-09",
+      "km": 880,
+      "city": "Paris"
+    },
+    {
+      "date": "2013-08-12",
+      "km": 95,
+      "city": "Paris"
+    },
+    {
+      "date": "2013-08-12",
+      "km": 95,
+      "city": "Provins"
+    },
+    {
+      "date": "2013-08-15",
+      "km": 430
+    }
+  ]
 }

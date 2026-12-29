@@ -82,5 +82,26 @@
       "source": "https://abatonsrompus.fr/56/"
     }
   ],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2022-11-01",
+      "km": 519,
+      "city": "Strasbourg"
+    },
+    {
+      "date": "2022-11-04",
+      "km": 83,
+      "city": "Karlsruhe"
+    },
+    {
+      "date": "2022-11-04",
+      "km": 83,
+      "city": "Strasbourg"
+    },
+    {
+      "date": "2022-11-05",
+      "km": 500
+    }
+  ]
 }

@@ -26,6 +26,6 @@ photos:
 - j’ai fait cinquante-deux contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai publié cinq _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 860 km en train pour me rendre à Paris
 <!-- archive:fin -->
-- j’ai parcours 860 km en train pour me rendre à Paris
 - j’ai visité le [musée Carnavalet](https://fr.wikipedia.org/wiki/Mus%C3%A9e_Carnavalet) et la [fondation Louis Vuitton](https://fr.wikipedia.org/wiki/Fondation_d%27entreprise_Louis-Vuitton) à Paris

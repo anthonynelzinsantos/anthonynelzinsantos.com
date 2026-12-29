@@ -8,6 +8,8 @@ const ALBUMS_NAMED = Number(process.env.ALBUMS_NAMED || 1);
 
 const START = "<!-- archive:début -->";
 const END = "<!-- archive:fin -->";
+// A train line written by hand, outside the markers, replaces the generated one.
+const HAND_TRAIN = /^[-*+][ \t]+j[’']ai parcour.*\ben train\b/m;
 
 const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin",
 	"juillet", "aout", "septembre", "octobre", "novembre", "décembre"];
@@ -155,7 +157,26 @@ function weigh(albums) {
 	return table;
 }
 
-function sentences(month) {
+const toward = (city, i) => {
+	if (city.startsWith("Les ")) return `aux ${city.slice(4)}`;
+	if (city.startsWith("Le ")) return `au ${city.slice(3)}`;
+	return i ? city : `à ${city}`;
+};
+
+const citiesOf = (trips) => trips.map((t) => t.city).filter(Boolean);
+
+function train(trips) {
+	const km = trips.reduce((n, t) => n + t.km, 0).toLocaleString("fr-FR").replace(/\u202f/g, "\u00a0");
+	const visits = citiesOf(trips);
+	const cities = [...new Set(visits)];
+	const line = `j’ai parcouru ${km} km en train`;
+	// Nowhere visited means every journey led home.
+	if (!cities.length) return `${line} pour rentrer à Lyon`;
+	const often = cities.length === 1 && visits.length > 1 ? "plusieurs fois " : "";
+	return `${line} pour me rendre ${often}${join(cities.map(toward))}`;
+}
+
+function sentences(month, byHand) {
 	const lines = [];
 	const scale = weigh(month.albums ?? []);
 	const mostPlayed = (lot) => [...lot].sort((a, b) => {
@@ -197,6 +218,8 @@ function sentences(month) {
 		const noun = p.noun[n === 1 ? 0 : 1];
 		lines.push(`j’ai ${p.verb} ${spell(n, p.feminine)} ${noun} ${p.join ?? "sur"} ${p.where}`);
 	}
+
+	if (month.trips?.length && !byHand) lines.push(train(month.trips));
 
 	return lines;
 }
@@ -285,6 +308,13 @@ for (const [month, contents] of [...archive.entries()].sort()) {
 		if (n) computed[TALLY_LABEL[shelf] ?? shelf] = n;
 	}
 
+	const body = old ? frontMatter(old).body : "";
+	const byHand = HAND_TRAIN.test(body.replace(new RegExp(`${START}[\\s\\S]*?${END}`), ""));
+	const tally = mergeTally(old, computed);
+	const visited = new Set(citiesOf(contents.trips ?? [])).size;
+	// Never lower the counter: it also covers places reached by other means.
+	if (visited && !byHand) tally.villes = Math.max(visited, tally.villes ?? 0);
+
 	const keys = {
 		title: `${monthName[0].toUpperCase()}${monthName.slice(1)} ${year}`,
 		slug,
@@ -292,11 +322,10 @@ for (const [month, contents] of [...archive.entries()].sort()) {
 		year,
 		date: new Date(Date.UTC(year, m - 1, 1, 12)).toISOString(),
 		month,
-		tally: mergeTally(old, computed),
+		tally,
 	};
 
-	const body = old ? frontMatter(old).body : "";
-	const next = `${head(old, keys)}\n\n${merge(body.trim(), sentences(contents))}`.replace(/\n*$/, "\n");
+	const next = `${head(old, keys)}\n\n${merge(body.trim(), sentences(contents, byHand))}`.replace(/\n*$/, "\n");
 	if (old === next) { unchanged++; continue; }
 	if (DRY_RUN) { old ? updated++ : created++; continue; }
 	await mkdir(dir, { recursive: true });

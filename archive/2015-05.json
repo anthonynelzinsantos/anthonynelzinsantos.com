@@ -154,5 +154,11 @@
   "architypes": [],
   "contributions": [],
   "episodes": [],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2015-05-05",
+      "km": 430
+    }
+  ]
 }

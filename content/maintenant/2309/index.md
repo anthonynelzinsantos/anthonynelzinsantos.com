@@ -5,7 +5,7 @@ monthName: "septembre"
 year: 2023
 date: "2023-09-01T12:00:00.000Z"
 month: "2023-09"
-tally: {"albums":96,"contributions":46,"épisodes":1}
+tally: {"albums":96,"contributions":46,"épisodes":1,"villes":1}
 aliases: ["/maintenant/septembre-2023/"]
 ---
 
@@ -14,4 +14,5 @@ aliases: ["/maintenant/septembre-2023/"]
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _London Ko_ de Fatoumata Diawara et sept autres albums
 - j’ai fait quarante-six contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 872 km en train pour me rendre à Paris
 <!-- archive:fin -->

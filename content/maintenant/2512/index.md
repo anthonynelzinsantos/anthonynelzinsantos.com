@@ -18,10 +18,10 @@ aliases: ["/maintenant/decembre-2025/","/now/decembre-2025/"]
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 1 à 4 de _The Good Place_
 - j’ai fait vingt contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 866 km en train pour me rendre à Paris
 <!-- archive:fin -->
 - j’ai cousu des vide-poches avec le reste du tissu de [mes expérimentations de reliure japonaise](/maintenant/2511/)
 - j’ai vu la Gospel Philharmonic Experience/Pascal Horecka en concert à la Bourse du travail de Lyon
 - j’ai vu *Les demoiselles de Rochefort* au Lido
-- j’ai parcouru 867 km en train pour me rendre à Paris
 - j’ai acheté un tirage original de Mateusz Urbanowicz [chez HIS Paris](https://mateuszurbanowicz.com/2025/10/08/events-in-november-2025/)
 - j’ai pris beaucoup de plaisir à assembler un [Lego Game Boy](https://www.lego.com/fr-fr/product/game-boy-72046)

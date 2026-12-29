@@ -16,8 +16,8 @@ aliases: ["/maintenant/juillet-2025/","/now/juillet-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Wicked_ de Jon M. Chu et _Dora and the Search for Sol Dorado_ d’Alberto Belli
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Ghosts_ et la saison 8 de _Somebody Feed Phil_
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
-<!-- archive:fin -->
 - j’ai parcouru 124 km en train pour me rendre plusieurs fois à Vienne
+<!-- archive:fin -->
 - j’ai vu Arooj Aftab, Michael Haldeman, Petros Klampanis et Engin Gunaydin en concert à Jazz à Vienne
 - j’ai vu Rabih Abou-Khalil, Mateusz Smoczyński, Krzysztof Lenczowski et Jarrod Cagwinen en concert à Jazz à Vienne
 - j’ai vu Dhafer Youssef, Mario Rom, Daniel Garcia, Swaéli Mbappé et Tao Ehrlich en concert à Jazz à Vienne

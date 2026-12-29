@@ -419,5 +419,41 @@
       "rating": 8,
       "showId": 120998
     }
+  ],
+  "trips": [
+    {
+      "date": "2025-08-01",
+      "km": 430,
+      "city": "Paris"
+    },
+    {
+      "date": "2025-08-02",
+      "km": 41,
+      "city": "Chantilly"
+    },
+    {
+      "date": "2025-08-03",
+      "km": 77,
+      "city": "Villers-Cotterêts"
+    },
+    {
+      "date": "2025-08-03",
+      "km": 77,
+      "city": "Paris"
+    },
+    {
+      "date": "2025-08-04",
+      "km": 146,
+      "city": "Reims"
+    },
+    {
+      "date": "2025-08-05",
+      "km": 192,
+      "city": "Nancy"
+    },
+    {
+      "date": "2025-08-09",
+      "km": 705
+    }
   ]
 }

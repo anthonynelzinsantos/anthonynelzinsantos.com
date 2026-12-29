@@ -16,8 +16,8 @@ aliases: ["/maintenant/octobre-2025/","/now/octobre-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Maigret et l'Affaire Saint-Fiacre_ de Jean Delannoy et _Il était une fois, une fois_ de Christian Merret-Palmair
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 2 de _Poker Face_ et la saison 5 de _Slow Horses_
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai parcouru 2 071 km en train pour me rendre à Paray-le-Monial, Liège, Aachen et Bruxelles
 <!-- archive:fin -->
-- j’ai parcouru 2 069 km en train pour me rendre à Paray-le-Monial, Bruxelles, Liège et Aachen
 - j’ai visité la [basilique du Sacré-Cœur](https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Paray-le-Monial), la [chapelle de la Visitation](https://fr.wikipedia.org/wiki/Chapelle_de_la_Visitation_(Paray-le-Monial)), la [chapelle Saint-Claude-la-Colombière](https://fr.wikipedia.org/wiki/Chapelle_Saint-Claude-la-Colombi%C3%A8re) et le [musée du Hiéron](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Hi%C3%A9ron) à Paray-le-Monial
 - j’ai visité l’[église Saint-Pierre-et-Saint-Benoît](https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Pierre-et-Saint-Beno%C3%AEt_de_Perrecy-les-Forges) à Perrecy-les-Forges
 - j’ai visité la [cathédrale Saint-Paul](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Paul_de_Li%C3%A8ge), la [collégiale Saint-Barthélemy](https://fr.wikipedia.org/wiki/Coll%C3%A9giale_Saint-Barth%C3%A9lemy_de_Li%C3%A8ge), l’[église Saint-Jacques-le-Mineur](https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Jacques-le-Mineur_de_Li%C3%A8ge), le [Grand Curtius](https://fr.wikipedia.org/wiki/Grand_Curtius), le [musée des Beaux-Arts](https://www.laboverie.com/) et le [musée de la vie wallonne](https://www.provincedeliege.be/viewallonne) à Liège

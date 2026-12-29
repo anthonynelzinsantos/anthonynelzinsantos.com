@@ -16,8 +16,8 @@ aliases: ["/maintenant/aout-2025/","/now/aout-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _The Thursday Murder Club_ de Chris Columbus
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Dept. Q_, la saison 1 de _The Four Seasons_, la saison 3 de _Fisk_ et la saison 1 de _Poker Face_
 - j’ai fait vingt-et-une contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-<!-- archive:fin -->
 - j’ai parcouru 1 668 km en train pour me rendre à Paris, Chantilly, Villers-Cotterêts, Reims et Nancy
+<!-- archive:fin -->
 - j’ai visité l’exposition consacrée aux [*Très riches heures du duc de Berry*](https://fr.wikipedia.org/wiki/Fr%C3%A8res_de_Limbourg) au château de Chantilly
 - j’ai visité la [Cité internationale de la langue française](https://www.cite-langue-francaise.fr/) à Villers-Cotterêts
 - j’ai visité la [basilique Saint-Remi](https://fr.wikipedia.org/wiki/Basilique_Saint-Remi_de_Reims), la [bibliothèque Carnegie](https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_Carnegie_(Reims)) et la [cathédrale Notre-Dame](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Reims) à Reims

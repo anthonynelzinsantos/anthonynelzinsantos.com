@@ -741,5 +741,16 @@
       "source": "https://abatonsrompus.fr/69/"
     }
   ],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2023-09-21",
+      "km": 436,
+      "city": "Paris"
+    },
+    {
+      "date": "2023-09-21",
+      "km": 436
+    }
+  ]
 }

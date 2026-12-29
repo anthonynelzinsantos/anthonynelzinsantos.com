@@ -98,5 +98,16 @@
   "architypes": [],
   "contributions": [],
   "episodes": [],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2016-06-05",
+      "km": 430,
+      "city": "Paris"
+    },
+    {
+      "date": "2016-06-07",
+      "km": 430
+    }
+  ]
 }

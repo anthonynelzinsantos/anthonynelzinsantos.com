@@ -574,5 +574,17 @@
     }
   ],
   "episodes": [],
-  "shows": []
+  "shows": [],
+  "trips": [
+    {
+      "date": "2024-03-24",
+      "km": 140,
+      "city": "Rumilly"
+    },
+    {
+      "date": "2024-03-29",
+      "km": 35,
+      "city": "Chambéry"
+    }
+  ]
 }

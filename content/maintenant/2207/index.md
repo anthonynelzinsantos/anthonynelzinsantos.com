@@ -5,7 +5,7 @@ monthName: "juillet"
 year: 2022
 date: "2022-07-01T12:00:00.000Z"
 month: "2022-07"
-tally: {"films":3,"contributions":50,"épisodes":2}
+tally: {"films":3,"contributions":50,"épisodes":2,"villes":1}
 aliases: ["/maintenant/juillet-2022/"]
 ---
 
@@ -13,4 +13,5 @@ aliases: ["/maintenant/juillet-2022/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Une vie démente_ de Raphaël Balboni et Ann Sirot, _The French Dispatch of the Liberty, Kansas Evening Sun_ de Wes Anderson et _Sauvage_ de Nicolas Devienne
 - j’ai fait cinquante contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré deux épisodes de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 136 km en train pour me rendre à Mâcon
 <!-- archive:fin -->

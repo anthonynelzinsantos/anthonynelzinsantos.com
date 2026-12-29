@@ -12,4 +12,5 @@ aliases: ["/maintenant/mai-2015/"]
 <!-- archive:début -->
 - [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Time_ de Big Daddy Wilson et dix-sept autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _Tracker_ de Mark Knopfler et deux autres albums
+- j’ai parcouru 430 km en train pour rentrer à Lyon
 <!-- archive:fin -->

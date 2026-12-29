@@ -5,10 +5,11 @@ monthName: "avril"
 year: 2019
 date: "2019-04-01T12:00:00.000Z"
 month: "2019-04"
-tally: {"contributions":18}
+tally: {"contributions":18,"villes":2}
 aliases: ["/maintenant/avril-2019/"]
 ---
 
 <!-- archive:début -->
 - j’ai fait dix-huit contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai parcouru 1 348 km en train pour me rendre à Paris et aux Houches
 <!-- archive:fin -->

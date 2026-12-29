@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2023
 date: "2023-12-01T12:00:00.000Z"
 month: "2023-12"
-tally: {"albums":81,"films":2,"séries":2,"contributions":42,"épisodes":1}
+tally: {"albums":81,"films":2,"séries":2,"contributions":42,"épisodes":1,"villes":1}
 aliases: ["/maintenant/decembre-2023/"]
 ---
 
@@ -16,4 +16,5 @@ aliases: ["/maintenant/decembre-2023/"]
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Platonic_ et la saison 3 de _Slow Horses_
 - j’ai fait quarante-deux contributions sur [GitHub](https://github.com/anthonynelzinsantos)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
+- j’ai parcouru 300 km en train pour me rendre à Montélimar
 <!-- archive:fin -->
