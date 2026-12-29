@@ -84,8 +84,10 @@ export function add(months, shelf, item) {
 	const contents = months.get(key);
 	contents[shelf] ??= [];
 
-	const id = identity(shelf, item);
-	const known = contents[shelf].find((x) => identity(shelf, x) === id && x.date === item.date);
+	// StoryGraph respells authors between exports, so on a given day a book is known by its title.
+	const match = (x) => identity(shelf, shelf === "books" ? { title: x.title } : x);
+	const id = match(item);
+	const known = contents[shelf].find((x) => match(x) === id && x.date === item.date);
 	if (known) {
 		let enriched = false;
 		for (const [k, v] of Object.entries(item)) {

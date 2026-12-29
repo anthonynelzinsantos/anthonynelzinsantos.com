@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2026
 date: "2026-12-01T12:00:00.000Z"
 month: "2026-12"
-tally: {"albums":38,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":9,"épisodes":1,"concerts":2}
+tally: {"livres":3,"albums":38,"films":2,"séries":3,"contributions":163,"dispatches":1,"architypes":9,"épisodes":1,"concerts":2}
 photos:
   "2612-1.jpg": "Avant, avant, Lion le melhor !"
   "2612-2.jpg": "Ça ressemble à un accident, mais c’est un « technicentre »."
@@ -13,6 +13,7 @@ photos:
 ---
 
 <!-- archive:début -->
+- [j’ai lu](https://app.thestorygraph.com/profile/z1nz0l1n) _Bicycle Diaries_ de David Byrne, _Shop Different_ de Ron Johnson et _Ways of Seeing_ de John Berger
 - [j’ai écouté](https://www.last.fm/user/z1nz0l1n) _Off The Record_ de Makaya McCraven et trente-deux autres albums
 - [j’ai réécouté](https://www.last.fm/user/z1nz0l1n) _REQUESTS_ de Tsuyoshi Yamamoto Trio et quatre autres albums
 - [j’ai revu](https://letterboxd.com/z1nz0l1n/) _Yes Man_ de Peyton Reed et _The Name of the Rose_ de Jean-Jacques Annaud

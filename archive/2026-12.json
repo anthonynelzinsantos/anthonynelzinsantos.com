@@ -1,5 +1,27 @@
 {
-  "books": [],
+  "books": [
+    {
+      "title": "Bicycle Diaries",
+      "author": "David Byrne",
+      "date": "2026-12-13",
+      "rating": 3,
+      "format": "paperback"
+    },
+    {
+      "title": "Shop Different: How Retail Revealed Apple's Genius",
+      "author": "Ron Johnson",
+      "date": "2026-12-25",
+      "rating": 4,
+      "format": "hardcover"
+    },
+    {
+      "title": "Ways of Seeing",
+      "author": "John Berger",
+      "date": "2026-12-26",
+      "rating": 5,
+      "format": "paperback"
+    }
+  ],
   "albums": [
     {
       "title": "Christmas Vibes (Deluxe Edition)",
