@@ -317,6 +317,15 @@
       "director": "Jean-Jacques Annaud",
       "originalTitle": null,
       "rewatch": true
+    },
+    {
+      "title": "You Can See Everything",
+      "year": 2026,
+      "date": "2026-12-30",
+      "rating": 5,
+      "source": "https://letterboxd.com/z1nz0l1n/film/you-can-see-everything/",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "originalTitle": null
     }
   ],
   "shows": [
@@ -362,6 +371,14 @@
       "title": "New Girl",
       "season": 4,
       "date": "2026-12-29",
+      "rating": 6,
+      "rewatch": true,
+      "showId": 1420
+    },
+    {
+      "title": "New Girl",
+      "season": 5,
+      "date": "2026-12-30",
       "rating": 6,
       "rewatch": true,
       "showId": 1420
@@ -422,6 +439,11 @@
       "title": "contributions du 2026-12-29",
       "date": "2026-12-29",
       "count": 3
+    },
+    {
+      "title": "contributions du 2026-12-30",
+      "date": "2026-12-30",
+      "count": 19
     }
   ],
   "dispatches": [
@@ -476,6 +498,11 @@
       "title": "Caisse d’épargne (Strasbourg)",
       "date": "2026-12-26",
       "source": "https://archityp.es/caisse-depargne-strasbourg/"
+    },
+    {
+      "title": "Coiffure Claude et Christian (Strasbourg)",
+      "date": "2026-12-29",
+      "source": "https://archityp.es/coiffure-claude-et-christian-strasbourg/"
     }
   ],
   "episodes": [
