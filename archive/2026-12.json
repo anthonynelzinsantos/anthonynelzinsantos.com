@@ -295,6 +295,20 @@
       "date": "2026-12-27",
       "tracks": 10,
       "source": "https://www.last.fm/music/Tyreek+McDole/CHROMA"
+    },
+    {
+      "title": "Christmas Interlude - EP",
+      "artist": "Jeremy Pelt",
+      "date": "2026-12-31",
+      "tracks": 5,
+      "source": "https://www.last.fm/music/Jeremy+Pelt/Christmas+Interlude+-+EP"
+    },
+    {
+      "title": "PDXMMXVIII",
+      "artist": "Jeff Parker/Scott Amendola/Paul Bryan",
+      "date": "2026-12-31",
+      "tracks": 5,
+      "source": "https://www.last.fm/music/Jeff+Parker%2FScott+Amendola%2FPaul+Bryan/PDXMMXVIII"
     }
   ],
   "films": [
@@ -325,6 +339,15 @@
       "rating": 5,
       "source": "https://letterboxd.com/z1nz0l1n/film/you-can-see-everything/",
       "director": "Nathan Fielder, Lance Oppenheim",
+      "originalTitle": null
+    },
+    {
+      "title": "Disclosure Day",
+      "year": 2026,
+      "date": "2026-12-31",
+      "rating": 2,
+      "source": "https://letterboxd.com/z1nz0l1n/film/disclosure-day/",
+      "director": "Steven Spielberg",
       "originalTitle": null
     }
   ],
@@ -444,6 +467,11 @@
       "title": "contributions du 2026-12-30",
       "date": "2026-12-30",
       "count": 19
+    },
+    {
+      "title": "contributions du 2026-12-31",
+      "date": "2026-12-31",
+      "count": 1
     }
   ],
   "dispatches": [
