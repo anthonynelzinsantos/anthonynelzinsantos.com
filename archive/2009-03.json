@@ -6,9 +6,33 @@
   "contributions": [],
   "articles": [
     {
+      "title": "#9 - Les trouvailles de MacStyle",
+      "date": "2009-03-01",
+      "source": "http://macstyle.fr/trouvailles/9-les-trouvailles-de-macstyle",
+      "site": "ms"
+    },
+    {
       "title": "Les nouveautés de Safari 4",
       "date": "2009-03-02",
       "source": "http://macstyle.fr/tutos-amp-astuces/les-nouveaut%C3%A9s-de-safari-4",
+      "site": "ms"
+    },
+    {
+      "title": "La bêta de Safari 4 en Français",
+      "date": "2009-03-05",
+      "source": "http://macstyle.fr/astuces/la-beta-de-safari-4-en-francais/",
+      "site": "ms"
+    },
+    {
+      "title": "#28 - Avant le week-end...",
+      "date": "2009-03-06",
+      "source": "http://macstyle.fr/avant-le-week-end/28-avant-le-week-end/",
+      "site": "ms"
+    },
+    {
+      "title": "Les préférences cachées de Safari 4 ß",
+      "date": "2009-03-06",
+      "source": "http://macstyle.fr/astuces/les-preferences-cachees-de-safari-4-s/",
       "site": "ms"
     },
     {
@@ -30,6 +54,12 @@
       "site": "ms"
     },
     {
+      "title": "#29 - Avant le week-end…",
+      "date": "2009-03-13",
+      "source": "http://macstyle.fr/avant-le-week-end/29-avant-le-week-end%e2%80%a6/",
+      "site": "ms"
+    },
+    {
       "title": "#11 - Les trouvailles de MacStyle",
       "date": "2009-03-15",
       "source": "http://macstyle.fr/utilitaires/11-les-trouvailles-de-macstyle",
@@ -48,9 +78,21 @@
       "site": "ms"
     },
     {
+      "title": "#30 - Avant le week-end…",
+      "date": "2009-03-20",
+      "source": "http://macstyle.fr/avant-le-week-end/30-avant-le-week-end%e2%80%a6/",
+      "site": "ms"
+    },
+    {
       "title": "#12 - Les trouvailles de MacStyle",
       "date": "2009-03-22",
       "source": "http://macstyle.fr/petits-logiciels/12-les-trouvailles-de-macstyle",
+      "site": "ms"
+    },
+    {
+      "title": "Ouvrir les Préférences Système sans un clic",
+      "date": "2009-03-25",
+      "source": "http://macstyle.fr/astuces/ouvrir-les-preferences-systeme-sans-un-clic/",
       "site": "ms"
     },
     {

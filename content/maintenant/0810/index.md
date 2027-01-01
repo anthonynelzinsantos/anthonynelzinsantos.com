@@ -5,9 +5,9 @@ monthName: "octobre"
 year: 2008
 date: "2008-10-01T12:00:00.000Z"
 month: "2008-10"
-tally: {"articles":10}
+tally: {"articles":15}
 ---
 
 <!-- archive:début -->
-- j’ai publié dix articles sur _MacStyle_
+- j’ai publié quinze articles sur _MacStyle_
 <!-- archive:fin -->

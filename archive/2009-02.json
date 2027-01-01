@@ -6,15 +6,33 @@
   "contributions": [],
   "articles": [
     {
+      "title": "#5 - Les trouvailles de MacStyle",
+      "date": "2009-02-01",
+      "source": "http://macstyle.fr/trouvailles/5-les-trouvailles-de-macstyle/",
+      "site": "ms"
+    },
+    {
       "title": "La liste des camescopes compatibles avec iMovie '09",
       "date": "2009-02-02",
       "source": "http://macstyle.fr/node/1803",
       "site": "ms"
     },
     {
+      "title": "Changer l'icône d'un dossier ou d'une application sur Mac OS X",
+      "date": "2009-02-03",
+      "source": "http://macstyle.fr/niveau/debutant/changer-licone-dun-dossier-ou-dune-application-sur-mac-os-x/",
+      "site": "ms"
+    },
+    {
       "title": "Les nouveautés de Keynote '09",
       "date": "2009-02-05",
       "source": "http://macstyle.fr/keynote/les-nouveaut%C3%A9s-de-keynote-09",
+      "site": "ms"
+    },
+    {
+      "title": "#25 - Avant le week-end...",
+      "date": "2009-02-06",
+      "source": "http://macstyle.fr/avant-le-week-end/25-avant-le-week-end/",
       "site": "ms"
     },
     {
@@ -36,9 +54,21 @@
       "site": "ms"
     },
     {
+      "title": "La fin de la publicité Google sur MacStyle, c'est pour bientôt !",
+      "date": "2009-02-12",
+      "source": "http://macstyle.fr/blog/la-fin-de-la-publicite-google-sur-macstyle-cest-pour-bientot/",
+      "site": "ms"
+    },
+    {
       "title": "Un semainier dans iCal",
       "date": "2009-02-12",
       "source": "http://macstyle.fr/node/1810",
+      "site": "ms"
+    },
+    {
+      "title": "#26 - Avant le week-end...",
+      "date": "2009-02-13",
+      "source": "http://macstyle.fr/avant-le-week-end/26-avant-le-week-end/",
       "site": "ms"
     },
     {
@@ -48,15 +78,39 @@
       "site": "ms"
     },
     {
-      "title": "#7 - Il n'y a pas que le Web...",
-      "date": "2009-02-28",
-      "source": "http://macstyle.fr/node/1819",
+      "title": "Possibles coupures de MacStyle",
+      "date": "2009-02-18",
+      "source": "http://macstyle.fr/blog/possibles-coupures-de-macstyle/",
       "site": "ms"
     },
     {
-      "title": "#9 - Les trouvailles de MacStyle",
+      "title": "MacStyle : migration en cours",
+      "date": "2009-02-19",
+      "source": "http://macstyle.fr/blog/macstyle-migration-en-cours/",
+      "site": "ms"
+    },
+    {
+      "title": "#27 - Avant le week-end...",
+      "date": "2009-02-20",
+      "source": "http://macstyle.fr/avant-le-week-end/27-avant-le-week-end/",
+      "site": "ms"
+    },
+    {
+      "title": "#8 - Les trouvailles de MacStyle",
+      "date": "2009-02-22",
+      "source": "http://macstyle.fr/trouvailles/8-les-trouvailles-de-macstyle/",
+      "site": "ms"
+    },
+    {
+      "title": "Télécharger le contenu d'un site avec Firefox",
+      "date": "2009-02-24",
+      "source": "http://macstyle.fr/astuces/telecharger-le-contenu-dun-site-avec-firefox/",
+      "site": "ms"
+    },
+    {
+      "title": "#7 - Il n'y a pas que le Web...",
       "date": "2009-02-28",
-      "source": "http://macstyle.fr/trouvailles/9-les-trouvailles-de-macstyle",
+      "source": "http://macstyle.fr/node/1819",
       "site": "ms"
     }
   ],
