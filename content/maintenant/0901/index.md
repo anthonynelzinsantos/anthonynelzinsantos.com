@@ -1,0 +1,13 @@
+---
+title: "Janvier 2009"
+slug: "0901"
+monthName: "janvier"
+year: 2009
+date: "2009-01-01T12:00:00.000Z"
+month: "2009-01"
+tally: {"articles":6}
+---
+
+<!-- archive:début -->
+- j’ai publié six articles sur _MacStyle_
+<!-- archive:fin -->

@@ -18,6 +18,24 @@
       "site": "mg"
     },
     {
+      "title": "Laisser des commentaires au podcast de MacStyle",
+      "date": "2009-09-01",
+      "source": "http://macstyle.fr/node/2077",
+      "site": "ms"
+    },
+    {
+      "title": "Le point sur le 64 bits",
+      "date": "2009-09-01",
+      "source": "http://macstyle.fr/astuces/le-point-sur-le-64-bits",
+      "site": "ms"
+    },
+    {
+      "title": "Les iPhone-killers sont là ?",
+      "date": "2009-09-01",
+      "source": "http://macstyle.fr/node/2078",
+      "site": "ms"
+    },
+    {
       "title": "Les Windows Phone arrivent",
       "date": "2009-09-01",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/les-windows-phone-arrivent/",
@@ -40,6 +58,12 @@
       "date": "2009-09-01",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/un-nouvel-apr-a-lille-bloque-par-apple/",
       "site": "mg"
+    },
+    {
+      "title": "[La HDR sur Mac] La HDR avec Photomatix",
+      "date": "2009-09-02",
+      "source": "http://macstyle.fr/node/2080",
+      "site": "ms"
     },
     {
       "title": "Cult of Mac : Snow Leopard, l'OS pour l'iTablet",
@@ -120,6 +144,12 @@
       "site": "mg"
     },
     {
+      "title": "[La HDR sur Mac] La HDR dans Hydra",
+      "date": "2009-09-04",
+      "source": "http://macstyle.fr/node/2082",
+      "site": "ms"
+    },
+    {
       "title": "BlackBerry Desktop Manager bientôt sur Mac",
       "date": "2009-09-04",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/blackberry-desktop-manager-bientot-sur-mac/",
@@ -150,10 +180,40 @@
       "site": "ig"
     },
     {
+      "title": "Liens du week-end : Snow Leopard, Compétence Mac, livre électronique…",
+      "date": "2009-09-04",
+      "source": "http://macstyle.fr/twitter/liens-du-week-end-snow-leopard-comp%C3%A9tence-mac-livre-%C3%A9lectronique%E2%80%A6",
+      "site": "ms"
+    },
+    {
       "title": "Navigon présente son kit voiture pour iPhone",
       "date": "2009-09-04",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/navigon-presente-son-kit-voiture-pour-iphone/",
       "site": "ig"
+    },
+    {
+      "title": "Qobuz : la musique en haute qualité",
+      "date": "2009-09-04",
+      "source": "http://macstyle.fr/node/2084",
+      "site": "ms"
+    },
+    {
+      "title": "Convertir une vidéo pour l'iPhone / iPod touch avec Film Redux ou PunyVid",
+      "date": "2009-09-05",
+      "source": "http://macstyle.fr/node/2086",
+      "site": "ms"
+    },
+    {
+      "title": "Le retour des jedis de la keynote : c'est pour le 09/09/09",
+      "date": "2009-09-05",
+      "source": "http://macstyle.fr/node/2087",
+      "site": "ms"
+    },
+    {
+      "title": "[La HDR sur Mac] La HDR : quelques ressources supplémentaires",
+      "date": "2009-09-07",
+      "source": "http://macstyle.fr/node/2085",
+      "site": "ms"
     },
     {
       "title": "67 000 MacBooks pour les lycées du Maine",
@@ -216,6 +276,12 @@
       "site": "ig"
     },
     {
+      "title": "Le live de la keynote du 09 septembre : c'est parti !",
+      "date": "2009-09-09",
+      "source": "http://macstyle.fr/node/2089",
+      "site": "ms"
+    },
+    {
       "title": "MacStyle : Suivre le keynote en vidéo",
       "date": "2009-09-09",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/macstyle-suivre-le-keynote-en-video/",
@@ -234,6 +300,24 @@
       "site": "mg"
     },
     {
+      "title": "Concours Cupertino-Bar FlickR : et le gagnant est…",
+      "date": "2009-09-10",
+      "source": "http://macstyle.fr/node/2090",
+      "site": "ms"
+    },
+    {
+      "title": "Si les mélanges Genius (Genius mixes) n'apparaissent pas dans iTunes 9",
+      "date": "2009-09-10",
+      "source": "http://macstyle.fr/node/2091",
+      "site": "ms"
+    },
+    {
+      "title": "Concours Akibag/Crazyphonic/Proporta : et les gagnants sont...",
+      "date": "2009-09-11",
+      "source": "http://macstyle.fr/node/2092",
+      "site": "ms"
+    },
+    {
       "title": "iPhone : Nokia conteste et RIM relativise",
       "date": "2009-09-11",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-nokia-conteste-et-rim-relativise/",
@@ -246,6 +330,18 @@
       "site": "ig"
     },
     {
+      "title": "Le live de l'apérogeek Cupertino Bar (MacStyle / Klakinoumi / Gantis) en vidéo et sur iTunes",
+      "date": "2009-09-11",
+      "source": "http://macstyle.fr/node/2093",
+      "site": "ms"
+    },
+    {
+      "title": "iTunes 9 : passer à l'organisation \"iTunes Media\"",
+      "date": "2009-09-12",
+      "source": "http://macstyle.fr/node/2094",
+      "site": "ms"
+    },
+    {
       "title": "Le démontage de l'iPod touch révèle ses secrets",
       "date": "2009-09-12",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/le-demontage-de-lipod-touch-revele-ses-secrets/",
@@ -256,6 +352,18 @@
       "date": "2009-09-14",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/encore-des-indices-dun-renouvellement-de-lapple-tv/",
       "site": "ig"
+    },
+    {
+      "title": "Organiser vos mails par fil de discussion",
+      "date": "2009-09-14",
+      "source": "http://macstyle.fr/node/2095",
+      "site": "ms"
+    },
+    {
+      "title": "Supprimer la flèche des icônes des alias",
+      "date": "2009-09-14",
+      "source": "http://macstyle.fr/node/2096",
+      "site": "ms"
     },
     {
       "title": "Acorn passe la deuxième",
@@ -282,10 +390,22 @@
       "site": "mg"
     },
     {
+      "title": "Changer toutes les fenêtres d'espace dans Spaces",
+      "date": "2009-09-15",
+      "source": "http://macstyle.fr/node/2098",
+      "site": "ms"
+    },
+    {
       "title": "Chrome : et de trois",
       "date": "2009-09-15",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/chrome-et-de-trois/",
       "site": "mg"
+    },
+    {
+      "title": "Live Cupertino Bar iPod Event 2009 : la galerie photo",
+      "date": "2009-09-15",
+      "source": "http://macstyle.fr/node/2097",
+      "site": "ms"
     },
     {
       "title": "SFR lance ses Illimythics vraiment illimités",
@@ -298,6 +418,18 @@
       "date": "2009-09-15",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/une-nouvelle-beta-pour-seamonkey/",
       "site": "mg"
+    },
+    {
+      "title": "Changer une icône de dossier ou d'application sous Mac OS X Snow Leopard",
+      "date": "2009-09-16",
+      "source": "http://macstyle.fr/node/2099",
+      "site": "ms"
+    },
+    {
+      "title": "J'aurais bien voulu travailler...",
+      "date": "2009-09-16",
+      "source": "http://macstyle.fr/node/2100",
+      "site": "ms"
     },
     {
       "title": "L'iPod touch 3G : 50% plus rapide",
@@ -360,10 +492,22 @@
       "site": "ig"
     },
     {
+      "title": "Retrouver l'origine d'un document",
+      "date": "2009-09-17",
+      "source": "http://macstyle.fr/node/2101",
+      "site": "ms"
+    },
+    {
       "title": "USB Overdrive mis à jour pour Snow Leopard",
       "date": "2009-09-17",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/usb-overdrive-mis-a-jour-pour-snow-leopard/",
       "site": "mg"
+    },
+    {
+      "title": "[Montez vos films avec iMovie] iMovie : importer",
+      "date": "2009-09-18",
+      "source": "http://macstyle.fr/node/2102",
+      "site": "ms"
     },
     {
       "title": "Apple : les analystes sont confiants",
@@ -382,6 +526,12 @@
       "date": "2009-09-18",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/lacie-nouveau-graveur-portable-design/",
       "site": "mg"
+    },
+    {
+      "title": "Les liens du week-end : Comp' Mac, Klaki', Iconpaper, tutoriels et astuces",
+      "date": "2009-09-18",
+      "source": "http://macstyle.fr/node/2103",
+      "site": "ms"
     },
     {
       "title": "Mariner Calc en 2.0",
@@ -414,6 +564,24 @@
       "site": "mg"
     },
     {
+      "title": "Samedi c'est goodies : le fond d'écran \"MacStyle Carbon\"",
+      "date": "2009-09-19",
+      "source": "http://macstyle.fr/node/2104",
+      "site": "ms"
+    },
+    {
+      "title": "Et un Magsafe mort, un…",
+      "date": "2009-09-20",
+      "source": "http://macstyle.fr/magsafe/et-un-magsafe-mort-un%E2%80%A6",
+      "site": "ms"
+    },
+    {
+      "title": "Live Cupertino Bar iPod Event 2009 : l'interview bonus",
+      "date": "2009-09-21",
+      "source": "http://macstyle.fr/macstyle/live-cupertino-bar-ipod-event-2009-linterview-bonus",
+      "site": "ms"
+    },
+    {
       "title": "La tablette en retard, l'Apple TV en avance ?",
       "date": "2009-09-22",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/la-tablette-en-retard-lapple-tv-en-avance/",
@@ -430,6 +598,12 @@
       "date": "2009-09-23",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-deja-encore-en-vacances/",
       "site": "mg"
+    },
+    {
+      "title": "Apple, après demain : quand une bande de geeks gribouille de la SF",
+      "date": "2009-09-23",
+      "source": "http://macstyle.fr/sf/apple-apr%C3%A8s-demain-quand-une-bande-de-geeks-gribouille-de-la-sf",
+      "site": "ms"
     },
     {
       "title": "Google Picasa 3.5 : la fin de la bêta",
@@ -450,10 +624,22 @@
       "site": "ig"
     },
     {
+      "title": "Le push mail, push calendrier et push contacts gratuit avec GMail : enfin dispo !",
+      "date": "2009-09-23",
+      "source": "http://macstyle.fr/node/2108",
+      "site": "ms"
+    },
+    {
       "title": "Nokia sur le point de racheter Palm ?",
       "date": "2009-09-23",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/nokia-sur-le-point-de-racheter-palm/",
       "site": "mg"
+    },
+    {
+      "title": "Picasa 3.5 pour Mac",
+      "date": "2009-09-23",
+      "source": "http://macstyle.fr/node/2107",
+      "site": "ms"
     },
     {
       "title": "Un 46ème Apple Store en Californie",
@@ -516,6 +702,12 @@
       "site": "mg"
     },
     {
+      "title": "La MacStyle Machine a un nouveau MagSafe",
+      "date": "2009-09-25",
+      "source": "http://macstyle.fr/pas-content/la-macstyle-machine-un-nouveau-magsafe",
+      "site": "ms"
+    },
+    {
       "title": "Des développeurs de Mozilla rejoignent Palm et taclent Apple",
       "date": "2009-09-26",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/des-developpeurs-de-mozilla-rejoignent-palm-et-taclent-apple/",
@@ -526,6 +718,12 @@
       "date": "2009-09-26",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/du-cote-des-apple-store-americains-travaux-et-manifestations/",
       "site": "mg"
+    },
+    {
+      "title": "#13 - Il n'y a pas que le web...",
+      "date": "2009-09-28",
+      "source": "http://macstyle.fr/node/2113",
+      "site": "ms"
     },
     {
       "title": "Adobe CS5 et le 64 bits : quelques informations",
@@ -568,6 +766,18 @@
       "date": "2009-09-30",
       "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-os-40-de-parts-de-marche/",
       "site": "ig"
+    },
+    {
+      "title": "Les rayons X de Quicklook / Coup d'oeil",
+      "date": "2009-09-30",
+      "source": "http://macstyle.fr/node/2115",
+      "site": "ms"
+    },
+    {
+      "title": "Microsoft Courier : j'aime !",
+      "date": "2009-09-30",
+      "source": "http://macstyle.fr/node/2114",
+      "site": "ms"
     },
     {
       "title": "Mise à jour mineure pour Camino",

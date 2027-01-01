@@ -5,9 +5,9 @@ monthName: "décembre"
 year: 2008
 date: "2008-12-01T12:00:00.000Z"
 month: "2008-12"
-tally: {"articles":1}
+tally: {"articles":5}
 ---
 
 <!-- archive:début -->
-- j’ai publié un article sur [_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/)
+- j’ai publié cinq articles sur [_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/) et _MacStyle_
 <!-- archive:fin -->

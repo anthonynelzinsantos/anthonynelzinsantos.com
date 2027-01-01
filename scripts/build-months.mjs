@@ -90,6 +90,7 @@ const PUBLICATIONS = {
 	mzd: "[_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/)",
 	cm: "[_Cartel Mère_](https://4rch1v3.z1nz0l1n.com/cm/)",
 	mk: "[_Moka Moka_](https://4rch1v3.z1nz0l1n.com/mk/)",
+	ms: "_MacStyle_",
 	mg: "_MacGeneration_",
 	ig: "_iGeneration_",
 	wg: "_WatchGeneration_",

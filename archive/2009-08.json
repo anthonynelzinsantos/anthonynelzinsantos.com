@@ -6,16 +6,202 @@
   "contributions": [],
   "articles": [
     {
+      "title": "Quelques nouvelles... [Août 2009]",
+      "date": "2009-08-01",
+      "source": "http://macstyle.fr/node/2039",
+      "site": "ms"
+    },
+    {
+      "title": "Mac Bundle Box : 12 applications pour 35€ !",
+      "date": "2009-08-03",
+      "source": "http://macstyle.fr/node/2040",
+      "site": "ms"
+    },
+    {
+      "title": "The Mac Sale : 10 applications pour 35€ !",
+      "date": "2009-08-03",
+      "source": "http://macstyle.fr/node/2041",
+      "site": "ms"
+    },
+    {
+      "title": "[La HDR sur Mac] La HDR dans Photoshop",
+      "date": "2009-08-07",
+      "source": "http://macstyle.fr/node/2043",
+      "site": "ms"
+    },
+    {
+      "title": "12 thèmes pour votre iPhone / iPod Touch",
+      "date": "2009-08-11",
+      "source": "http://macstyle.fr/iphone/12-th%C3%A8mes-pour-votre-iphone-ipod-touch",
+      "site": "ms"
+    },
+    {
+      "title": "A propos des caméras compatibles USB Video Class",
+      "date": "2009-08-14",
+      "source": "http://macstyle.fr/astuces/propos-des-cam%C3%A9ras-compatibles-usb-video-class",
+      "site": "ms"
+    },
+    {
+      "title": "Je pars en live avec Gantis et MacJT",
+      "date": "2009-08-15",
+      "source": "http://macstyle.fr/node/2050",
+      "site": "ms"
+    },
+    {
+      "title": "MacStyle : le demi-million !",
+      "date": "2009-08-15",
+      "source": "http://macstyle.fr/node/2049",
+      "site": "ms"
+    },
+    {
+      "title": "Le live Gantis / MacJT / MacStyle : Snow Leopard, iPod Event, Mac Tablet",
+      "date": "2009-08-17",
+      "source": "http://macstyle.fr/node/2051",
+      "site": "ms"
+    },
+    {
+      "title": "Google Chrome : la version complète sur Mac",
+      "date": "2009-08-18",
+      "source": "http://macstyle.fr/node/2053",
+      "site": "ms"
+    },
+    {
+      "title": "Précisions sur l'installation de Snow Leopard",
+      "date": "2009-08-18",
+      "source": "http://macstyle.fr/node/2052",
+      "site": "ms"
+    },
+    {
+      "title": "Disk Inventory X : faites de la place sur votre Mac",
+      "date": "2009-08-20",
+      "source": "http://macstyle.fr/node/2054",
+      "site": "ms"
+    },
+    {
+      "title": "30 fonds d'écran très colorés",
+      "date": "2009-08-21",
+      "source": "http://macstyle.fr/node/2058",
+      "site": "ms"
+    },
+    {
       "title": "Apple : après l'iPhone, un téléviseur d'ici 2011 ?",
       "date": "2009-08-21",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-apres-liphone-un-televiseur-dici-2011/",
       "site": "mg"
     },
     {
+      "title": "Geektool",
+      "date": "2009-08-21",
+      "source": "http://macstyle.fr/node/2056",
+      "site": "ms"
+    },
+    {
+      "title": "Paparazzi : capturez une page Web complète",
+      "date": "2009-08-21",
+      "source": "http://macstyle.fr/node/2055",
+      "site": "ms"
+    },
+    {
+      "title": "[Le Mac... zen] Taggez vos fichiers pour rendre Spotlight plus efficace !",
+      "date": "2009-08-24",
+      "source": "http://macstyle.fr/node/2059",
+      "site": "ms"
+    },
+    {
+      "title": "Les nouveautés de Snow Leopard",
+      "date": "2009-08-24",
+      "source": "http://macstyle.fr/node/2061",
+      "site": "ms"
+    },
+    {
+      "title": "Trouvailles : Impression, Parallels, Movement, Snow Leopard",
+      "date": "2009-08-24",
+      "source": "http://macstyle.fr/node/2060",
+      "site": "ms"
+    },
+    {
+      "title": "100.000 icônes à votre disposition",
+      "date": "2009-08-25",
+      "source": "http://macstyle.fr/node/2062",
+      "site": "ms"
+    },
+    {
+      "title": "Snow Leopard : le pack familial 5 licences",
+      "date": "2009-08-25",
+      "source": "http://macstyle.fr/node/2063",
+      "site": "ms"
+    },
+    {
+      "title": "Dans quels cas attendre avant de passer à Snow Leopard ?",
+      "date": "2009-08-26",
+      "source": "http://macstyle.fr/node/2065",
+      "site": "ms"
+    },
+    {
+      "title": "La guerre des logiciels de screencasting ?",
+      "date": "2009-08-26",
+      "source": "http://macstyle.fr/node/2064",
+      "site": "ms"
+    },
+    {
+      "title": "Snow Leopard pour les utilisateurs de Tiger ? 29€ aussi !",
+      "date": "2009-08-27",
+      "source": "http://macstyle.fr/node/2066",
+      "site": "ms"
+    },
+    {
+      "title": "#52 - Avant le week-end... : Mellow Yellow",
+      "date": "2009-08-28",
+      "source": "http://macstyle.fr/node/2070",
+      "site": "ms"
+    },
+    {
+      "title": "Comment je compte installer Snow Leopard, et pourquoi",
+      "date": "2009-08-28",
+      "source": "http://macstyle.fr/node/2068",
+      "site": "ms"
+    },
+    {
+      "title": "Snow MacStyle est là !",
+      "date": "2009-08-28",
+      "source": "http://macstyle.fr/node/2067",
+      "site": "ms"
+    },
+    {
+      "title": "53 polices de caractères gratuites !",
+      "date": "2009-08-29",
+      "source": "http://macstyle.fr/node/2071",
+      "site": "ms"
+    },
+    {
+      "title": "#12 - Il n'y a pas que le web...",
+      "date": "2009-08-30",
+      "source": "http://macstyle.fr/node/2073",
+      "site": "ms"
+    },
+    {
+      "title": "Des fonds d'écran adaptés au multi-écran",
+      "date": "2009-08-30",
+      "source": "http://macstyle.fr/node/2072",
+      "site": "ms"
+    },
+    {
+      "title": "Jailbreaker son iPhone EDGE, 3G ou 3GS ou son iPod Touch sous l'iPhone OS 3 (3.0.1) avec RedSnow",
+      "date": "2009-08-30",
+      "source": "http://macstyle.fr/iphone/jailbreaker-son-iphone-edge-3g-ou-3gs-ou-son-ipod-touch-sous-liphone-os-3-301-avec-redsnow",
+      "site": "ms"
+    },
+    {
       "title": "L'Apple Store de Regent St. : plus profitable qu'Harrods",
       "date": "2009-08-31",
       "source": "https://4rch1v3.z1nz0l1n.com/mg/lapple-store-de-regent-st-plus-profitable-quharrods/",
       "site": "mg"
+    },
+    {
+      "title": "Retrouvez-moi sur MacGé ! + Le live du 9 septembre, c'est confirmé !",
+      "date": "2009-08-31",
+      "source": "http://macstyle.fr/macg%C3%A9n%C3%A9ration/retrouvez-moi-sur-macg%C3%A9-le-live-du-9-septembre-cest-confirm%C3%A9",
+      "site": "ms"
     },
     {
       "title": "Snow Leopard : de petits ajustements pratiques",

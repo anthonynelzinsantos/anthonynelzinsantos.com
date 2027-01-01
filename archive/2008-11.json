@@ -1,0 +1,47 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Tutoriel vidéo - Personnaliser l'aspect d'une page iWeb : textes, photos et objets",
+      "date": "2008-11-04",
+      "source": "http://macstyle.fr/node/1751",
+      "site": "ms"
+    },
+    {
+      "title": "SFR lève toute restriction sur le mail sur iPhone",
+      "date": "2008-11-07",
+      "source": "http://macstyle.fr/node/1752",
+      "site": "ms"
+    },
+    {
+      "title": "#3bis - Il n’y a pas que le Web dans la vie…",
+      "date": "2008-11-09",
+      "source": "http://macstyle.fr/ya-pas-que-le-web/3bis-il-n%E2%80%99y-pas-que-le-web-dans-la-vie%E2%80%A6",
+      "site": "ms"
+    },
+    {
+      "title": "Tutoriel vidéo - Créer une sonnerie pour iPhone avec Audiko.net",
+      "date": "2008-11-11",
+      "source": "http://macstyle.fr/node/1754",
+      "site": "ms"
+    },
+    {
+      "title": "Applications : mon top 10",
+      "date": "2008-11-12",
+      "source": "http://macstyle.fr/node/1755",
+      "site": "ms"
+    },
+    {
+      "title": "Bienvenue à MacSign !",
+      "date": "2008-11-16",
+      "source": "http://macstyle.fr/node/1757",
+      "site": "ms"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

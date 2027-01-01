@@ -5,9 +5,9 @@ monthName: "septembre"
 year: 2009
 date: "2009-09-01T12:00:00.000Z"
 month: "2009-09"
-tally: {"articles":96}
+tally: {"articles":131}
 ---
 
 <!-- archive:début -->
-- j’ai publié quatre-vingt-seize articles sur _MacGeneration_ et _iGeneration_
+- j’ai publié cent-trente-et-un articles sur _MacStyle_, _MacGeneration_ et _iGeneration_
 <!-- archive:fin -->

@@ -6,10 +6,34 @@
   "contributions": [],
   "articles": [
     {
+      "title": "#4 - Il n'y a pas que le Web dans la vie...",
+      "date": "2008-12-02",
+      "source": "http://macstyle.fr/ya-pas-que-le-web/4-il-ny-pas-que-le-web-dans-la-vie",
+      "site": "ms"
+    },
+    {
       "title": "Loi de Murphy",
       "date": "2008-12-07",
       "source": "https://4rch1v3.z1nz0l1n.com/mzd/loi-murphy/",
       "site": "mzd"
+    },
+    {
+      "title": "#4bis - Il n'y pas que le Web dans la vie...",
+      "date": "2008-12-12",
+      "source": "http://macstyle.fr/node/1766",
+      "site": "ms"
+    },
+    {
+      "title": "Tutoriel vidéo - Renommer des fichiers en masse avec Automator",
+      "date": "2008-12-17",
+      "source": "http://macstyle.fr/node/1768",
+      "site": "ms"
+    },
+    {
+      "title": "Bloquer les communications entre les serveurs d'Adobe et votre Mac",
+      "date": "2008-12-21",
+      "source": "http://macstyle.fr/node/1769",
+      "site": "ms"
     }
   ],
   "architypes": [],
