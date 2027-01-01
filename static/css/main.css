@@ -500,7 +500,9 @@ summary,
 	font-size: var(--scale-xs);
 }
 .siblings a { color: var(--muted); }
-.siblings i { font-style: normal; padding: 0 .4rem; }
+.siblings i { font-style: normal; }
+.siblings__prev i::after,
+.siblings__next i::before { content: "\00a0"; }
 
 .siblings__all { text-align: center; }
 

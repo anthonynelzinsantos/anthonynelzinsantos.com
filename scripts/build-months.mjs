@@ -85,7 +85,6 @@ const PROFILES = {
 	albums: "https://www.last.fm/user/z1nz0l1n",
 };
 
-// Harvested articles carry no site: they come from Z1NZ0L1N.
 const PUBLICATIONS = {
 	z1nz0l1n: "[_Z1NZ0L1N_](https://z1nz0l1n.com/)",
 	mzd: "[_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/)",
