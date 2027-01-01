@@ -2,7 +2,56 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "En changeant la licence de CUPS, Apple poursuit sa purge anti-GPL",
+      "date": "2017-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/en-changeant-la-licence-de-cups-apple-poursuit-sa-purge-anti-gpl/",
+      "site": "mg"
+    },
+    {
+      "title": "HP, Lenovo : des PC pour concurrencer l’iMac Pro… et préfigurer le Mac Pro",
+      "date": "2017-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/hp-lenovo-des-pc-pour-concurrencer-limac-pro-et-prefigurer-le-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Steel HR : Nokia relance sa montre connectée à aiguilles",
+      "date": "2017-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/steel-hr-nokia-relance-sa-montre-connectee-a-aiguilles/",
+      "site": "wg"
+    },
+    {
+      "title": "Apple pousse à l’installation de macOS High Sierra",
+      "date": "2017-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-pousse-a-linstallation-de-macos-high-sierra/",
+      "site": "mg"
+    },
+    {
+      "title": "À propos de notre site",
+      "date": "2017-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/a-propos-de-notre-site/",
+      "site": "wg"
+    },
+    {
+      "title": "Orange Bank, la banque bancale",
+      "date": "2017-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-bank-la-banque-bancale/",
+      "site": "ig"
+    },
+    {
+      "title": "Baselworld : la grande foire de l’horlogerie patraque",
+      "date": "2017-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/baselworld-la-grande-foire-de-lhorlogerie-patraque/",
+      "site": "wg"
+    },
+    {
+      "title": "iPhone X : quelle assurance choisir ?",
+      "date": "2017-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-x-quelle-assurance-choisir/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -18,9 +18,9 @@ other = "séries"
 one = "contribution"
 other = "contributions"
 
-[dispatches]
-one = "dispatch"
-other = "dispatches"
+[articles]
+one = "article"
+other = "articles"
 
 [architypes]
 one = "architype"

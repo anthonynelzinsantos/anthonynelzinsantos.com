@@ -652,7 +652,152 @@
       "originalTitle": "La Revanche des Crevettes Pailletées"
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "AirPods Pro 2.5 : test du boitier USB-C et de l’audio adaptatif",
+      "date": "2023-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/airpods-pro-2-5-test-du-boitier-usb-c-et-de-laudio-adaptatif/",
+      "site": "wg"
+    },
+    {
+      "title": "Le marketing de la peur",
+      "date": "2023-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/marketing-peur/",
+      "site": "mzd"
+    },
+    {
+      "title": "Audiomovers : un nouveau plugin pour améliorer les pistes Dolby Atmos dans Apple Music",
+      "date": "2023-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/audiomovers-un-nouveau-plugin-pour-ameliorer-les-pistes-dolby-atmos-dans-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Floorp : un nouveau navigateur « privé et flexible » basé sur Firefox ESR",
+      "date": "2023-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/floorp-un-nouveau-navigateur-prive-et-flexible-base-sur-firefox-esr/",
+      "site": "mg"
+    },
+    {
+      "title": "À Besançon, SilMach réinvente le moteur des montres pour relancer les montres connectées hybrides",
+      "date": "2023-10-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/a-besancon-silmach-reinvente-le-moteur-des-montres-pour-relancer-les-montres/",
+      "site": "wg"
+    },
+    {
+      "title": "iMac 24″ : de l’impatience (pour un modèle M3) à la rumeur (d’un modèle M2)",
+      "date": "2023-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/imac-24-de-limpatience-pour-un-modele-m3-a-la-rumeur-dun-modele-m2/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 17.1 : la mise à jour corrective pour le DAS de l’iPhone 12 disponible « au plus tard le 24 octobre »",
+      "date": "2023-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-1-la-mise-a-jour-corrective-pour-le-das-de-liphone-12-disponible-au-plus/",
+      "site": "ig"
+    },
+    {
+      "title": "Je veux le.top : le classement des meilleurs SSD portables entièrement chamboulé",
+      "date": "2023-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/je-veux-le-top-le-classement-des-meilleurs-ssd-portables-entierement-chamboule/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Contrôle intelligent de la climatisation V3+ de Tado",
+      "date": "2023-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-controle-intelligent-de-la-climatisation-v3-de-tado/",
+      "site": "ig"
+    },
+    {
+      "title": "UWB : vers la standardisation d’un protocole audio lossless à faible latence",
+      "date": "2023-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/uwb-vers-la-standardisation-dun-protocole-audio-lossless-a-faible-latence/",
+      "site": "wg"
+    },
+    {
+      "title": "MacGeneration abandonne Google Analytics",
+      "date": "2023-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-abandonne-google-analytics/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 15 Pro : le grand flou de l’appareil photo",
+      "date": "2023-10-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-15-pro-le-grand-flou-de-lappareil-photo/",
+      "site": "ig"
+    },
+    {
+      "title": "AR/VR : la FCC autorise l’utilisation du Wi-Fi 6E VLP",
+      "date": "2023-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/ar-vr-la-fcc-autorise-lutilisation-du-wi-fi-6e-vlp/",
+      "site": "wg"
+    },
+    {
+      "title": "Brevets : conduire sans les mains, sans les fenêtres, mais avec un Vision Pro",
+      "date": "2023-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/brevets-conduire-sans-les-mains-sans-les-fenetres-mais-avec-un-vision-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Ingénieure informaticienne, elle est…",
+      "date": "2023-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/evans-broadband/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le bonus réparation sera « élargi et augmenté » en 2024 pour couvrir la casse accidentelle des écrans de smartphone",
+      "date": "2023-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-bonus-reparation-sera-elargi-et-augmente-en-2024-pour-couvrir-la-casse/",
+      "site": "ig"
+    },
+    {
+      "title": "Nighthawk RS700S : le premier routeur Wi-Fi 7 de Netgear est disponible en précommande",
+      "date": "2023-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nighthawk-rs700s-le-premier-routeur-wi-fi-7-de-netgear-est-disponible-en/",
+      "site": "mg"
+    },
+    {
+      "title": "Test des Transcend ESD300 et ESD310C : est-ce une clé USB ? un SSD ? les deux ?",
+      "date": "2023-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-des-transcend-esd300-et-esd310c-est-ce-une-cle-usb-un-ssd-les-deux/",
+      "site": "mg"
+    },
+    {
+      "title": "Correcteur : Druide déverse son WebElixir dans Antidote",
+      "date": "2023-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/correcteur-druide-deverse-son-webelixir-dans-antidote/",
+      "site": "mg"
+    },
+    {
+      "title": "XPAN : Qualcomm connecte les écouteurs en Wi-Fi à basse consommation",
+      "date": "2023-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/xpan-qualcomm-connecte-les-ecouteurs-en-wi-fi-a-basse-consommation/",
+      "site": "wg"
+    },
+    {
+      "title": "Safari 17.1 améliore le streaming vidéo sur iPhone",
+      "date": "2023-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/safari-17-1-ameliore-le-streaming-video-sur-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple met bien en place un mécanisme pour mettre à jour les iPhone avant l’ouverture de leur boite",
+      "date": "2023-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-met-bien-en-place-un-mecanisme-pour-mettre-a-jour-les-iphone-avant/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 17.2 et l’application Journal disponibles en bêta publique",
+      "date": "2023-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-2-et-lapplication-journal-disponibles-en-beta-publique/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS Sonoma 14.2 disponible en bêta publique",
+      "date": "2023-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-sonoma-14-2-disponible-en-beta-publique/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -2,7 +2,158 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "L’année 2019 en livres",
+      "date": "2020-01-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/livres-2019/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : c’est dans la boite",
+      "date": "2020-01-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-cest-dans-la-boite/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : des cartes graphiques surpuissantes… pour les applications compatibles avec Metal",
+      "date": "2020-01-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-des-cartes-graphiques-surpuissantes-pour-les-applications/",
+      "site": "mg"
+    },
+    {
+      "title": "Du (re)design en public",
+      "date": "2020-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/redesign-public/",
+      "site": "mzd"
+    },
+    {
+      "title": "Lentement (1)",
+      "date": "2020-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-1/",
+      "site": "mzd"
+    },
+    {
+      "title": "Avec la ScanWatch, Withings assure détecter l’apnée du sommeil",
+      "date": "2020-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/avec-la-scanwatch-withings-assure-detecter-lapnee-du-sommeil/",
+      "site": "wg"
+    },
+    {
+      "title": "Suunto adopte le Wear OS de Google",
+      "date": "2020-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/suunto-adopte-le-wear-os-de-google/",
+      "site": "wg"
+    },
+    {
+      "title": "Wi-Fi 6E : le Wi-Fi 6 dans la bande des 6 GHz",
+      "date": "2020-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wi-fi-6e-le-wi-fi-6-dans-la-bande-des-6-ghz/",
+      "site": "mg"
+    },
+    {
+      "title": "Wacom One : un « écran interactif » à 399 €",
+      "date": "2020-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wacom-one-un-ecran-interactif-a-399/",
+      "site": "mg"
+    },
+    {
+      "title": "De la lenteur perçue des ordinateurs",
+      "date": "2020-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lenteur-percue/",
+      "site": "mzd"
+    },
+    {
+      "title": "Un SSD portable de 8 To (bientôt) chez SanDisk",
+      "date": "2020-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ssd-portable-de-8-to-bientot-chez-sandisk/",
+      "site": "mg"
+    },
+    {
+      "title": "Ruined by Design",
+      "date": "2020-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/monteiro-ruined/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : les processeurs Xeon W jouent à cache-cache",
+      "date": "2020-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-les-processeurs-xeon-w-jouent-a-cache-cache/",
+      "site": "mg"
+    },
+    {
+      "title": "Test des « films de confidentialité » Belkin Invisiglass Ultra Privacy et Moshi IonGlass Privacy",
+      "date": "2020-01-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-des-films-de-confidentialite-belkin-invisiglass-ultra-privacy-et-moshi/",
+      "site": "ig"
+    },
+    {
+      "title": "Des batteries souples (et violettes)",
+      "date": "2020-01-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batteries-souples/",
+      "site": "mzd"
+    },
+    {
+      "title": "iPhone reconditionnés : Remade repris, 211 salariés licenciés",
+      "date": "2020-01-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-reconditionnes-remade-repris-211-salaries-licencies/",
+      "site": "ig"
+    },
+    {
+      "title": "Lentement (2)",
+      "date": "2020-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment Tim Cook a mis en service la nouvelle Apple",
+      "date": "2020-01-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-tim-cook-a-mis-en-service-la-nouvelle-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : un système de refroidissement à toute épreuve",
+      "date": "2020-01-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-un-systeme-de-refroidissement-a-toute-epreuve/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment réaliser une sauvegarde chiffrée de votre iPhone ou de votre iPad sur votre Mac",
+      "date": "2020-01-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-realiser-une-sauvegarde-chiffree-de-votre-iphone-ou-de-votre-ipad-sur/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone : ce qui n’est pas chiffré, ce qui l’est, et ce que cela signifie pour vos données",
+      "date": "2020-01-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-ce-qui-nest-pas-chiffre-ce-qui-lest-et-ce-que-cela-signifie-pour-vos/",
+      "site": "ig"
+    },
+    {
+      "title": "Du travail sur l’iPad (2)",
+      "date": "2020-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/travail-ipad-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du « retour » du livre imprimé",
+      "date": "2020-01-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/retour-livre/",
+      "site": "mzd"
+    },
+    {
+      "title": "10 ans de l'iPad : j’ai réussi à travailler avec mon iPad… en 2010 !",
+      "date": "2020-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/10-ans-de-lipad-jai-reussi-a-travailler-avec-mon-ipad-en-2010/",
+      "site": "ig"
+    },
+    {
+      "title": "Belgique : Switch ferme cinq boutiques et devrait changer de mains",
+      "date": "2020-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/belgique-switch-ferme-cinq-boutiques-et-devrait-changer-de-mains/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

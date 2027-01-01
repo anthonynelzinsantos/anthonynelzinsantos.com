@@ -2,7 +2,188 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "De « l’Airbus des batteries » (2)",
+      "date": "2019-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/airbus-batteries-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Des profils vestigiaux",
+      "date": "2019-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/profils-vestigiaux/",
+      "site": "mzd"
+    },
+    {
+      "title": "Et si le futur de macOS ressemblait à ça ?",
+      "date": "2019-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/et-si-le-futur-de-macos-ressemblait-a-ca/",
+      "site": "mg"
+    },
+    {
+      "title": "Neil Gaiman sur les stylos-plumes",
+      "date": "2019-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/neil-gaiman/",
+      "site": "mzd"
+    },
+    {
+      "title": "Steel HR Sapphire Signature : Withings (re)monte en gamme",
+      "date": "2019-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/steel-hr-sapphire-signature-withings-re-monte-en-gamme/",
+      "site": "wg"
+    },
+    {
+      "title": "LaTeX : la distribution MacTeX 2019 est disponible",
+      "date": "2019-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/latex-la-distribution-mactex-2019-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Mateusz Urbanowicz sur l’« équipement durable »",
+      "date": "2019-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mateusz-urbanowicz/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de la Withings Move, la montre connectée « Made in France »",
+      "date": "2019-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-de-la-withings-move-la-montre-connectee-made-in-france/",
+      "site": "wg"
+    },
+    {
+      "title": "Tim Cook: The Genius Who Took Apple to the Next Level",
+      "date": "2019-05-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/kahney-cook/",
+      "site": "mzd"
+    },
+    {
+      "title": "Des audinateurs",
+      "date": "2019-05-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/audinateurs/",
+      "site": "mzd"
+    },
+    {
+      "title": "Wacom revoit sa petite tablette graphique Intuos Pro",
+      "date": "2019-05-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wacom-revoit-sa-petite-tablette-graphique-intuos-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’inanité du démantèlement de Facebook",
+      "date": "2019-05-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/demantelement-facebook/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la démocratie assistée par ordinateur",
+      "date": "2019-05-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/vote-microsoft/",
+      "site": "mzd"
+    },
+    {
+      "title": "Architecture : Epic Games achète Twinmotion… et le rend gratuit",
+      "date": "2019-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/architecture-epic-games-achete-twinmotion-et-le-rend-gratuit/",
+      "site": "mg"
+    },
+    {
+      "title": "Des batteries au chrome et au brome financées par l’Armée de Terre américaine",
+      "date": "2019-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batteries-halogenes/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les AirPods, talon d’Achille de la démarche environnementale d’Apple",
+      "date": "2019-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/les-airpods-talon-dachille-de-la-demarche-environnementale-dapple/",
+      "site": "wg"
+    },
+    {
+      "title": "Autoportrait de l’auteur en coureur de fond",
+      "date": "2019-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/murakami-autoportrait/",
+      "site": "mzd"
+    },
+    {
+      "title": "Microsoft : du libre pour azurer le futur",
+      "date": "2019-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-du-libre-pour-azurer-le-futur/",
+      "site": "mg"
+    },
+    {
+      "title": "Recherche : Qwant s’allie avec Microsoft pour contrer Google",
+      "date": "2019-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/recherche-qwant-sallie-avec-microsoft-pour-contrer-google/",
+      "site": "mg"
+    },
+    {
+      "title": "Du retard des intelligences artificielles généralistes",
+      "date": "2019-05-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ai-generaliste/",
+      "site": "mzd"
+    },
+    {
+      "title": "Claviers Apple : l’effet papillon",
+      "date": "2019-05-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/claviers-apple-leffet-papillon/",
+      "site": "mg"
+    },
+    {
+      "title": "FileMaker 18 : plus de sécurité et plus de scripts pour créer des applications métier",
+      "date": "2019-05-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/filemaker-18-plus-de-securite-et-plus-de-scripts-pour-creer-des-applications/",
+      "site": "mg"
+    },
+    {
+      "title": "PPACA : Apple milite pour un web plus privé… mais pas sans pubs",
+      "date": "2019-05-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ppaca-apple-milite-pour-un-web-plus-prive-mais-pas-sans-pubs/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro 2019 : prise en main et premiers tests",
+      "date": "2019-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2019-prise-en-main-et-premiers-tests/",
+      "site": "mg"
+    },
+    {
+      "title": "Antidote/ProLexis : quel est le meilleur correcteur orthographique pour Mac ?",
+      "date": "2019-05-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-prolexis-quel-est-le-meilleur-correcteur-orthographique-pour-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Ulysses : vue scindée sur iPad et publication sur Ghost",
+      "date": "2019-05-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ulysses-vue-scindee-sur-ipad-et-publication-sur-ghost/",
+      "site": "ig"
+    },
+    {
+      "title": "Clavier papillon : quelles différences entre les trois générations ?",
+      "date": "2019-05-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/clavier-papillon-quelles-differences-entre-les-trois-generations/",
+      "site": "mg"
+    },
+    {
+      "title": "Test des MacBook Pro 13\" et 15\" 2019",
+      "date": "2019-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-des-macbook-pro-13-et-15-2019/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu et premiers tests de l’iPod touch 7G",
+      "date": "2019-05-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-et-premiers-tests-de-lipod-touch-7g/",
+      "site": "ig"
+    },
+    {
+      "title": "HelloEdit : écris en Markdown comme en 1984",
+      "date": "2019-05-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/helloedit-ecris-en-markdown-comme-en-1984/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

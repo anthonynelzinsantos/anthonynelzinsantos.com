@@ -2,7 +2,152 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Amazon EC2 : des Mac mini dans le nuage pour les développeurs",
+      "date": "2020-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/amazon-ec2-des-mac-mini-dans-le-nuage-pour-les-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Silicon : comment restaurer un Mac et réinstaller macOS",
+      "date": "2020-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-comment-restaurer-un-mac-et-reinstaller-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "De la subjugation du web par l’industrie publicitaire",
+      "date": "2020-12-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/subjugation-web/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du blog comme wiki personnel",
+      "date": "2020-12-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/blog-wiki/",
+      "site": "mzd"
+    },
+    {
+      "title": "SpO2 : qu’est-ce que c’est ? Pourquoi la mesurer ?",
+      "date": "2020-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/spo2-quest-ce-que-cest-pourquoi-la-mesurer/",
+      "site": "wg"
+    },
+    {
+      "title": "Des audinateurs (2)",
+      "date": "2020-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/audinateurs-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Oblivious DoH : avec le soutien d’Apple, Cloudflare veut renforcer la confidentialité de la navigation web",
+      "date": "2020-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/oblivious-doh-avec-le-soutien-dapple-cloudflare-veut-renforcer-la/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Logitech Ergo M575 : pour les curieux du trackball",
+      "date": "2020-12-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-logitech-ergo-m575-pour-les-curieux-du-trackball/",
+      "site": "mg"
+    },
+    {
+      "title": "Du DTK au Mac mini, comment un iPad déguisé est devenu un Mac",
+      "date": "2020-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/du-dtk-au-mac-mini-comment-un-ipad-deguise-est-devenu-un-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "RISC-V : Micro Magic assure surpasser le rapport performance/watt de l’Apple M1",
+      "date": "2020-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/risc-v-micro-magic-assure-surpasser-le-rapport-performance-watt-de-lapple-m1/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Music : des jaquettes animées sur iOS 14.3 et macOS 11.1",
+      "date": "2020-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-music-des-jaquettes-animees-sur-ios-14-3-et-macos-11-1/",
+      "site": "ig"
+    },
+    {
+      "title": "ARM : Windows émule (enfin) les applications x86 64 bits",
+      "date": "2020-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/arm-windows-emule-enfin-les-applications-x86-64-bits/",
+      "site": "mg"
+    },
+    {
+      "title": "Ultim Metal : Boursorama Banque abandonne la gratuité et s’inspire des néobanques",
+      "date": "2020-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ultim-metal-boursorama-banque-abandonne-la-gratuite-et-sinspire-des-neobanques/",
+      "site": "ig"
+    },
+    {
+      "title": "Cafés Lugat — Le Blend Maison",
+      "date": "2020-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/lugat-blend-maison/",
+      "site": "mk"
+    },
+    {
+      "title": "AirPods Max : premier coup d'œil (et d'oreilles !)",
+      "date": "2020-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/airpods-max-premier-coup-doeil-et-doreilles/",
+      "site": "wg"
+    },
+    {
+      "title": "App Clips : les développeurs peuvent demander leurs codes",
+      "date": "2020-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/app-clips-les-developpeurs-peuvent-demander-leurs-codes/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Chrome est-il « mauvais » ?",
+      "date": "2020-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-chrome-est-il-mauvais/",
+      "site": "mg"
+    },
+    {
+      "title": "Une main qui s’épuise",
+      "date": "2020-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/vilas-ordesa/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test des AirPods Max : le casque du siècle",
+      "date": "2020-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-airpods-max-le-casque-du-siecle/",
+      "site": "wg"
+    },
+    {
+      "title": "Ten Arguments For Deleting Your Social Media Accounts Right Now",
+      "date": "2020-12-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lanier-social/",
+      "site": "mzd"
+    },
+    {
+      "title": "Cafés Lugat — Le Blend de Noël",
+      "date": "2020-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/lugat-blend-noel/",
+      "site": "mk"
+    },
+    {
+      "title": "Apple M1 : quand 8 Go de RAM semblent en valoir 16",
+      "date": "2020-12-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-m1-quand-8-go-de-ram-semblent-en-valoir-16/",
+      "site": "mg"
+    },
+    {
+      "title": "L’année 2020 en mots",
+      "date": "2020-12-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mots-2020/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’année 2020 en livres",
+      "date": "2020-12-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/livres-2020/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -2,7 +2,224 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Pourquoi nous vous déconseillons d’installer StopCovid",
+      "date": "2020-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-nous-vous-deconseillons-dinstaller-stopcovid/",
+      "site": "ig"
+    },
+    {
+      "title": "Champs Élysées : Histoire et perspectives",
+      "date": "2020-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/collectif-champs/",
+      "site": "mzd"
+    },
+    {
+      "title": "Lentement (11)",
+      "date": "2020-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-11/",
+      "site": "mzd"
+    },
+    {
+      "title": "Notre livre « Tout savoir sur Raccourcis » revu pour iOS 13",
+      "date": "2020-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/notre-livre-tout-savoir-sur-raccourcis-revu-pour-ios-13/",
+      "site": "ig"
+    },
+    {
+      "title": "Offres d’emploi : des techniciens Apple recherchés chez Symbiose et BodyMinute",
+      "date": "2020-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/offres-demploi-des-techniciens-apple-recherches-chez-symbiose-et-bodyminute/",
+      "site": "mg"
+    },
+    {
+      "title": "Repenser l’Apple Watch (6)",
+      "date": "2020-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch-6/",
+      "site": "mzd"
+    },
+    {
+      "title": "Je veux le.top : découvrez notre guide d’achat tech",
+      "date": "2020-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/je-veux-le-top-decouvrez-notre-guide-dachat-tech/",
+      "site": "mg"
+    },
+    {
+      "title": "Réouverture des Apple Store : longues files d’attente mais boutiques vides",
+      "date": "2020-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/reouverture-des-apple-store-longues-files-dattente-mais-boutiques-vides/",
+      "site": "mg"
+    },
+    {
+      "title": "Les noms d’époque : De « Restauration » à « années de plomb »",
+      "date": "2020-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/kalifa-epoque/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pourquoi notre futur dépend des bibliothèques, de la lecture et de l’imagination",
+      "date": "2020-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/gaiman-bibliotheques/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la moralité opportuniste des spécialistes de la reconnaissance faciale",
+      "date": "2020-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/moralite-reconnaissance-faciale/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pause clavier : notre série au complet pour les membres du Club iGen",
+      "date": "2020-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pause-clavier-notre-serie-au-complet-pour-les-membres-du-club-igen/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’hypocrisie des monopsones",
+      "date": "2020-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hypocrisie-monopsones/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la fonction devenue une plateforme",
+      "date": "2020-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/fonction-plateforme/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Logitech Combo Touch : mieux que le Magic Keyboard du pauvre",
+      "date": "2020-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-logitech-combo-touch-mieux-que-le-magic-keyboard-du-pauvre/",
+      "site": "ig"
+    },
+    {
+      "title": "Transition vers ARM : Apple doit-elle vraiment proposer un developer kit ?",
+      "date": "2020-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/transition-vers-arm-apple-doit-elle-vraiment-proposer-un-developer-kit/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’entêtement malsain d’Apple sur les achats intégrés",
+      "date": "2020-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/entetement-inapp/",
+      "site": "mzd"
+    },
+    {
+      "title": "MacBook Air contre MacBook Pro 13\" : le rematch de l’autonomie",
+      "date": "2020-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-air-contre-macbook-pro-13-le-rematch-de-lautonomie/",
+      "site": "mg"
+    },
+    {
+      "title": "De la ville comme service",
+      "date": "2020-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ville-service/",
+      "site": "mzd"
+    },
+    {
+      "title": "Big Sur, première version de macOS 11",
+      "date": "2020-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/big-sur-premiere-version-de-macos-11/",
+      "site": "mg"
+    },
+    {
+      "title": "La SNCF intègre Uber dans son assistant des mobilités",
+      "date": "2020-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-sncf-integre-uber-dans-son-assistant-des-mobilites/",
+      "site": "ig"
+    },
+    {
+      "title": "Mac Pro : en selle !",
+      "date": "2020-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-en-selle/",
+      "site": "mg"
+    },
+    {
+      "title": "Qobuz arrête le streaming musical en qualité MP3",
+      "date": "2020-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qobuz-arrete-le-streaming-musical-en-qualite-mp3/",
+      "site": "ig"
+    },
+    {
+      "title": "WWDC 2020 : Apple fourbit ses ARM",
+      "date": "2020-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2020-apple-fourbit-ses-arm/",
+      "site": "mg"
+    },
+    {
+      "title": "ARM : Apple facilite la transition de plusieurs projets open source",
+      "date": "2020-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/arm-apple-facilite-la-transition-de-plusieurs-projets-open-source/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (8)",
+      "date": "2020-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-8/",
+      "site": "mzd"
+    },
+    {
+      "title": "iOS 14 : Apple abandonne ses fameux sélecteurs rotatifs de date",
+      "date": "2020-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-14-apple-abandonne-ses-fameux-selecteurs-rotatifs-de-date/",
+      "site": "ig"
+    },
+    {
+      "title": "Rétro MacG : l’iPhone 4 fête son 10e anniversaire",
+      "date": "2020-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retro-macg-liphone-4-fete-son-10e-anniversaire/",
+      "site": "ig"
+    },
+    {
+      "title": "SF Symbols gagne 750 nouvelles icônes",
+      "date": "2020-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sf-symbols-gagne-750-nouvelles-icones/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Silicon : un démarrage plus sécurisé, mais pas moins flexible",
+      "date": "2020-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-un-demarrage-plus-securise-mais-pas-moins-flexible/",
+      "site": "mg"
+    },
+    {
+      "title": "Boot Camp ne sera pas disponible sur Mac ARM ! 🆕",
+      "date": "2020-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/boot-camp-ne-sera-pas-disponible-sur-mac-arm/",
+      "site": "mg"
+    },
+    {
+      "title": "WidgetKit : les widgets de l'iPhone sont inspirés des complications de l'Apple Watch",
+      "date": "2020-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/widgetkit-les-widgets-de-liphone-sont-inspires-des-complications-de-lapple-watch/",
+      "site": "ig"
+    },
+    {
+      "title": "Cafeyn remplace SFR Presse, qui disparait des offres SFR Red",
+      "date": "2020-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/cafeyn-remplace-sfr-presse-qui-disparait-des-offres-sfr-red/",
+      "site": "ig"
+    },
+    {
+      "title": "Les AirPods et l’audition au cœur des nouveautés d’accessibilité d’iOS 14",
+      "date": "2020-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/les-airpods-et-laudition-au-coeur-des-nouveautes-daccessibilite-dios-14/",
+      "site": "wg"
+    },
+    {
+      "title": "Lentement (12)",
+      "date": "2020-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-12/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment réinitialiser le mot de passe de l’administrateur d’un Mac",
+      "date": "2020-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-reinitialiser-le-mot-de-passe-de-ladministrateur-dun-mac/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

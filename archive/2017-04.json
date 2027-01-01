@@ -2,7 +2,14 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Orange impose sa marque en Afrique",
+      "date": "2017-04-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-impose-sa-marque-en-afrique/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

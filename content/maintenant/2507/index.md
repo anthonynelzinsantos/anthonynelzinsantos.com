@@ -5,7 +5,7 @@ monthName: "juillet"
 year: 2025
 date: "2025-07-01T12:00:00.000Z"
 month: "2025-07"
-tally: {"livres":1,"albums":65,"films":2,"séries":2,"contributions":1,"concerts":6,"villes":1}
+tally: {"livres":1,"albums":65,"films":2,"séries":2,"contributions":1,"articles":9,"concerts":6,"villes":1}
 aliases: ["/maintenant/juillet-2025/","/now/juillet-2025/"]
 ---
 
@@ -16,6 +16,7 @@ aliases: ["/maintenant/juillet-2025/","/now/juillet-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Wicked_ de Jon M. Chu et _Dora and the Search for Sol Dorado_ d’Alberto Belli
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Ghosts_ et la saison 8 de _Somebody Feed Phil_
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié neuf articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/), _MacGeneration_ et _iGeneration_
 - j’ai parcouru 124 km en train pour me rendre plusieurs fois à Vienne
 <!-- archive:fin -->
 - j’ai vu Arooj Aftab, Michael Haldeman, Petros Klampanis et Engin Gunaydin en concert à Jazz à Vienne

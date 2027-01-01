@@ -262,7 +262,170 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Le 1er avril des 40 ans d'Apple",
+      "date": "2016-04-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-1er-avril-des-40-ans-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Changer le disque dur d’un iMac 27 pouces fin 2009",
+      "date": "2016-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/changer-le-disque-dur-dun-imac-27-pouces-fin-2009/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook : HP veut se faire plus innovant qu’Apple",
+      "date": "2016-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-hp-veut-se-faire-plus-innovant-quapple/",
+      "site": "mg"
+    },
+    {
+      "title": "HP Spectre 13 : l'ordinateur portable « le plus fin du monde »",
+      "date": "2016-04-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/hp-spectre-13-lordinateur-portable-le-plus-fin-du-monde/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l’iPhone SE",
+      "date": "2016-04-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-se/",
+      "site": "ig"
+    },
+    {
+      "title": "Collectarium : une nouvelle app pour les collectionneurs chez Creaceed",
+      "date": "2016-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/collectarium-une-nouvelle-app-pour-les-collectionneurs-chez-creaceed/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone verrouillé à New York : le gouvernement américain fera bien appel",
+      "date": "2016-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-verrouille-a-new-york-le-gouvernement-americain-fera-bien-appel/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft Translator fonctionne maintenant sans connexion",
+      "date": "2016-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-translator-fonctionne-maintenant-sans-connexion/",
+      "site": "ig"
+    },
+    {
+      "title": "Remplacer le lecteur optique d'un iMac 27 pouces mi-2010 par un SSD",
+      "date": "2016-04-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/remplacer-le-lecteur-optique-dun-imac-27-pouces-mi-2010-par-un-ssd/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 9.3 : (grosse) mise à jour de notre livre",
+      "date": "2016-04-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-9-3-grosse-mise-a-jour-de-notre-livre/",
+      "site": "ig"
+    },
+    {
+      "title": "Musique : un Apogee One moins cher rien que pour le Mac",
+      "date": "2016-04-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/musique-un-apogee-one-moins-cher-rien-que-pour-le-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "iPad : PIP et Split View démultiplient la lecture de vidéos",
+      "date": "2016-04-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-pip-et-split-view-demultiplient-la-lecture-de-videos/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X El Capitan : les dernières nouveautés dans notre livre",
+      "date": "2016-04-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-el-capitan-les-dernieres-nouveautes-dans-notre-livre/",
+      "site": "mg"
+    },
+    {
+      "title": "Star Wars : le réveil de la Force dans l'iTunes Store (et ailleurs)",
+      "date": "2016-04-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/star-wars-le-reveil-de-la-force-dans-litunes-store-et-ailleurs/",
+      "site": "ig"
+    },
+    {
+      "title": "WWDC 2016 : les plans d'Apple font leur apparition sur le web",
+      "date": "2016-04-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2016-les-plans-dapple-font-leur-apparition-sur-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du casque Bowers & Wilkins P5 Wireless",
+      "date": "2016-04-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-casque-bowers-wilkins-p5-wireless/",
+      "site": "ig"
+    },
+    {
+      "title": "A1 : la plus petite enceinte Bluetooth de B&O Play",
+      "date": "2016-04-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/a1-la-plus-petite-enceinte-bluetooth-de-b-o-play/",
+      "site": "ig"
+    },
+    {
+      "title": "L’iPhone SE toujours en rupture de stock",
+      "date": "2016-04-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-se-toujours-en-rupture-de-stock/",
+      "site": "ig"
+    },
+    {
+      "title": "Ubuntu 16.04 : un accueillant xérus maintenu cinq ans",
+      "date": "2016-04-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ubuntu-16-04-un-accueillant-xerus-maintenu-cinq-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Music compte 13 millions d'abonnés",
+      "date": "2016-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-music-compte-13-millions-dabonnes/",
+      "site": "ig"
+    },
+    {
+      "title": "Je me souviens",
+      "date": "2016-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/je-me-souviens/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le succès mutique et cyclique de l’Apple Watch",
+      "date": "2016-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/le-succes-mutique-et-cyclique-de-lapple-watch/",
+      "site": "wg"
+    },
+    {
+      "title": "T2 2016 : Apple annonce la première chute de son chiffre d'affaires en treize ans",
+      "date": "2016-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/t2-2016-apple-annonce-la-premiere-chute-de-son-chiffre-daffaires-en-treize-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple caresse ses actionnaires dans le sens du poil",
+      "date": "2016-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-caresse-ses-actionnaires-dans-le-sens-du-poil/",
+      "site": "mg"
+    },
+    {
+      "title": "Filters for Photos, des filtres (gratuits) pour Photos",
+      "date": "2016-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/filters-for-photos-des-filtres-gratuits-pour-photos/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPhone 6s, victime du succès de l'iPhone 6",
+      "date": "2016-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-6s-victime-du-succes-de-liphone-6/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats Apple : le résumé en images",
+      "date": "2016-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-le-resume-en-images/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

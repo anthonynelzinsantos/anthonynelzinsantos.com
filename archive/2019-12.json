@@ -2,7 +2,230 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Test du MacBook Pro 16\" 2019",
+      "date": "2019-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-pro-16-2019/",
+      "site": "mg"
+    },
+    {
+      "title": "Leviathan",
+      "date": "2019-12-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hobbes-leviathan/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mini-test du Livboj, le chargeur à induction d’Ikea à 5 €",
+      "date": "2019-12-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mini-test-du-livboj-le-chargeur-a-induction-dikea-a-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Super Pumped: The Battle for Uber",
+      "date": "2019-12-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/isaac-super/",
+      "site": "mzd"
+    },
+    {
+      "title": "Daily, une extension Firefox et Chrome pour faciliter la veille des développeurs",
+      "date": "2019-12-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/daily-une-extension-firefox-et-chrome-pour-faciliter-la-veille-des-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 11 : un potentiel bug de localisation intempestive",
+      "date": "2019-12-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-11-un-potentiel-bug-de-localisation-intempestive/",
+      "site": "ig"
+    },
+    {
+      "title": "Asus ZenScreen MB16 : test de trois écrans USB-C pour MacBook et iPad",
+      "date": "2019-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/asus-zenscreen-mb16-test-de-trois-ecrans-usb-c-pour-macbook-et-ipad/",
+      "site": "mg"
+    },
+    {
+      "title": "Le combat homérique (et futile) de l’homme contre la machine",
+      "date": "2019-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/homme-vs-machine/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du travail sur l’iPad",
+      "date": "2019-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/travail-ipad/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le venin dans la plume",
+      "date": "2019-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/noiriel-venin/",
+      "site": "mzd"
+    },
+    {
+      "title": "Confidentialité : un livre pour les développeurs iOS et macOS",
+      "date": "2019-12-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/confidentialite-un-livre-pour-les-developpeurs-ios-et-macos/",
+      "site": "ig"
+    },
+    {
+      "title": "Du prix (et du coût) des batteries",
+      "date": "2019-12-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/prix-batteries-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Max : « le modèle actuel des néobanques » ne suffit pas à « retenir les clients »",
+      "date": "2019-12-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/max-le-modele-actuel-des-neobanques-ne-suffit-pas-a-retenir-les-clients/",
+      "site": "ig"
+    },
+    {
+      "title": "Des batteries solides",
+      "date": "2019-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batteries-solides-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mac Pro 2019 : de 6 499 à 62 568 €, toutes les configurations et toutes les options",
+      "date": "2019-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-2019-de-6-499-a-62-568-toutes-les-configurations-et-toutes-les-options/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’iPhone comme un service (2)",
+      "date": "2019-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/iphone-service-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "FUSE pour macOS n’est plus open source",
+      "date": "2019-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fuse-pour-macos-nest-plus-open-source/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac Pro : un SSD amovible… en appelant Apple",
+      "date": "2019-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-un-ssd-amovible-en-appelant-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Promise ajoute jusqu’à 32 To de stockage au Mac Pro 2019",
+      "date": "2019-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/promise-ajoute-jusqua-32-to-de-stockage-au-mac-pro-2019/",
+      "site": "mg"
+    },
+    {
+      "title": "De la « ginaissance »",
+      "date": "2019-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ginaissance/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Catalina : quand l’Apple Watch ne déverrouille plus votre Mac",
+      "date": "2019-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-quand-lapple-watch-ne-deverrouille-plus-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l’Apple Watch Series 5 Edition en titane",
+      "date": "2019-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-de-lapple-watch-series-5-edition-en-titane/",
+      "site": "wg"
+    },
+    {
+      "title": "Remade : chronique du naufrage du spécialiste français du reconditionnement",
+      "date": "2019-12-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/remade-chronique-du-naufrage-du-specialiste-francais-du-reconditionnement/",
+      "site": "ig"
+    },
+    {
+      "title": "De la grève numérique",
+      "date": "2019-12-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/greve-numerique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Remade : sursis jusqu’au 9 janvier pour le spécialiste français du reconditionnement",
+      "date": "2019-12-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/remade-sursis-jusquau-9-janvier-pour-le-specialiste-francais-du/",
+      "site": "ig"
+    },
+    {
+      "title": "De la décennie « sans grand succès » d’Apple",
+      "date": "2019-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mossberg-fail/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pourquoi (et comment) Apple pourrait supprimer le port Lightning de l’iPhone",
+      "date": "2019-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-et-comment-apple-pourrait-supprimer-le-port-lightning-de-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Getting Started with Artificial Intelligence",
+      "date": "2019-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/markiewicz-ai/",
+      "site": "mzd"
+    },
+    {
+      "title": "Zen in the Art of Writing",
+      "date": "2019-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bradbury-zen/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mac Pro : autocollants géants et mode d’emploi… pour recycler la boite !",
+      "date": "2019-12-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-autocollants-geants-et-mode-demploi-pour-recycler-la-boite/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac Pro 2019 : premiers tests",
+      "date": "2019-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-2019-premiers-tests/",
+      "site": "mg"
+    },
+    {
+      "title": "C’est quoi, le Wi-Fi 6 ?",
+      "date": "2019-12-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cest-quoi-le-wi-fi-6/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : face au Power Mac G5",
+      "date": "2019-12-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-face-au-power-mac-g5/",
+      "site": "mg"
+    },
+    {
+      "title": "Anyone",
+      "date": "2019-12-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/soule-anyone/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’année 2019 en mots",
+      "date": "2019-12-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mots-2019/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’étrange et intrigante rumeur d’un Mac dédié à l’e-sport",
+      "date": "2019-12-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/letrange-et-intrigante-rumeur-dun-mac-dedie-a-le-sport/",
+      "site": "mg"
+    },
+    {
+      "title": "Du trafic induit, qui existe bien, malgré ce qu’Elon Musk croit savoir",
+      "date": "2019-12-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/trafic-induit/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

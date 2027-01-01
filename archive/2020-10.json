@@ -2,7 +2,50 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Test du LaCie 1big Dock SSD Pro",
+      "date": "2020-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-lacie-1big-dock-ssd-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la Withings ScanWatch",
+      "date": "2020-10-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-de-la-withings-scanwatch/",
+      "site": "wg"
+    },
+    {
+      "title": "Apple Watch : vous êtes plutôt gris, gris, ou gris ?",
+      "date": "2020-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-watch-vous-etes-plutot-gris-gris-ou-gris/",
+      "site": "mg"
+    },
+    {
+      "title": "De grands iPhone 12 et un petit HomePod pour lancer Noël",
+      "date": "2020-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-grands-iphone-12-et-un-petit-homepod-pour-lancer-noel/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 12 : le DAS reste sous le watt",
+      "date": "2020-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-12-le-das-reste-sous-le-watt/",
+      "site": "ig"
+    },
+    {
+      "title": "Le jour d’après (10)",
+      "date": "2020-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-10/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Netgear Orbi RBK852, un système mesh Wi-Fi 6 ultra-performant",
+      "date": "2020-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-netgear-orbi-rbk852-un-systeme-mesh-wi-fi-6-ultra-performant/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

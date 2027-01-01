@@ -282,7 +282,63 @@
       "originalTitle": "Il était une fois, une fois"
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Tech journalism is dead",
+      "date": "2025-10-01",
+      "source": "https://z1nz0l1n.com/tech-journalism-is-dead/"
+    },
+    {
+      "title": "I quit",
+      "date": "2025-10-05",
+      "source": "https://z1nz0l1n.com/25w40/"
+    },
+    {
+      "title": "The curious case of macOS",
+      "date": "2025-10-05",
+      "source": "https://z1nz0l1n.com/the-curious-case-of-macos/"
+    },
+    {
+      "title": "The Onyx Boox Palma is dead, long live the Onyx Boox P6 Pro",
+      "date": "2025-10-07",
+      "source": "https://z1nz0l1n.com/the-onyx-boox-palma-is-dead-long-live-the-onyx-boox-p6-pro/"
+    },
+    {
+      "title": "The deliciously sleepy Aurora Ipsilon",
+      "date": "2025-10-08",
+      "source": "https://z1nz0l1n.com/the-deliciously-sleepy-aurora-ipsilon/"
+    },
+    {
+      "title": "Wibble wobble",
+      "date": "2025-10-10",
+      "source": "https://z1nz0l1n.com/wibble-wobble/"
+    },
+    {
+      "title": "Restless job syndrome",
+      "date": "2025-10-12",
+      "source": "https://z1nz0l1n.com/25w41/"
+    },
+    {
+      "title": "Why can’t i throw away my old notebooks?",
+      "date": "2025-10-15",
+      "source": "https://z1nz0l1n.com/why-cant-i-throw-away-my-old-notebooks/"
+    },
+    {
+      "title": "In a typewriter kind of mood",
+      "date": "2025-10-19",
+      "source": "https://z1nz0l1n.com/25w42/"
+    },
+    {
+      "title": "The trap of the ‘TBR pile’",
+      "date": "2025-10-22",
+      "source": "https://z1nz0l1n.com/the-trap-of-the-tbr-pile/"
+    },
+    {
+      "title": "Anti-antilibrary",
+      "date": "2025-10-26",
+      "source": "https://z1nz0l1n.com/25w43/"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -12,7 +12,338 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Comment lancer une application provenant « d’un développeur non identifié »",
+      "date": "2019-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-lancer-une-application-provenant-dun-developpeur-non-identifie/",
+      "site": "mg"
+    },
+    {
+      "title": "Sony fête les 40 ans du Walkman",
+      "date": "2019-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sony-fete-les-40-ans-du-walkman/",
+      "site": "mg"
+    },
+    {
+      "title": "Corel (et Parallels) repris par le fonds d’investissement KKR",
+      "date": "2019-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/corel-et-parallels-repris-par-le-fonds-dinvestissement-kkr/",
+      "site": "mg"
+    },
+    {
+      "title": "En 2018, Apple a retiré au moins 500 apps sur demande de la Chine",
+      "date": "2019-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/en-2018-apple-a-retire-au-moins-500-apps-sur-demande-de-la-chine/",
+      "site": "ig"
+    },
+    {
+      "title": "L’irrésistible ascension de Jeff Williams",
+      "date": "2019-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lirresistible-ascension-de-jeff-williams/",
+      "site": "mg"
+    },
+    {
+      "title": "Web Confidential : un gestionnaire de mots de passe de 1996 compatible avec macOS Catalina",
+      "date": "2019-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/web-confidential-un-gestionnaire-de-mots-de-passe-de-1996-compatible-avec-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "À Londres et Paris, Plume Flow présente des cartes « hyper-locales » de la pollution",
+      "date": "2019-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/a-londres-et-paris-plume-flow-presente-des-cartes-hyper-locales-de-la-pollution/",
+      "site": "wg"
+    },
+    {
+      "title": "En 2019, Apple vendra plus de montres que l’ensemble des fabricants suisses",
+      "date": "2019-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/en-2019-apple-vendra-plus-de-montres-que-lensemble-des-fabricants-suisses/",
+      "site": "wg"
+    },
+    {
+      "title": "Martin Hajek imagine le taxi parisien du futur",
+      "date": "2019-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/martin-hajek-imagine-le-taxi-parisien-du-futur/",
+      "site": "mg"
+    },
+    {
+      "title": "Messages : Apple règle un problème qui pouvait complètement bloquer un iPhone",
+      "date": "2019-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/messages-apple-regle-un-probleme-qui-pouvait-completement-bloquer-un-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "X.Org bientôt abandonné, et avec lui X11 sur Mac",
+      "date": "2019-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/x-org-bientot-abandonne-et-avec-lui-x11-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Ross Perot, ancien candidat à la présidence américaine et premier investisseur dans NeXT, est mort",
+      "date": "2019-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ross-perot-ancien-candidat-a-la-presidence-americaine-et-premier-investisseur/",
+      "site": "mg"
+    },
+    {
+      "title": "Streaming vidéo : Amazon et Google enterrent la hache de guerre",
+      "date": "2019-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/streaming-video-amazon-et-google-enterrent-la-hache-de-guerre/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : changer la source du « flash info » du HomePod",
+      "date": "2019-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-changer-la-source-du-flash-info-du-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Bunq facilite le partage des paiements entre amis",
+      "date": "2019-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bunq-facilite-le-partage-des-paiements-entre-amis/",
+      "site": "ig"
+    },
+    {
+      "title": "Ce que le MacBook Pro 15\" à 5 999 € dit du futur MacBook Pro 16\"",
+      "date": "2019-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ce-que-le-macbook-pro-15-a-5-999-dit-du-futur-macbook-pro-16/",
+      "site": "mg"
+    },
+    {
+      "title": "HoudahGeo compatible avec les fichiers HEIC et le mode sombre",
+      "date": "2019-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/houdahgeo-compatible-avec-les-fichiers-heic-et-le-mode-sombre/",
+      "site": "mg"
+    },
+    {
+      "title": "Le fantôme de Notre-Dame",
+      "date": "2019-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/fantome-notre-dame/",
+      "site": "mzd"
+    },
+    {
+      "title": "Belkin commercialise des câbles Lightning et USB-C renforcés à l’aramide",
+      "date": "2019-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/belkin-commercialise-des-cables-lightning-et-usb-c-renforces-a-laramide/",
+      "site": "ig"
+    },
+    {
+      "title": "Face ID sous l’écran, ce n’est pas impossible !",
+      "date": "2019-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/face-id-sous-lecran-ce-nest-pas-impossible/",
+      "site": "ig"
+    },
+    {
+      "title": "SongCatcher, le Shazam de Deezer, disponible sur iOS",
+      "date": "2019-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/songcatcher-le-shazam-de-deezer-disponible-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Un autocollant pour préserver les stickers collés sur votre Mac",
+      "date": "2019-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-autocollant-pour-preserver-les-stickers-colles-sur-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "3D : Blender dévoile sa nouvelle interface",
+      "date": "2019-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/3d-blender-devoile-sa-nouvelle-interface/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro 13\" : le nouveau modèle à 1 499 € presque aussi puissant que le modèle à 1 999 €",
+      "date": "2019-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-13-le-nouveau-modele-a-1-499-presque-aussi-puissant-que-le-modele-a/",
+      "site": "mg"
+    },
+    {
+      "title": "MFi : Apple certifie des câbles Lightning vers Ethernet et USB-C vers Lightning audio",
+      "date": "2019-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mfi-apple-certifie-des-cables-lightning-vers-ethernet-et-usb-c-vers-lightning/",
+      "site": "ig"
+    },
+    {
+      "title": "Airmail passe à l’abonnement et présente un nouveau client pour Gmail",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/airmail-passe-a-labonnement-et-presente-un-nouveau-client-pour-gmail/",
+      "site": "mg"
+    },
+    {
+      "title": "Alan Turing, nouveau visage des billets de 50 £",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/alan-turing-nouveau-visage-des-billets-de-50/",
+      "site": "mg"
+    },
+    {
+      "title": "Contrôle parental : OurPact retrouve l’App Store",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/controle-parental-ourpact-retrouve-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Crédit mutuel Arkéa achète Budgea, concurrent de Linxo",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/credit-mutuel-arkea-achete-budgea-concurrent-de-linxo/",
+      "site": "ig"
+    },
+    {
+      "title": "Et si l’iPhone avait été lancé en 1984 ou en 1997 ?",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/et-si-liphone-avait-ete-lance-en-1984-ou-en-1997/",
+      "site": "mg"
+    },
+    {
+      "title": "Rectangle, un nouveau gestionnaire de fenêtres gratuit",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rectangle-un-nouveau-gestionnaire-de-fenetres-gratuit/",
+      "site": "mg"
+    },
+    {
+      "title": "WWF : sauvez un panda, achetez un iPhone reconditionné",
+      "date": "2019-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/wwf-sauvez-un-panda-achetez-un-iphone-reconditionne/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 13 et tvOS 13 : la bêta 4 disponible pour les développeurs",
+      "date": "2019-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-13-et-tvos-13-la-beta-4-disponible-pour-les-developpeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple prolonge Carpool Karaoke pour une troisième saison",
+      "date": "2019-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-prolonge-carpool-karaoke-pour-une-troisieme-saison/",
+      "site": "ig"
+    },
+    {
+      "title": "De nouveaux chargeurs à induction Belkin et Mophie dans les boutiques Apple",
+      "date": "2019-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-nouveaux-chargeurs-a-induction-belkin-et-mophie-dans-les-boutiques-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "Viso : une visionneuse d’images minimaliste… et inutile",
+      "date": "2019-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/viso-une-visionneuse-dimages-minimaliste-et-inutile/",
+      "site": "mg"
+    },
+    {
+      "title": "watchOS 6 : la bêta 4 disponible pour les développeurs",
+      "date": "2019-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/watchos-6-la-beta-4-disponible-pour-les-developpeurs/",
+      "site": "wg"
+    },
+    {
+      "title": "Withings BPM Core : un tensiomètre connecté avec ECG et stéthoscope numérique",
+      "date": "2019-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-bpm-core-un-tensiometre-connecte-avec-ecg-et-stethoscope-numerique/",
+      "site": "wg"
+    },
+    {
+      "title": "Bluetooth : une faille permet d'identifier les appareils iOS et Windows… mais pas Android",
+      "date": "2019-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bluetooth-une-faille-permet-didentifier-les-appareils-ios-et-windows-mais-pas/",
+      "site": "ig"
+    },
+    {
+      "title": "Cintiq 22 : Wacom présente une grande tablette pour les étudiants",
+      "date": "2019-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cintiq-22-wacom-presente-une-grande-tablette-pour-les-etudiants/",
+      "site": "mg"
+    },
+    {
+      "title": "Galileo, le GPS européen, en panne depuis quatre jours [MàJ : de retour]",
+      "date": "2019-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/galileo-le-gps-europeen-en-panne-depuis-quatre-jours-maj-de-retour/",
+      "site": "ig"
+    },
+    {
+      "title": "Snoopy, la tête dans les étoiles et sur l’Apple TV",
+      "date": "2019-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/snoopy-la-tete-dans-les-etoiles-et-sur-lapple-tv/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du MacBook Pro 13\" 2019 à deux ports Thunderbolt",
+      "date": "2019-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-pro-13-2019-a-deux-ports-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "4G dans le métro : Paris termine cette année, Londres commence l’an prochain",
+      "date": "2019-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/4g-dans-le-metro-paris-termine-cette-annee-londres-commence-lan-prochain/",
+      "site": "ig"
+    },
+    {
+      "title": "Pegasus, un spyware israélien, capable de récupérer les données iCloud",
+      "date": "2019-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pegasus-un-spyware-israelien-capable-de-recuperer-les-donnees-icloud/",
+      "site": "ig"
+    },
+    {
+      "title": "Revolut présente une offre Business gratuite",
+      "date": "2019-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/revolut-presente-une-offre-business-gratuite/",
+      "site": "ig"
+    },
+    {
+      "title": "Slack : le piratage de 2015 plus sérieux que prévu",
+      "date": "2019-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/slack-le-piratage-de-2015-plus-serieux-que-prevu/",
+      "site": "mg"
+    },
+    {
+      "title": "TSMC prêt à graver l’Apple A14 à 5 nm",
+      "date": "2019-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tsmc-pret-a-graver-lapple-a14-a-5-nm/",
+      "site": "ig"
+    },
+    {
+      "title": "La gauche du Christ",
+      "date": "2019-07-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/duquesne-gauche/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la technophobie malavisée des collapsologues",
+      "date": "2019-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/collapsologues-malavises/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sketch présente un système de collaboration en temps réel dans le nuage",
+      "date": "2019-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sketch-presente-un-systeme-de-collaboration-en-temps-reel-dans-le-nuage/",
+      "site": "mg"
+    },
+    {
+      "title": "APR : le revendeur belge Switch demande une réorganisation judiciaire",
+      "date": "2019-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apr-le-revendeur-belge-switch-demande-une-reorganisation-judiciaire/",
+      "site": "mg"
+    },
+    {
+      "title": "Interview de Bunq : « nous voulons être une banque différente »",
+      "date": "2019-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/interview-de-bunq-nous-voulons-etre-une-banque-differente/",
+      "site": "ig"
+    },
+    {
+      "title": "Du fer contre le lithium… ou pas",
+      "date": "2019-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/fer-lithium/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la sérendipité à l’heure des recommandations algorithmiques",
+      "date": "2019-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/serendipite-algorithmie/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

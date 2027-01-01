@@ -1,0 +1,989 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Astuce : s'authentifier plus vite sur un site avec 1Password",
+      "date": "2012-01-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-sauthentifier-plus-vite-sur-un-site-avec-1password/",
+      "site": "mg"
+    },
+    {
+      "title": "Labo : test de la tablette Android Sony Tablet S",
+      "date": "2012-01-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/labo-test-de-la-tablette-android-sony-tablet-s/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la Sony Tablet S",
+      "date": "2012-01-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-sony-tablet-s/",
+      "site": "ig"
+    },
+    {
+      "title": "6,5 millions d'Angry Birds de plus",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/6-5-millions-dangry-birds-de-plus/",
+      "site": "ig"
+    },
+    {
+      "title": "Android réduit toujours plus sa fragmentation",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-reduit-toujours-plus-sa-fragmentation/",
+      "site": "ig"
+    },
+    {
+      "title": "Brevets : Google s'approvisionne à nouveau chez IBM",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brevets-google-sapprovisionne-a-nouveau-chez-ibm/",
+      "site": "mg"
+    },
+    {
+      "title": "FileMaker a vendu un million de Bento",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/filemaker-a-vendu-un-million-de-bento/",
+      "site": "mg"
+    },
+    {
+      "title": "MacWay présente les supports Novodio LapDesk",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macway-presente-les-supports-novodio-lapdesk/",
+      "site": "mg"
+    },
+    {
+      "title": "Protect Different : des housses Mac, iPhone et iPad en édition limitée",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/protect-different-des-housses-mac-iphone-et-ipad-en-edition-limitee/",
+      "site": "mg"
+    },
+    {
+      "title": "Qobuz pour iPhone importe sans perte",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qobuz-pour-iphone-importe-sans-perte/",
+      "site": "ig"
+    },
+    {
+      "title": "Un iMac et un Thunderbolt Display chez HP",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-imac-et-un-thunderbolt-display-chez-hp/",
+      "site": "mg"
+    },
+    {
+      "title": "Une station d'accueil AirPlay à tubes signée Samsung",
+      "date": "2012-01-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-station-daccueil-airplay-a-tubes-signee-samsung/",
+      "site": "ig"
+    },
+    {
+      "title": "Daniel Ek, le cerveau de Spotify",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/daniel-ek-le-cerveau-de-spotify/",
+      "site": "ig"
+    },
+    {
+      "title": "Elan Microelectronics et Apple parviennent à un accord",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/elan-microelectronics-et-apple-parviennent-a-un-accord/",
+      "site": "mg"
+    },
+    {
+      "title": "Holo : Google va réduire le rôle des surcouches dans Android",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/holo-google-va-reduire-le-role-des-surcouches-dans-android/",
+      "site": "ig"
+    },
+    {
+      "title": "InnerFidelity : L'iPad pour les audiophiles",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/innerfidelity-lipad-pour-les-audiophiles/",
+      "site": "mg"
+    },
+    {
+      "title": "Ubuntu One : le Dropbox de Canonical sur l'App Store",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ubuntu-one-le-dropbox-de-canonical-sur-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Un écran 27\" de classe chez Samsung",
+      "date": "2012-01-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ecran-27-de-classe-chez-samsung/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : voir rapidement un mot de passe dans 1Password",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-voir-rapidement-un-mot-de-passe-dans-1password/",
+      "site": "mg"
+    },
+    {
+      "title": "Free utilise l'ADSL pour promouvoir son réseau mobile",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/free-utilise-ladsl-pour-promouvoir-son-reseau-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "iBank attaque Quicken sur son support de Lion",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibank-attaque-quicken-sur-son-support-de-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "iBasso : un lecteur MP3 « audiophile » sous Android",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ibasso-un-lecteur-mp3-audiophile-sous-android/",
+      "site": "ig"
+    },
+    {
+      "title": "iWork '09 a trois ans, et ça se voit",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iwork-09-a-trois-ans-et-ca-se-voit/",
+      "site": "mg"
+    },
+    {
+      "title": "Musique US : ventes en hausse, profits en baisse",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/musique-us-ventes-en-hausse-profits-en-baisse/",
+      "site": "ig"
+    },
+    {
+      "title": "Portabilité du numéro et iMessage : un bogue et une solution",
+      "date": "2012-01-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/portabilite-du-numero-et-imessage-un-bogue-et-une-solution/",
+      "site": "ig"
+    },
+    {
+      "title": "Abonnement in-app : les limites imposées par Apple",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/abonnement-in-app-les-limites-imposees-par-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "AirBook : le (presque) MacBook Air chinois",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/airbook-le-presque-macbook-air-chinois/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple achète 23 % de la production de flash à prix coûtant",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-achete-23-de-la-production-de-flash-a-prix-coutant/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : désactiver l'écran interne lorsqu'un écran externe est connecté",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-desactiver-lecran-interne-lorsquun-ecran-externe-est-connecte/",
+      "site": "mg"
+    },
+    {
+      "title": "ChatOn : la messagerie universelle de Samsung est sur iOS",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/chaton-la-messagerie-universelle-de-samsung-est-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Dolphin Browser s'attaque à Flipboard",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dolphin-browser-sattaque-a-flipboard/",
+      "site": "ig"
+    },
+    {
+      "title": "GigaRunner : la clef USB pour accéder à son ordinateur à distance",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gigarunner-la-clef-usb-pour-acceder-a-son-ordinateur-a-distance/",
+      "site": "mg"
+    },
+    {
+      "title": "Je ne suis pas un sous-produit de Google Analytics, vous non plus",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/google-analytics/",
+      "site": "mzd"
+    },
+    {
+      "title": "La biographie de Steve Jobs s'est écoulée à 90 000 exemplaires en France",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-biographie-de-steve-jobs-sest-ecoulee-a-90-000-exemplaires-en-france/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Choix des Libraires : des avis de libraires avec Orange",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-choix-des-libraires-des-avis-de-libraires-avec-orange/",
+      "site": "ig"
+    },
+    {
+      "title": "Mac App Store : un an et les chiffres d'Aspyr",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-app-store-un-an-et-les-chiffres-daspyr/",
+      "site": "mg"
+    },
+    {
+      "title": "Rumeurs : John Gruber confirme l'iPad 3 Retina Display en mars",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/rumeurs-john-gruber-confirme-lipad-3-retina-display-en-mars/",
+      "site": "ig"
+    },
+    {
+      "title": "Trendnet dévoile les premiers produits Wi-Fi 802.11ac",
+      "date": "2012-01-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/trendnet-devoile-les-premiers-produits-wi-fi-802-11ac/",
+      "site": "mg"
+    },
+    {
+      "title": "Belkin présente à nouveau son dock Thunderbolt",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/belkin-presente-a-nouveau-son-dock-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Blue lance une gamme de micros pour iPhone et iPad",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/blue-lance-une-gamme-de-micros-pour-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Contour 200i : Pure annonce un haut-parleur AirPlay abordable",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/contour-200i-pure-annonce-un-haut-parleur-airplay-abordable/",
+      "site": "ig"
+    },
+    {
+      "title": "Des accessoires MIDI pour iOS chez Griffin",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-accessoires-midi-pour-ios-chez-griffin/",
+      "site": "ig"
+    },
+    {
+      "title": "Goldman Sachs croit qu'Apple va verser des dividendes",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/goldman-sachs-croit-quapple-va-verser-des-dividendes/",
+      "site": "mg"
+    },
+    {
+      "title": "Huawei présente un smartphone de 6,68 mm d'épaisseur",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/huawei-presente-un-smartphone-de-6-68-mm-depaisseur/",
+      "site": "ig"
+    },
+    {
+      "title": "iHome iDM5, le clavier sonore pour iPad",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ihome-idm5-le-clavier-sonore-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Les petits secrets des mises à jour OTA d'iOS",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-petits-secrets-des-mises-a-jour-ota-dios/",
+      "site": "ig"
+    },
+    {
+      "title": "OLPC XO 3.0, Novo7 : les tablettes Android à 100 $",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/olpc-xo-3-0-novo7-les-tablettes-android-a-100/",
+      "site": "ig"
+    },
+    {
+      "title": "SGP présente de nouveaux étuis bicolores Neo Hybrid",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sgp-presente-de-nouveaux-etuis-bicolores-neo-hybrid/",
+      "site": "ig"
+    },
+    {
+      "title": "Thunderbolt : petit disque OCZ et gros hub LaCie",
+      "date": "2012-01-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/thunderbolt-petit-disque-ocz-et-gros-hub-lacie/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple réunit ses actionnaires le 23 février",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-reunit-ses-actionnaires-le-23-fevrier/",
+      "site": "mg"
+    },
+    {
+      "title": "Canonical veut concurrencer Apple et Google avec Ubuntu TV",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/canonical-veut-concurrencer-apple-et-google-avec-ubuntu-tv/",
+      "site": "ig"
+    },
+    {
+      "title": "Google personnalise ses recherches avec Google+",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-personnalise-ses-recherches-avec-google/",
+      "site": "mg"
+    },
+    {
+      "title": "La « dream team » du jailbreak fait le point sur l'iPhone 4S et l'iPad 2",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-dream-team-du-jailbreak-fait-le-point-sur-liphone-4s-et-lipad-2/",
+      "site": "ig"
+    },
+    {
+      "title": "La non-annonce de Microsoft au CES",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-non-annonce-de-microsoft-au-ces/",
+      "site": "mg"
+    },
+    {
+      "title": "LG présente quatre écrans IPS qui convertissent la 2D en 3D",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lg-presente-quatre-ecrans-ips-qui-convertissent-la-2d-en-3d/",
+      "site": "mg"
+    },
+    {
+      "title": "Liquipel rend votre iPhone complètement étanche",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liquipel-rend-votre-iphone-completement-etanche/",
+      "site": "ig"
+    },
+    {
+      "title": "MSI fait la démonstration d'une carte graphique externe Thunderbolt",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/msi-fait-la-demonstration-dune-carte-graphique-externe-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Nokia Lumia 900 et HTC Titan II : les nouveautés (américaines) de WP7",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-lumia-900-et-htc-titan-ii-les-nouveautes-americaines-de-wp7/",
+      "site": "ig"
+    },
+    {
+      "title": "Thunderbolt : un adaptateur Seagate et un RAID G-Technology",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/thunderbolt-un-adaptateur-seagate-et-un-raid-g-technology/",
+      "site": "mg"
+    },
+    {
+      "title": "Un MacBook Pro Retina Display est techniquement possible",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-macbook-pro-retina-display-est-techniquement-possible/",
+      "site": "mg"
+    },
+    {
+      "title": "Une cinquième version bêta d'OS X 10.7.3",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-cinquieme-version-beta-dos-x-10-7-3/",
+      "site": "mg"
+    },
+    {
+      "title": "Xperia Ion et S : Sony présente ses « premiers » Androphones",
+      "date": "2012-01-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/xperia-ion-et-s-sony-presente-ses-premiers-androphones/",
+      "site": "ig"
+    },
+    {
+      "title": "Amazon présente une boutique iPad sous forme de webapp",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/amazon-presente-une-boutique-ipad-sous-forme-de-webapp/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple annonce un special event le 19 janvier",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-annonce-un-special-event-le-19-janvier/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple obtient 676 brevets en 2011",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-obtient-676-brevets-en-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "BulletTrain transforme votre bureau en MacBook géant",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bullettrain-transforme-votre-bureau-en-macbook-geant/",
+      "site": "mg"
+    },
+    {
+      "title": "De nombreux nouveaux systèmes AirPlay au CES",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-nombreux-nouveaux-systemes-airplay-au-ces/",
+      "site": "ig"
+    },
+    {
+      "title": "Dell lance un ultrabook mais pense quand même aux tablettes",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dell-lance-un-ultrabook-mais-pense-quand-meme-aux-tablettes/",
+      "site": "mg"
+    },
+    {
+      "title": "Greg Joswiak surveille la concurrence d'Apple au CES [MàJ]",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/greg-joswiak-surveille-la-concurrence-dapple-au-ces-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Intel présente ses puces Medfield pour smartphones et tablettes",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/intel-presente-ses-puces-medfield-pour-smartphones-et-tablettes/",
+      "site": "ig"
+    },
+    {
+      "title": "Ion présente des scanners pour iPhone et iPad",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ion-presente-des-scanners-pour-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Kodak attaque Apple et HTC avec cinq brevets",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kodak-attaque-apple-et-htc-avec-cinq-brevets/",
+      "site": "mg"
+    },
+    {
+      "title": "La prochaine version de TomTom sera sociale",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-prochaine-version-de-tomtom-sera-sociale/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Henge Dock est aussi disponible pour MacBook Air",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-henge-dock-est-aussi-disponible-pour-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "Motorola : moins de téléphones, plus de Webtop, et des puces Intel",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-moins-de-telephones-plus-de-webtop-et-des-puces-intel/",
+      "site": "ig"
+    },
+    {
+      "title": "Nik portera Snapseed sur Mac en 2012",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nik-portera-snapseed-sur-mac-en-2012/",
+      "site": "mg"
+    },
+    {
+      "title": "PowerVR Series 6 : les puces graphiques des futurs iPhone et iPad sont là",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/powervr-series-6-les-puces-graphiques-des-futurs-iphone-et-ipad-sont-la/",
+      "site": "ig"
+    },
+    {
+      "title": "Smart Watch et I'm Watch : les montres connectées sous Android",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/smart-watch-et-im-watch-les-montres-connectees-sous-android/",
+      "site": "ig"
+    },
+    {
+      "title": "The Daily aussi sur les tablettes Android",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/the-daily-aussi-sur-les-tablettes-android/",
+      "site": "ig"
+    },
+    {
+      "title": "VESA présente le DisplayPort pour smartphones",
+      "date": "2012-01-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vesa-presente-le-displayport-pour-smartphones/",
+      "site": "ig"
+    },
+    {
+      "title": "GraphicConverter numérise en réseau",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/graphicconverter-numerise-en-reseau/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPhone 3GS à 299,99 € chez RueDuCommerce",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-3gs-a-299-99-chez-rueducommerce/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPod shuffle souffle sa septième bougie",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipod-shuffle-souffle-sa-septieme-bougie/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Mac mini atteint l'âge de raison",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-mac-mini-atteint-lage-de-raison/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Lion parle (enfin) catalan",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-parle-enfin-catalan/",
+      "site": "mg"
+    },
+    {
+      "title": "Readability devient gratuit mais accepte les donations",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/readability-devient-gratuit-mais-accepte-les-donations/",
+      "site": "ig"
+    },
+    {
+      "title": "ViewSonic présente un écran tactile multipoint 23\"",
+      "date": "2012-01-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/viewsonic-presente-un-ecran-tactile-multipoint-23/",
+      "site": "mg"
+    },
+    {
+      "title": "Hatchi : le Tamagotchi de retour sur iPhone",
+      "date": "2012-01-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hatchi-le-tamagotchi-de-retour-sur-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Matias One Keyboard : un clavier pour votre Mac… et votre iPhone",
+      "date": "2012-01-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/matias-one-keyboard-un-clavier-pour-votre-mac-et-votre-iphone/",
+      "site": "mg"
+    },
+    {
+      "title": "Monster ne fabriquera plus les casques Beats by Dr. Dre",
+      "date": "2012-01-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/monster-ne-fabriquera-plus-les-casques-beats-by-dr-dre/",
+      "site": "ig"
+    },
+    {
+      "title": "Un point sur les problèmes de réseau de l'iPhone 4S",
+      "date": "2012-01-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-point-sur-les-problemes-de-reseau-de-liphone-4s/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple, du conseil d'administration aux usines chinoises",
+      "date": "2012-01-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-du-conseil-dadministration-aux-usines-chinoises/",
+      "site": "mg"
+    },
+    {
+      "title": "La pieuvre à lunettes : des câbles courts et colorés pour iPhone",
+      "date": "2012-01-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-pieuvre-a-lunettes-des-cables-courts-et-colores-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Foursquare se lance aussi dans la recherche sociale",
+      "date": "2012-01-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/foursquare-se-lance-aussi-dans-la-recherche-sociale/",
+      "site": "mg"
+    },
+    {
+      "title": "iPad 3, special event : les rumeurs qui enflent, qui enflent…",
+      "date": "2012-01-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-3-special-event-les-rumeurs-qui-enflent-qui-enflent/",
+      "site": "ig"
+    },
+    {
+      "title": "La Microsoft Surface 2.0 adopte PixelSense et Gorilla Glass",
+      "date": "2012-01-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-microsoft-surface-2-0-adopte-pixelsense-et-gorilla-glass/",
+      "site": "mg"
+    },
+    {
+      "title": "Un iPhone 4S sans appareil photo à Singapour",
+      "date": "2012-01-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-iphone-4s-sans-appareil-photo-a-singapour/",
+      "site": "ig"
+    },
+    {
+      "title": "WhatsApp est de retour dans l'App Store",
+      "date": "2012-01-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/whatsapp-est-de-retour-dans-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Appel à témoins : en cas de soucis avec Free Mobile",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/appel-a-temoins-en-cas-de-soucis-avec-free-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple revoit la présentation de son site d'assistance",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-revoit-la-presentation-de-son-site-dassistance/",
+      "site": "mg"
+    },
+    {
+      "title": "Aviary lance une nouvelle version de son SDK d'édition photo",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/aviary-lance-une-nouvelle-version-de-son-sdk-dedition-photo/",
+      "site": "ig"
+    },
+    {
+      "title": "BlackMagic Intensity Shuttle : un boîtier vidéo Thunderbolt",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blackmagic-intensity-shuttle-un-boitier-video-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Développeurs : Apple résout un problème de création de certificats",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/developpeurs-apple-resout-un-probleme-de-creation-de-certificats/",
+      "site": "mg"
+    },
+    {
+      "title": "Free paralyse le système de portabilité",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/free-paralyse-le-systeme-de-portabilite/",
+      "site": "ig"
+    },
+    {
+      "title": "Interrogations sur le réseau de Free Mobile",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/interrogations-sur-le-reseau-de-free-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "Jerry Yang quitte Yahoo!",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/jerry-yang-quitte-yahoo/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour des pilotes Brother",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-des-pilotes-brother/",
+      "site": "mg"
+    },
+    {
+      "title": "New York : vers un nouvel Apple Store hors de Manhattan",
+      "date": "2012-01-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/new-york-vers-un-nouvel-apple-store-hors-de-manhattan/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple deuxième plus grand acheteur de micros MEMS dans le monde",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-deuxieme-plus-grand-acheteur-de-micros-mems-dans-le-monde/",
+      "site": "ig"
+    },
+    {
+      "title": "iBooks 2, iBooks Author, iTunes U : l'iPad dans toutes les salles de classe",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibooks-2-ibooks-author-itunes-u-lipad-dans-toutes-les-salles-de-classe/",
+      "site": "mg"
+    },
+    {
+      "title": "L'informatique à papa dépassée par les tablettes en 2011",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/linformatique-a-papa-depassee-par-les-tablettes-en-2011/",
+      "site": "ig"
+    },
+    {
+      "title": "Le marché français de la musique divisé par deux en sept ans",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-marche-francais-de-la-musique-divise-par-deux-en-sept-ans/",
+      "site": "ig"
+    },
+    {
+      "title": "LomoKino Smartphone Holder : numérisez vos films avec l'iPhone",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lomokino-smartphone-holder-numerisez-vos-films-avec-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du SSD externe Wi-Drive pour iPhone et iPad",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-ssd-externe-wi-drive-pour-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Wi-Drive : test d'un SSD externe pour iPhone et iPad",
+      "date": "2012-01-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/wi-drive-test-dun-ssd-externe-pour-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "iBookstore : Apple met à jour les outils pour éditeurs",
+      "date": "2012-01-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ibookstore-apple-met-a-jour-les-outils-pour-editeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 5 : premiers pas mis à jour avec Siri",
+      "date": "2012-01-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-5-premiers-pas-mis-a-jour-avec-siri/",
+      "site": "mg"
+    },
+    {
+      "title": "Agenda : séminaire handicap et éducation chez Apple",
+      "date": "2012-01-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/agenda-seminaire-handicap-et-education-chez-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Kodak : Apple assure avoir co-inventé la photographie numérique",
+      "date": "2012-01-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kodak-apple-assure-avoir-co-invente-la-photographie-numerique/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple devient la plus grande consommatrice de semi-conducteurs dans le monde",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-devient-la-plus-grande-consommatrice-de-semi-conducteurs-dans-le-monde/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple nomme un ancien de Sony Ericsson à la tête de sa filiale sud-américaine",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-nomme-un-ancien-de-sony-ericsson-a-la-tete-de-sa-filiale-sud-americaine/",
+      "site": "mg"
+    },
+    {
+      "title": "iBooks Author : la course à la compatibilité HTML",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibooks-author-la-course-a-la-compatibilite-html/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPhone fait le succès de Verizon",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-fait-le-succes-de-verizon/",
+      "site": "ig"
+    },
+    {
+      "title": "Labo : test d'iBooks Author",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/labo-test-dibooks-author/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T1 2012 : iPhone et iPad battent des records",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/resultats-apple-t1-2012-iphone-et-ipad-battent-des-records/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats Apple T1 2012 : tout ce qu'il faut savoir",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t1-2012-tout-ce-quil-faut-savoir/",
+      "site": "mg"
+    },
+    {
+      "title": "Test d'iBooks Author",
+      "date": "2012-01-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-dibooks-author/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple a vendu plus de 4 millions d'Apple TV 2G",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-a-vendu-plus-de-4-millions-dapple-tv-2g/",
+      "site": "ig"
+    },
+    {
+      "title": "Dashlane supporte Safari",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dashlane-supporte-safari/",
+      "site": "mg"
+    },
+    {
+      "title": "Hadopi et iTunes : l'étude qui fait tache",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hadopi-et-itunes-letude-qui-fait-tache/",
+      "site": "ig"
+    },
+    {
+      "title": "iCloud compte 85 millions d'utilisateurs",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-compte-85-millions-dutilisateurs/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes Store, App Store, iBookstore : un écosystème dynamique",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-store-app-store-ibookstore-un-ecosysteme-dynamique/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad concurrence le Mac, mais encore plus le PC",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lipad-concurrence-le-mac-mais-encore-plus-le-pc/",
+      "site": "mg"
+    },
+    {
+      "title": "La feuille de route de RIM pour 2012 s'échappe",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-feuille-de-route-de-rim-pour-2012-sechappe/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft abandonne aussi la conférence MIX",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-abandonne-aussi-la-conference-mix/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T1 2012 : Apple TV et App Store",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t1-2012-apple-tv-et-app-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T1 2012 : chiffres et images",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t1-2012-chiffres-et-images/",
+      "site": "mg"
+    },
+    {
+      "title": "Twittelator regagne en stabilité",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/twittelator-regagne-en-stabilite/",
+      "site": "ig"
+    },
+    {
+      "title": "Ubuntu va remplacer la barre de menus par un affichage tête haute",
+      "date": "2012-01-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ubuntu-va-remplacer-la-barre-de-menus-par-un-affichage-tete-haute/",
+      "site": "mg"
+    },
+    {
+      "title": "Divacore présente une gamme d'enceintes nomades",
+      "date": "2012-01-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/divacore-presente-une-gamme-denceintes-nomades/",
+      "site": "ig"
+    },
+    {
+      "title": "OSUN Metal Dock : un dock en acier pour l'iPhone",
+      "date": "2012-01-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/osun-metal-dock-un-dock-en-acier-pour-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "L'EFF milite pour la reconduction de l'autorisation du jailbreak",
+      "date": "2012-01-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/leff-milite-pour-la-reconduction-de-lautorisation-du-jailbreak/",
+      "site": "ig"
+    },
+    {
+      "title": "Qualcomm achète un spécialiste du papier électronique couleur",
+      "date": "2012-01-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qualcomm-achete-un-specialiste-du-papier-electronique-couleur/",
+      "site": "ig"
+    },
+    {
+      "title": "DropboxAppSync facilite la gestion des préférences d'apps par Dropbox",
+      "date": "2012-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dropboxappsync-facilite-la-gestion-des-preferences-dapps-par-dropbox/",
+      "site": "mg"
+    },
+    {
+      "title": "Epson iProjection projette sans fil les fichiers de votre appareil iOS",
+      "date": "2012-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/epson-iprojection-projette-sans-fil-les-fichiers-de-votre-appareil-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "OWC annonce le prix des barrettes SSD 480 Go pour MacBook Air",
+      "date": "2012-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/owc-annonce-le-prix-des-barrettes-ssd-480-go-pour-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "Une station pour charger seize iPad ou iPhone chez Datamation",
+      "date": "2012-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-station-pour-charger-seize-ipad-ou-iphone-chez-datamation/",
+      "site": "ig"
+    },
+    {
+      "title": "Vers un renouveau d'iAd ?",
+      "date": "2012-01-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vers-un-renouveau-diad/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Color Emoji police de l'année 2011 pour Microsoft",
+      "date": "2012-01-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-color-emoji-police-de-lannee-2011-pour-microsoft/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple domine le marché japonais des tablettes de la tête et des épaules",
+      "date": "2012-01-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-domine-le-marche-japonais-des-tablettes-de-la-tete-et-des-epaules/",
+      "site": "ig"
+    },
+    {
+      "title": "Pourquoi je ferme mon compte Google",
+      "date": "2012-01-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/quitter-google/",
+      "site": "mzd"
+    },
+    {
+      "title": "En cas de problèmes avec une partition FileVault sur OS X Lion",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/en-cas-de-problemes-avec-une-partition-filevault-sur-os-x-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes et Spotify sauvent le marché français de la musique",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-et-spotify-sauvent-le-marche-francais-de-la-musique/",
+      "site": "ig"
+    },
+    {
+      "title": "L'opérateur DoCoMo attaque Android sur son utilisation des données",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/loperateur-docomo-attaque-android-sur-son-utilisation-des-donnees/",
+      "site": "ig"
+    },
+    {
+      "title": "Nouvelles règles de confidentialité chez Google : Paranoid Android ?",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouvelles-regles-de-confidentialite-chez-google-paranoid-android/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung s'associe avec Jays pour contrer HTC et Beats Audio",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-sassocie-avec-jays-pour-contrer-htc-et-beats-audio/",
+      "site": "ig"
+    },
+    {
+      "title": "Skimm! : l'iPhone comme portefeuille",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/skimm-liphone-comme-portefeuille/",
+      "site": "ig"
+    },
+    {
+      "title": "Test d'Android 4.0 Ice Cream Sandwich et du Samsung Galaxy Nexus",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-dandroid-4-0-ice-cream-sandwich-et-du-samsung-galaxy-nexus/",
+      "site": "ig"
+    },
+    {
+      "title": "Un exemple de la médiocrité des pilotes graphiques d'OS X",
+      "date": "2012-01-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-exemple-de-la-mediocrite-des-pilotes-graphiques-dos-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple-Amazon : la guerre du livre n’aura pas lieu",
+      "date": "2012-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-amazon-la-guerre-du-livre-naura-pas-lieu/",
+      "site": "mg"
+    },
+    {
+      "title": "NEC va ferrailler avec Huawei pour le titre de smartphone le plus fin du monde",
+      "date": "2012-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nec-va-ferrailler-avec-huawei-pour-le-titre-de-smartphone-le-plus-fin-du-monde/",
+      "site": "ig"
+    },
+    {
+      "title": "TEAC NS-X1 : un système AirPlay compact",
+      "date": "2012-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/teac-ns-x1-un-systeme-airplay-compact/",
+      "site": "ig"
+    },
+    {
+      "title": "ZotPad : un premier client Zotero pour iPad",
+      "date": "2012-01-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/zotpad-un-premier-client-zotero-pour-ipad/",
+      "site": "ig"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

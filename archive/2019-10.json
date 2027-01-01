@@ -2,7 +2,206 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "De la montre contre le téléphone",
+      "date": "2019-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/montre-contre-telephone/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Catalina : comment se préparer à l’abandon du 32 bits",
+      "date": "2019-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-comment-se-preparer-a-labandon-du-32-bits/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS Catalina en dix nouveautés",
+      "date": "2019-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-en-dix-nouveautes/",
+      "site": "mg"
+    },
+    {
+      "title": "Le guide de macOS Catalina",
+      "date": "2019-10-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/le-guide-de-macos-catalina/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le guide de macOS Catalina est maintenant disponible",
+      "date": "2019-10-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-guide-de-macos-catalina-est-maintenant-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "De la triomphante capitulation de Microsoft",
+      "date": "2019-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/microsoft-capitulation/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pilotes d’imprimante sous macOS Catalina : pas de panique !",
+      "date": "2019-10-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pilotes-dimprimante-sous-macos-catalina-pas-de-panique/",
+      "site": "mg"
+    },
+    {
+      "title": "PayPal, Mastercard, Visa : Libra nous de partir",
+      "date": "2019-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/paypal-mastercard-visa-libra-nous-de-partir/",
+      "site": "mg"
+    },
+    {
+      "title": "Du prix Nobel de chimie",
+      "date": "2019-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/nobel-batteries/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la mort du fichier",
+      "date": "2019-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mort-fichier/",
+      "site": "mzd"
+    },
+    {
+      "title": "iPadOS : le risque du grille-pain-réfrigérateur",
+      "date": "2019-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipados-le-risque-du-grille-pain-refrigerateur/",
+      "site": "ig"
+    },
+    {
+      "title": "L’écran de votre iPhone 11 (Pro) est-il rayé ?",
+      "date": "2019-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lecran-de-votre-iphone-11-pro-est-il-raye/",
+      "site": "ig"
+    },
+    {
+      "title": "Libra, Libra pas ?",
+      "date": "2019-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/libra-libra-pas/",
+      "site": "mg"
+    },
+    {
+      "title": "MacFamilyTree 9 : nouvelle interface et nouveaux outils pour mieux connaitre votre famille",
+      "date": "2019-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macfamilytree-9-nouvelle-interface-et-nouveaux-outils-pour-mieux-connaitre/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment continuer à utiliser les applications 32 bits avec macOS Catalina",
+      "date": "2019-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-continuer-a-utiliser-les-applications-32-bits-avec-macos-catalina/",
+      "site": "mg"
+    },
+    {
+      "title": "La Commission européenne enquêterait sur Apple Pay",
+      "date": "2019-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-commission-europeenne-enqueterait-sur-apple-pay/",
+      "site": "ig"
+    },
+    {
+      "title": "Arlo Video Doorbell : une sonnette qui passe des coups de fil",
+      "date": "2019-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/arlo-video-doorbell-une-sonnette-qui-passe-des-coups-de-fil/",
+      "site": "ig"
+    },
+    {
+      "title": "Elago : des coques en silicone qui protègent mieux que celles d’Apple",
+      "date": "2019-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/elago-des-coques-en-silicone-qui-protegent-mieux-que-celles-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "L’iPhone (5c) à 100 € est là (chez Amazon)",
+      "date": "2019-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-5c-a-100-est-la-chez-amazon/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS Catalina : déplacer les fenêtres avec des raccourcis clavier",
+      "date": "2019-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-deplacer-les-fenetres-avec-des-raccourcis-clavier/",
+      "site": "mg"
+    },
+    {
+      "title": "Motif améliore son application d’impression photo",
+      "date": "2019-10-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motif-ameliore-son-application-dimpression-photo/",
+      "site": "ig"
+    },
+    {
+      "title": "De la bande-passante des voitures",
+      "date": "2019-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/pistes-automobiles/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mettez à jour vos applications, installez macOS Catalina",
+      "date": "2019-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mettez-a-jour-vos-applications-installez-macos-catalina/",
+      "site": "mg"
+    },
+    {
+      "title": "Que faire quand le stockage iCloud disponible est incorrect ?",
+      "date": "2019-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/que-faire-quand-le-stockage-icloud-disponible-est-incorrect/",
+      "site": "mg"
+    },
+    {
+      "title": "Crucial présente ses premiers SSD portables",
+      "date": "2019-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/crucial-presente-ses-premiers-ssd-portables/",
+      "site": "mg"
+    },
+    {
+      "title": "Twitter pourrait lâcher la bride des clients tiers",
+      "date": "2019-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/twitter-pourrait-lacher-la-bride-des-clients-tiers/",
+      "site": "mg"
+    },
+    {
+      "title": "Why Social Media is Ruining Your Life",
+      "date": "2019-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ormerod-social/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’« omniviolence » des États numérisés",
+      "date": "2019-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/omniviolence-etat/",
+      "site": "mzd"
+    },
+    {
+      "title": "Greg Kroah-Hartman : à l’heure de Spectre et Zombieload « vous devez choisir entre la sécurité et les performances »",
+      "date": "2019-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/greg-kroah-hartman-a-lheure-de-spectre-et-zombieload-vous-devez-choisir-entre/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu des AirPods Pro",
+      "date": "2019-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apercu-des-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "L’amour du français",
+      "date": "2019-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/rey-francais/",
+      "site": "mzd"
+    },
+    {
+      "title": "Linus Torvalds : « je ne suis plus un programmeur »",
+      "date": "2019-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linus-torvalds-je-ne-suis-plus-un-programmeur/",
+      "site": "mg"
+    },
+    {
+      "title": "Mini-test des Transcend ESD350C et LaCie Rugged, deux SSD externes « renforcés »",
+      "date": "2019-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-des-transcend-esd350c-et-lacie-rugged-deux-ssd-externes-renforces/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

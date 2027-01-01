@@ -24,7 +24,278 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "PencilCase ambitionne de devenir l’HyperCard d’iOS",
+      "date": "2014-04-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pencilcase-ambitionne-de-devenir-lhypercard-dios/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple s’achète les services de spécialistes de la reconnaissance vocale de Novauris",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-sachete-les-services-de-specialistes-de-la-reconnaissance-vocale-de/",
+      "site": "ig"
+    },
+    {
+      "title": "Brendan Eich quitte la direction de Mozilla",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brendan-eich-quitte-la-direction-de-mozilla/",
+      "site": "mg"
+    },
+    {
+      "title": "Interviews : ces développeurs iOS qui codent pour Android (et aiment ça)",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/interviews-ces-developpeurs-ios-qui-codent-pour-android-et-aiment-ca/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhoto imprime avec des bordures blanches",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphoto-imprime-avec-des-bordures-blanches/",
+      "site": "ig"
+    },
+    {
+      "title": "Noir à pois blancs",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/noir-a-pois-blancs/",
+      "site": "mg"
+    },
+    {
+      "title": "Office pour iPad : 12 millions de téléchargements en une semaine",
+      "date": "2014-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/office-pour-ipad-12-millions-de-telechargements-en-une-semaine/",
+      "site": "ig"
+    },
+    {
+      "title": "IFTTT sur l’iPad et avec du push",
+      "date": "2014-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ifttt-sur-lipad-et-avec-du-push/",
+      "site": "ig"
+    },
+    {
+      "title": "Lensbaby prépare une optique « artistique » pour iPhone",
+      "date": "2014-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lensbaby-prepare-une-optique-artistique-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Les Messages Vine concurrencent Instagram Direct",
+      "date": "2014-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-messages-vine-concurrencent-instagram-direct/",
+      "site": "ig"
+    },
+    {
+      "title": "LLVM se dote d’une fondation",
+      "date": "2014-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/llvm-se-dote-dune-fondation/",
+      "site": "mg"
+    },
+    {
+      "title": "John Frederick : Avid est concentrée sur « l’innovation et la croissance »",
+      "date": "2014-04-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/john-frederick-avid-est-concentree-sur-linnovation-et-la-croissance/",
+      "site": "mg"
+    },
+    {
+      "title": "Heartbleed : attention à cette méchante faille OpenSSL",
+      "date": "2014-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/heartbleed-attention-a-cette-mechante-faille-openssl/",
+      "site": "mg"
+    },
+    {
+      "title": "iBooks pour iOS : comment mettre à jour les livres de l’iBooks Store",
+      "date": "2014-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibooks-pour-ios-comment-mettre-a-jour-les-livres-de-libooks-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Netatmo ajoute un pluviomètre à sa station météo",
+      "date": "2014-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/netatmo-ajoute-un-pluviometre-a-sa-station-meteo/",
+      "site": "ig"
+    },
+    {
+      "title": "AltConf, l’autre WWDC",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/altconf-lautre-wwdc/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : en cas de problèmes avec les polices de caractères",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-en-cas-de-problemes-avec-les-polices-de-caracteres/",
+      "site": "mg"
+    },
+    {
+      "title": "BlackMagic Cintel : un scanner de films Thunderbolt 2 à 22 000 €",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blackmagic-cintel-un-scanner-de-films-thunderbolt-2-a-22-000/",
+      "site": "mg"
+    },
+    {
+      "title": "Chrome 34 avec des images responsive et de l’audio web",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/chrome-34-avec-des-images-responsive-et-de-laudio-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Day One, TextExpander et Calendars dans un « bundle » d’apps iOS",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/day-one-textexpander-et-calendars-dans-un-bundle-dapps-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Streaming vidéo : Amazon aurait dépassé Apple (ou pas)",
+      "date": "2014-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/streaming-video-amazon-aurait-depasse-apple-ou-pas/",
+      "site": "ig"
+    },
+    {
+      "title": "Rétro MacG : l’emblématique Macintosh SE/30",
+      "date": "2014-04-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/retro-macg-lemblematique-macintosh-se-30/",
+      "site": "mg"
+    },
+    {
+      "title": "Apache OpenOffice passe les 100 millions de téléchargements",
+      "date": "2014-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apache-openoffice-passe-les-100-millions-de-telechargements/",
+      "site": "mg"
+    },
+    {
+      "title": "FaceTime en carafe sur iOS 6",
+      "date": "2014-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facetime-en-carafe-sur-ios-6/",
+      "site": "ig"
+    },
+    {
+      "title": "Lenmar Meridian, Mili Power Spring 5 : test de deux coques-batteries pour iPhone 5/5s",
+      "date": "2014-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lenmar-meridian-mili-power-spring-5-test-de-deux-coques-batteries-pour-iphone-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Loom tourne dans le Carousel de Dropbox",
+      "date": "2014-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/loom-tourne-dans-le-carousel-de-dropbox/",
+      "site": "mg"
+    },
+    {
+      "title": "QEMU émule les processeurs ARM 64 bits",
+      "date": "2014-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/qemu-emule-les-processeurs-arm-64-bits/",
+      "site": "mg"
+    },
+    {
+      "title": "Vous utilisez AIM avec une adresse @mac.com ? Passez à OS X 10.7.2 !",
+      "date": "2014-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vous-utilisez-aim-avec-une-adresse-mac-com-passez-a-os-x-10-7-2/",
+      "site": "mg"
+    },
+    {
+      "title": "Illum : Lytro met sa technologie dans un appareil photo « classique »",
+      "date": "2014-04-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/illum-lytro-met-sa-technologie-dans-un-appareil-photo-classique/",
+      "site": "mg"
+    },
+    {
+      "title": "Angela Ahrendts rejoindra Apple la semaine prochaine",
+      "date": "2014-04-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/angela-ahrendts-rejoindra-apple-la-semaine-prochaine/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple annonce un split de son action",
+      "date": "2014-04-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-annonce-un-split-de-son-action/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T2 2014 : un trimestre ennuyeux, mais pas sans surprises",
+      "date": "2014-04-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t2-2014-un-trimestre-ennuyeux-mais-pas-sans-surprises/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple « à l’affût » de nouvelles acquisitions",
+      "date": "2014-04-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-a-laffut-de-nouvelles-acquisitions/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes, la 200e société américaine",
+      "date": "2014-04-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-la-200e-societe-americaine/",
+      "site": "ig"
+    },
+    {
+      "title": "L’Apple TV fait du surplace",
+      "date": "2014-04-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lapple-tv-fait-du-surplace/",
+      "site": "ig"
+    },
+    {
+      "title": "L’iPad, un PC comme les autres ?",
+      "date": "2014-04-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-un-pc-comme-les-autres/",
+      "site": "ig"
+    },
+    {
+      "title": "Tim Cook : mieux vaut être meilleur que premier",
+      "date": "2014-04-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-mieux-vaut-etre-meilleur-que-premier/",
+      "site": "mg"
+    },
+    {
+      "title": "Ces cruelles secondes qui nous séparent de nouveaux produits Apple",
+      "date": "2014-04-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ces-cruelles-secondes-qui-nous-separent-de-nouveaux-produits-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Logitech Mobile Speakerphone P710e",
+      "date": "2014-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-logitech-mobile-speakerphone-p710e/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Logitech Mobile Speakerphone P710e",
+      "date": "2014-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-logitech-mobile-speakerphone-p710e-85609/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l’étui Macally AirFolio pour MacBook Air 13 pouces",
+      "date": "2014-04-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-letui-macally-airfolio-pour-macbook-air-13-pouces/",
+      "site": "mg"
+    },
+    {
+      "title": "Ulysses se met des objectifs, s’assigne des mots-clefs et prend des couleurs",
+      "date": "2014-04-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ulysses-se-met-des-objectifs-sassigne-des-mots-clefs-et-prend-des-couleurs/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhonographie : test du Motrr Galileo",
+      "date": "2014-04-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphonographie-test-du-motrr-galileo-85607/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhonographie : test du Motrr Galileo",
+      "date": "2014-04-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphonographie-test-du-motrr-galileo/",
+      "site": "ig"
+    },
+    {
+      "title": "Saphir synthétique : la production de test aurait débuté",
+      "date": "2014-04-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/saphir-synthetique-la-production-de-test-aurait-debute/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

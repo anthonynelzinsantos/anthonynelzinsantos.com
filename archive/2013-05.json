@@ -262,7 +262,494 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple vend un montant record d’obligations à un taux historiquement bas",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-vend-un-montant-record-dobligations-a-un-taux-historiquement-bas/",
+      "site": "mg"
+    },
+    {
+      "title": "Déclarez vos revenus sur votre iPhone 5",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/declarez-vos-revenus-sur-votre-iphone-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Deux extensions Safari pour mieux gérer les onglets",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/deux-extensions-safari-pour-mieux-gerer-les-onglets/",
+      "site": "mg"
+    },
+    {
+      "title": "EasyJet teste Passbook dans six aéroports",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/easyjet-teste-passbook-dans-six-aeroports/",
+      "site": "ig"
+    },
+    {
+      "title": "Jawbone libère les données du bracelet Up",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jawbone-libere-les-donnees-du-bracelet-up/",
+      "site": "ig"
+    },
+    {
+      "title": "Le lecteur de podcasts Instacast passe d’iOS à OS X",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-lecteur-de-podcasts-instacast-passe-dios-a-os-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Les travaux de Jon Ive pourraient retarder iOS 7 [MàJ]",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-travaux-de-jon-ive-pourraient-retarder-ios-7-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "MaxConnect Dual SSD : deux SSD standard dans un iMac 27 pouces 2012",
+      "date": "2013-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maxconnect-dual-ssd-deux-ssd-standard-dans-un-imac-27-pouces-2012/",
+      "site": "mg"
+    },
+    {
+      "title": "Plus de Vine dans Twitter, plus de voix dans Kindle",
+      "date": "2013-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/plus-de-vine-dans-twitter-plus-de-voix-dans-kindle/",
+      "site": "ig"
+    },
+    {
+      "title": "Tablettes : Apple domine, Android aussi",
+      "date": "2013-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tablettes-apple-domine-android-aussi/",
+      "site": "ig"
+    },
+    {
+      "title": "Une centaine de sites hackés pour faciliter le phishing d’Apple ID",
+      "date": "2013-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-centaine-de-sites-hackes-pour-faciliter-le-phishing-dapple-id/",
+      "site": "mg"
+    },
+    {
+      "title": "Vie privée : l’EFF épingle Apple et salue Twitter",
+      "date": "2013-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vie-privee-leff-epingle-apple-et-salue-twitter/",
+      "site": "mg"
+    },
+    {
+      "title": "Xbox 720 : une deuxième présentation et un lien avec Curiosity",
+      "date": "2013-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/xbox-720-une-deuxieme-presentation-et-un-lien-avec-curiosity/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple et Samsung s'en vont-t-en guerre (mais pas entre eux) [MàJ]",
+      "date": "2013-05-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-et-samsung-sen-vont-t-en-guerre-mais-pas-entre-eux-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "Guide d’achat : quand sortiront les prochains produits d’Apple ?",
+      "date": "2013-05-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/guide-dachat-quand-sortiront-les-prochains-produits-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu du Leap Motion : le futur de l’informatique, avec des courbatures",
+      "date": "2013-05-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-du-leap-motion-le-futur-de-linformatique-avec-des-courbatures/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe abandonne la Creative Suite pour se concentrer sur le Creative Cloud",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-abandonne-la-creative-suite-pour-se-concentrer-sur-le-creative-cloud/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe Fireworks ne sera plus mis à jour",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-fireworks-ne-sera-plus-mis-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe présente un stylet et une règle pour iPad",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/adobe-presente-un-stylet-et-une-regle-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Le « Dropbox chiffré » FileRock annonce ses formules payantes",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-dropbox-chiffre-filerock-annonce-ses-formules-payantes/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du trackpad Logitech T651",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-trackpad-logitech-t651-72585/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du trackpad Logitech T651",
+      "date": "2013-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-trackpad-logitech-t651/",
+      "site": "mg"
+    },
+    {
+      "title": "Bill Gates : l’iPad « freiné » par l’absence de clavier et de Microsoft Office",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bill-gates-lipad-freine-par-labsence-de-clavier-et-de-microsoft-office/",
+      "site": "ig"
+    },
+    {
+      "title": "Boot Camp : en cas d’erreur « nous n'avons pas pu créer de nouvelle partition » avec Windows 8",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/boot-camp-en-cas-derreur-nous-navons-pas-pu-creer-de-nouvelle-partition-avec/",
+      "site": "mg"
+    },
+    {
+      "title": "Cinq souhaits pour Mail.app dans OS X 10.9",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cinq-souhaits-pour-mail-app-dans-os-x-10-9/",
+      "site": "mg"
+    },
+    {
+      "title": "Dropbox organise sa première conférence pour les développeurs",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dropbox-organise-sa-premiere-conference-pour-les-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Electronic Arts développera les prochains jeux Star Wars",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/electronic-arts-developpera-les-prochains-jeux-star-wars/",
+      "site": "mg"
+    },
+    {
+      "title": "Facebook colle des stickers, tacle Path et brise le cœur de Twitter",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facebook-colle-des-stickers-tacle-path-et-brise-le-coeur-de-twitter/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Drive partage d’un clic-droit",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-drive-partage-dun-clic-droit/",
+      "site": "mg"
+    },
+    {
+      "title": "Info MacG : les ateliers Apple Store fusionnent OS X et iOS",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/info-macg-les-ateliers-apple-store-fusionnent-os-x-et-ios/",
+      "site": "mg"
+    },
+    {
+      "title": "Jon Rubinstein rejoint le conseil d’administration de Qualcomm",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jon-rubinstein-rejoint-le-conseil-dadministration-de-qualcomm/",
+      "site": "ig"
+    },
+    {
+      "title": "Nintendo veut séduire les développeurs iOS et Android",
+      "date": "2013-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nintendo-veut-seduire-les-developpeurs-ios-et-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Sony Xperia Z : notre test !",
+      "date": "2013-05-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sony-xperia-z-notre-test/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Sony Xperia Z",
+      "date": "2013-05-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-sony-xperia-z/",
+      "site": "ig"
+    },
+    {
+      "title": "Info MacG : la direction d’Apple Retail contre-communique sur les horaires de nuit",
+      "date": "2013-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/info-macg-la-direction-dapple-retail-contre-communique-sur-les-horaires-de-nuit/",
+      "site": "mg"
+    },
+    {
+      "title": "Je raccroche l’iPhone : pour 100 000 apps de plus",
+      "date": "2013-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/je-raccroche-liphone-pour-100-000-apps-de-plus/",
+      "site": "ig"
+    },
+    {
+      "title": "Pear OS 7, une distribution GNU/Linux française très inspirée par OS X",
+      "date": "2013-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pear-os-7-une-distribution-gnu-linux-francaise-tres-inspiree-par-os-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Vidéo : le HTML5 vraiment plus économe que le Flash",
+      "date": "2013-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/video-le-html5-vraiment-plus-econome-que-le-flash/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Blu-ray Pure Audio, successeur du SACD et du DVD-Audio",
+      "date": "2013-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-blu-ray-pure-audio-successeur-du-sacd-et-du-dvd-audio/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Dell XPS 13 sous Ubuntu est disponible en France",
+      "date": "2013-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-dell-xps-13-sous-ubuntu-est-disponible-en-france/",
+      "site": "mg"
+    },
+    {
+      "title": "Skeuomorphisme contre flat design : un débat qui n’a pas lieu d’être",
+      "date": "2013-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/skeuomorphisme-contre-flat-design-un-debat-qui-na-pas-lieu-detre/",
+      "site": "mg"
+    },
+    {
+      "title": "Info MacG : les Apple Store mettent l’iPhone et l’iPad en avant",
+      "date": "2013-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/info-macg-les-apple-store-mettent-liphone-et-lipad-en-avant/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Fitbit Flex disponible en France, Runtastic présente ses premiers accessoires",
+      "date": "2013-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-fitbit-flex-disponible-en-france-runtastic-presente-ses-premiers-accessoires/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple pourrait faciliter le développement de « webapps natives »",
+      "date": "2013-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-pourrait-faciliter-le-developpement-de-webapps-natives/",
+      "site": "mg"
+    },
+    {
+      "title": "La liseuse « premium » Kobo Aura HD disponible en France",
+      "date": "2013-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-liseuse-premium-kobo-aura-hd-disponible-en-france/",
+      "site": "ig"
+    },
+    {
+      "title": "Une mise à jour firmware pour les SSD des MacBook Air mi-2012",
+      "date": "2013-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-mise-a-jour-firmware-pour-les-ssd-des-macbook-air-mi-2012/",
+      "site": "mg"
+    },
+    {
+      "title": "« Apprendre, vivre et aimer » : Google veut sauver l’humanité de l’informatique",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apprendre-vivre-et-aimer-google-veut-sauver-lhumanite-de-linformatique/",
+      "site": "mg"
+    },
+    {
+      "title": "Facebook et Twitter annoncent leurs Glassapps",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facebook-et-twitter-annoncent-leurs-glassapps/",
+      "site": "ig"
+    },
+    {
+      "title": "Fish 2.0, un shell pour les utilisateurs de Mac",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fish-2-0-un-shell-pour-les-utilisateurs-de-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 6 reçoit le feu vert du Pentagone",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-6-recoit-le-feu-vert-du-pentagone/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes 11.0.3 ouvre AirPlay à l’AppleScript",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-11-0-3-ouvre-airplay-a-lapplescript/",
+      "site": "ig"
+    },
+    {
+      "title": "OSX/KitM.A, un nouveau malware Mac qui prend des captures d’écran",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/osx-kitm-a-un-nouveau-malware-mac-qui-prend-des-captures-decran/",
+      "site": "mg"
+    },
+    {
+      "title": "Tim Cook assure qu’Apple paye ses impôts comme elle le doit",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-assure-quapple-paye-ses-impots-comme-elle-le-doit/",
+      "site": "mg"
+    },
+    {
+      "title": "Une app pour découvrir la 9e Symphonie de Beethoven",
+      "date": "2013-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-app-pour-decouvrir-la-9e-symphonie-de-beethoven/",
+      "site": "ig"
+    },
+    {
+      "title": "Ce que l’on veut dans iOS 7",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ce-que-lon-veut-dans-ios-7/",
+      "site": "ig"
+    },
+    {
+      "title": "iWatch : Apple testerait la production en conditions réelles",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iwatch-apple-testerait-la-production-en-conditions-reelles/",
+      "site": "ig"
+    },
+    {
+      "title": "Jolla présente son premier smartphone sous Sailfish OS",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jolla-presente-son-premier-smartphone-sous-sailfish-os/",
+      "site": "ig"
+    },
+    {
+      "title": "La PlayStation 4 (vraiment) dévoilée lors de l’E3",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-playstation-4-vraiment-devoilee-lors-de-le3/",
+      "site": "ig"
+    },
+    {
+      "title": "Les MacBook passeront sans doute à Haswell lors de la WWDC",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-macbook-passeront-sans-doute-a-haswell-lors-de-la-wwdc/",
+      "site": "mg"
+    },
+    {
+      "title": "Optimisation fiscale : quand Apple se fait plus vertueuse qu’elle ne l’est vraiment",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/optimisation-fiscale-quand-apple-se-fait-plus-vertueuse-quelle-ne-lest-vraiment/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung présente des écrans « super-Retina »",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-presente-des-ecrans-super-retina/",
+      "site": "mg"
+    },
+    {
+      "title": "Un ancien de Google dénonce les pratiques fiscales de la société",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ancien-de-google-denonce-les-pratiques-fiscales-de-la-societe/",
+      "site": "mg"
+    },
+    {
+      "title": "Yahoo! promet de ne pas « foutre Tumblr en l’air »",
+      "date": "2013-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/yahoo-promet-de-ne-pas-foutre-tumblr-en-lair/",
+      "site": "mg"
+    },
+    {
+      "title": "Citybike Now : trouvez le vélo le plus proche de vous",
+      "date": "2013-05-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/citybike-now-trouvez-le-velo-le-plus-proche-de-vous/",
+      "site": "ig"
+    },
+    {
+      "title": "Bandes-annonces QuickTime : Apple supprime les options de téléchargement",
+      "date": "2013-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bandes-annonces-quicktime-apple-supprime-les-options-de-telechargement/",
+      "site": "mg"
+    },
+    {
+      "title": "Corning compare le Gorilla Glass 3 au saphir synthétique",
+      "date": "2013-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/corning-compare-le-gorilla-glass-3-au-saphir-synthetique/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X 10.8.4 : la bêta 12E55 est disponible et ses nouveautés précisées",
+      "date": "2013-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-10-8-4-la-beta-12e55-est-disponible-et-ses-nouveautes-precisees/",
+      "site": "mg"
+    },
+    {
+      "title": "Responsabilité sociale : le rapport d’Apple pour le printemps 2013",
+      "date": "2013-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/responsabilite-sociale-le-rapport-dapple-pour-le-printemps-2013/",
+      "site": "mg"
+    },
+    {
+      "title": "YouTube sur Windows Phone : Microsoft et Google parviennent à un compromis",
+      "date": "2013-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/youtube-sur-windows-phone-microsoft-et-google-parviennent-a-un-compromis/",
+      "site": "ig"
+    },
+    {
+      "title": "La nouvelle politique de réparation de l’iPhone étendue aux AASP",
+      "date": "2013-05-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-nouvelle-politique-de-reparation-de-liphone-etendue-aux-aasp/",
+      "site": "ig"
+    },
+    {
+      "title": "Le gagnant de Curiosity devient le dieu de Godus",
+      "date": "2013-05-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-gagnant-de-curiosity-devient-le-dieu-de-godus/",
+      "site": "ig"
+    },
+    {
+      "title": "Sosh présente des offres quadruple play sans engagement à partir de 34,90 €",
+      "date": "2013-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sosh-presente-des-offres-quadruple-play-sans-engagement-a-partir-de-34-90/",
+      "site": "ig"
+    },
+    {
+      "title": "Sosh propose le multi-SIM en option à 5 €",
+      "date": "2013-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sosh-propose-le-multi-sim-en-option-a-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Twitter prend en largeur",
+      "date": "2013-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/twitter-prend-en-largeur/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple annonce le programme de l’iTunes Festival 2013",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-annonce-le-programme-de-litunes-festival-2013/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple continue à embaucher chez AMD",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-continue-a-embaucher-chez-amd/",
+      "site": "mg"
+    },
+    {
+      "title": "Gmail classe votre courrier à votre place",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gmail-classe-votre-courrier-a-votre-place/",
+      "site": "mg"
+    },
+    {
+      "title": "Greenpeace salue l’embauche de Lisa Jackson",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/greenpeace-salue-lembauche-de-lisa-jackson/",
+      "site": "mg"
+    },
+    {
+      "title": "Le « projecteur Instagram » Projecteo est disponible",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-projecteur-instagram-projecteo-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Les bandes-annonces iTunes en SD ou en HD",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-bandes-annonces-itunes-en-sd-ou-en-hd/",
+      "site": "ig"
+    },
+    {
+      "title": "Opera clarifie son cycle de développement",
+      "date": "2013-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/opera-clarifie-son-cycle-de-developpement/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

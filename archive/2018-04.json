@@ -2,7 +2,128 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "De la re-décentralisation du web",
+      "date": "2018-04-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/redecentralisation-web/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la politique française d’intelligence artificielle",
+      "date": "2018-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ai-macron/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du nouveau directeur de l’IA chez Apple",
+      "date": "2018-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ai-apple/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de l'iPad 6 : un « simple » iPad compatible Apple Pencil, et ça suffit",
+      "date": "2018-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lipad-6-un-simple-ipad-compatible-apple-pencil-et-ca-suffit/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’importance de la mémoire visuelle",
+      "date": "2018-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/memoire-visuelle/",
+      "site": "mzd"
+    },
+    {
+      "title": "La longue liste à puces d'Apple",
+      "date": "2018-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-longue-liste-a-puces-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Rugged Secure : le fameux disque de LaCie, maintenant chiffré",
+      "date": "2018-04-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rugged-secure-le-fameux-disque-de-lacie-maintenant-chiffre/",
+      "site": "mg"
+    },
+    {
+      "title": "Logitech Slim Folio : un étui-clavier qui transforme (presque) l’iPad 6 en iPad Pro",
+      "date": "2018-04-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/logitech-slim-folio-un-etui-clavier-qui-transforme-presque-lipad-6-en-ipad-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "VirnetX gagne une nouvelle bataille contre Apple, mais pourrait perdre la guerre",
+      "date": "2018-04-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/virnetx-gagne-une-nouvelle-bataille-contre-apple-mais-pourrait-perdre-la-guerre/",
+      "site": "mg"
+    },
+    {
+      "title": "Radeon ProRender, le plugin de ray tracing d’AMD, disponible sur macOS",
+      "date": "2018-04-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/radeon-prorender-le-plugin-de-ray-tracing-damd-disponible-sur-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "De la couleur pour la Sonos One, du monochrome pour la Beoplay P6",
+      "date": "2018-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-la-couleur-pour-la-sonos-one-du-monochrome-pour-la-beoplay-p6/",
+      "site": "ig"
+    },
+    {
+      "title": "De la sécurité du papier",
+      "date": "2018-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/paper-works/",
+      "site": "mzd"
+    },
+    {
+      "title": "Western Digital My Passport Wireless SSD : un disque sans-fil… mais aussi un lecteur de cartes SD et une batterie d’appoint",
+      "date": "2018-04-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/western-digital-my-passport-wireless-ssd-un-disque-sans-fil-mais-aussi-un/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment désactiver SIP (et le réactiver)",
+      "date": "2018-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-desactiver-sip-et-le-reactiver/",
+      "site": "mg"
+    },
+    {
+      "title": "De la cohérence des systèmes d’Apple",
+      "date": "2018-04-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/apple-core/",
+      "site": "mzd"
+    },
+    {
+      "title": "Michael Spindler, CEO d’Apple de 1993 à 1996, est mort",
+      "date": "2018-04-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/michael-spindler-ceo-dapple-de-1993-a-1996-est-mort/",
+      "site": "mg"
+    },
+    {
+      "title": "Un premier coup d’œil sur l’Apple Store des Champs-Élysées",
+      "date": "2018-04-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-premier-coup-doeil-sur-lapple-store-des-champs-elysees/",
+      "site": "mg"
+    },
+    {
+      "title": "Linksys Velop : test du successeur des bornes Airport",
+      "date": "2018-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linksys-velop-test-du-successeur-des-bornes-airport/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’« addiction » au smartphone",
+      "date": "2018-04-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/addiction-smartphone/",
+      "site": "mzd"
+    },
+    {
+      "title": "MacTeX 2018 arrive en avance et sans gros changements",
+      "date": "2018-04-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mactex-2018-arrive-en-avance-et-sans-gros-changements/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

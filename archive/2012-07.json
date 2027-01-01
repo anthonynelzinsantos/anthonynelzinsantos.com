@@ -1,0 +1,719 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "L'élargissement de la redevance aux ordinateurs étudiée par le gouvernement",
+      "date": "2012-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lelargissement-de-la-redevance-aux-ordinateurs-etudiee-par-le-gouvernement/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple tente d'augmenter la capacité du Genius Bar",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-tente-daugmenter-la-capacite-du-genius-bar/",
+      "site": "mg"
+    },
+    {
+      "title": "Avid se sépare de ses activités audio et vidéo grand public",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avid-se-separe-de-ses-activites-audio-et-video-grand-public/",
+      "site": "mg"
+    },
+    {
+      "title": "Beats Electronics achète le service de streaming MOG",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/beats-electronics-achete-le-service-de-streaming-mog/",
+      "site": "ig"
+    },
+    {
+      "title": "Les TED Books auront bientôt leur application dédiée",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-ted-books-auront-bientot-leur-application-dediee/",
+      "site": "ig"
+    },
+    {
+      "title": "Mozilla Boot to Gecko devient Firefox OS",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mozilla-boot-to-gecko-devient-firefox-os/",
+      "site": "ig"
+    },
+    {
+      "title": "Nokia est prête pour l'échec de Windows Phone",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-est-prete-pour-lechec-de-windows-phone/",
+      "site": "ig"
+    },
+    {
+      "title": "Samsung v. Apple : Google s'en mêle",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-v-apple-google-sen-mele/",
+      "site": "mg"
+    },
+    {
+      "title": "Sony s'offre le spécialiste du jeu en streaming Gaikai",
+      "date": "2012-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sony-soffre-le-specialiste-du-jeu-en-streaming-gaikai/",
+      "site": "mg"
+    },
+    {
+      "title": "Amazon s'intéresse aussi à la cartographie et acquiert UpNext",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/amazon-sinteresse-aussi-a-la-cartographie-et-acquiert-upnext/",
+      "site": "ig"
+    },
+    {
+      "title": "First sale : la vente de licences logicielles d'occasion est légale",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/first-sale-la-vente-de-licences-logicielles-doccasion-est-legale/",
+      "site": "mg"
+    },
+    {
+      "title": "Ice Cream Sandwich atteint enfin 10 % de parts de marché",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ice-cream-sandwich-atteint-enfin-10-de-parts-de-marche/",
+      "site": "ig"
+    },
+    {
+      "title": "iCloud bêta dévoile une version web de Rappels et Notes",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-beta-devoile-une-version-web-de-rappels-et-notes/",
+      "site": "mg"
+    },
+    {
+      "title": "Icônes : du Mac à l'iPhone et vice-versa",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icones-du-mac-a-liphone-et-vice-versa/",
+      "site": "mg"
+    },
+    {
+      "title": "iGoogle prend sa retraite",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/igoogle-prend-sa-retraite/",
+      "site": "mg"
+    },
+    {
+      "title": "Il y aura bientôt à boire et à manger dans l'App Store",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/il-y-aura-bientot-a-boire-et-a-manger-dans-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "La feuille de route de RIM pour 2013",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-feuille-de-route-de-rim-pour-2013/",
+      "site": "ig"
+    },
+    {
+      "title": "Mémoire flash : Micron acquiert Elpida",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/memoire-flash-micron-acquiert-elpida/",
+      "site": "mg"
+    },
+    {
+      "title": "Windows 8 Pro : une mise à jour à 39,99 $",
+      "date": "2012-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/windows-8-pro-une-mise-a-jour-a-39-99/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe assure que Flash est remplacé à 80 % par les standards du web",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-assure-que-flash-est-remplace-a-80-par-les-standards-du-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple récupère iPad3.com",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-recupere-ipad3-com/",
+      "site": "mg"
+    },
+    {
+      "title": "Jean-Louis Gassée avait conseillé Android à Nokia",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jean-louis-gassee-avait-conseille-android-a-nokia/",
+      "site": "ig"
+    },
+    {
+      "title": "L'imbroglio italien autour de l'AppleCare",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/limbroglio-italien-autour-de-lapplecare/",
+      "site": "mg"
+    },
+    {
+      "title": "Le CEO de RIM dans le déni le plus total",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-ceo-de-rim-dans-le-deni-le-plus-total/",
+      "site": "ig"
+    },
+    {
+      "title": "Les deux hypothèses pour un iPad mini 7,85\"",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-deux-hypotheses-pour-un-ipad-mini-7-85/",
+      "site": "ig"
+    },
+    {
+      "title": "Maclocks : une coque avec port Kensington pour MacBook Pro Retina [MàJ]",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maclocks-une-coque-avec-port-kensington-pour-macbook-pro-retina-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Panic : 20 secrets de Coda 2",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/panic-20-secrets-de-coda-2/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung : les ventes du Galaxy Nexus restent bloquées aux États-Unis [MàJ]",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-les-ventes-du-galaxy-nexus-restent-bloquees-aux-etats-unis-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Zorro Macsk : 150 € et votre iMac devient tactile multitouch",
+      "date": "2012-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/zorro-macsk-150-et-votre-imac-devient-tactile-multitouch/",
+      "site": "mg"
+    },
+    {
+      "title": "Le ministre du Budget s'oppose à la redevance étendue aux ordinateurs",
+      "date": "2012-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-ministre-du-budget-soppose-a-la-redevance-etendue-aux-ordinateurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Le prix des câbles Thunderbolt devrait baisser en 2013",
+      "date": "2012-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-prix-des-cables-thunderbolt-devrait-baisser-en-2013/",
+      "site": "mg"
+    },
+    {
+      "title": "Nexus Q : (presque) (pas) « made in USA »",
+      "date": "2012-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nexus-q-presque-pas-made-in-usa/",
+      "site": "ig"
+    },
+    {
+      "title": "Sendero Seeing Eye : un GPS étape par étape pour les aveugles",
+      "date": "2012-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sendero-seeing-eye-un-gps-etape-par-etape-pour-les-aveugles/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Store français : tensions, évaluations, négociations… et solution ?",
+      "date": "2012-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-francais-tensions-evaluations-negociations-et-solution/",
+      "site": "mg"
+    },
+    {
+      "title": "Forums : les sujets les plus actifs de la semaine",
+      "date": "2012-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/forums-les-sujets-les-plus-actifs-de-la-semaine-56845/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple fait la chasse aux receleurs de bêtas d'iOS",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-fait-la-chasse-aux-receleurs-de-betas-dios/",
+      "site": "ig"
+    },
+    {
+      "title": "Fortune Global 500 : Apple pointe à la 55e place",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fortune-global-500-apple-pointe-a-la-55e-place/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone live : un artiste allemand enregistre son utilisation de l'iPhone pendant un an",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-live-un-artiste-allemand-enregistre-son-utilisation-de-liphone-pendant/",
+      "site": "ig"
+    },
+    {
+      "title": "Jolla veut ressusciter MeeGo",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jolla-veut-ressusciter-meego/",
+      "site": "ig"
+    },
+    {
+      "title": "Réseaux sociaux spécialisés : FamilyWall et Muxi",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/reseaux-sociaux-specialises-familywall-et-muxi/",
+      "site": "ig"
+    },
+    {
+      "title": "Timbuk2 Power : des sacs qui rechargent votre iPhone",
+      "date": "2012-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/timbuk2-power-des-sacs-qui-rechargent-votre-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Dropbox Pro : deux fois plus d'espace pour le même prix",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dropbox-pro-deux-fois-plus-despace-pour-le-meme-prix/",
+      "site": "mg"
+    },
+    {
+      "title": "Google+ pour iOS redessiné et compatible iPad",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-pour-ios-redessine-et-compatible-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Le nouvel iPad sera commercialisé en Chine le 20 juillet prochain",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-nouvel-ipad-sera-commercialise-en-chine-le-20-juillet-prochain/",
+      "site": "ig"
+    },
+    {
+      "title": "Panneau de contrôle iCloud 2.0 pour Windows : première bêta",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/panneau-de-controle-icloud-2-0-pour-windows-premiere-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du MacBook Pro Retina 15\" mi-2012 Core i7 à 2,6 GHz",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-pro-retina-15-mi-2012-core-i7-a-2-6-ghz-56843/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du MacBook Pro Retina 15\" mi-2012 Core i7 à 2,6 GHz",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-pro-retina-15-mi-2012-core-i7-a-2-6-ghz/",
+      "site": "mg"
+    },
+    {
+      "title": "Twitter pour iOS améliore ses notifications",
+      "date": "2012-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/twitter-pour-ios-ameliore-ses-notifications/",
+      "site": "ig"
+    },
+    {
+      "title": "BlackBerry 10 aura son FaceTime",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/blackberry-10-aura-son-facetime/",
+      "site": "ig"
+    },
+    {
+      "title": "Chrome 22 abandonne Mac OS X Leopard",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/chrome-22-abandonne-mac-os-x-leopard/",
+      "site": "mg"
+    },
+    {
+      "title": "Kouziro : une tablette Android... 21,5\" !",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kouziro-une-tablette-android-21-5/",
+      "site": "ig"
+    },
+    {
+      "title": "L'abandon de la norme EPEAT coûte à Apple la ville de San Francisco",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/labandon-de-la-norme-epeat-coute-a-apple-la-ville-de-san-francisco/",
+      "site": "mg"
+    },
+    {
+      "title": "Metroon : un thème Windows (Phone) 8 pour iPhone",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/metroon-un-theme-windows-phone-8-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Pour améliorer l'autonomie du MacBook Pro Retina",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pour-ameliorer-lautonomie-du-macbook-pro-retina/",
+      "site": "mg"
+    },
+    {
+      "title": "Rumeurs : un iPod nano à bouton d'accueil, un iPhone en alu et un iPad mini en plastique",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/rumeurs-un-ipod-nano-a-bouton-daccueil-un-iphone-en-alu-et-un-ipad-mini-en/",
+      "site": "ig"
+    },
+    {
+      "title": "Vers une unification du marché européen de la musique",
+      "date": "2012-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vers-une-unification-du-marche-europeen-de-la-musique/",
+      "site": "ig"
+    },
+    {
+      "title": "Brevets FRAND : le Congrès américain s'en mêle",
+      "date": "2012-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brevets-frand-le-congres-americain-sen-mele/",
+      "site": "mg"
+    },
+    {
+      "title": "Dropbox remercie les premiers abonnés en leur offrant leur abonnement",
+      "date": "2012-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dropbox-remercie-les-premiers-abonnes-en-leur-offrant-leur-abonnement/",
+      "site": "mg"
+    },
+    {
+      "title": "MacTeX : la version 2012 est là",
+      "date": "2012-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mactex-la-version-2012-est-la/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft combattra Apple sur tous les fronts",
+      "date": "2012-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-combattra-apple-sur-tous-les-fronts/",
+      "site": "mg"
+    },
+    {
+      "title": "Textmate prend en charge Gatekeeper",
+      "date": "2012-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/textmate-prend-en-charge-gatekeeper/",
+      "site": "mg"
+    },
+    {
+      "title": "DSD-300 : le cocon musical moelleux de Denon",
+      "date": "2012-07-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dsd-300-le-cocon-musical-moelleux-de-denon/",
+      "site": "ig"
+    },
+    {
+      "title": "Vendu, Digg fusionne avec News.me",
+      "date": "2012-07-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vendu-digg-fusionne-avec-news-me/",
+      "site": "mg"
+    },
+    {
+      "title": "Tim Cook participe à la réunion Allen & Company",
+      "date": "2012-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-participe-a-la-reunion-allen-company/",
+      "site": "mg"
+    },
+    {
+      "title": "Bertrand Serlet rejoint le conseil d'administration de Parallels",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bertrand-serlet-rejoint-le-conseil-dadministration-de-parallels/",
+      "site": "mg"
+    },
+    {
+      "title": "De petits soucis avec Dropbox [MàJx3]",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/de-petits-soucis-avec-dropbox-majx3/",
+      "site": "mg"
+    },
+    {
+      "title": "L'ancien VP d'iAd devient CEO de Leap Motion",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lancien-vp-diad-devient-ceo-de-leap-motion/",
+      "site": "mg"
+    },
+    {
+      "title": "Richard Branson voudrait racheter Virgin Records",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/richard-branson-voudrait-racheter-virgin-records/",
+      "site": "ig"
+    },
+    {
+      "title": "Samsung met à jour le Galaxy S III pour y retirer la recherche universelle",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-met-a-jour-le-galaxy-s-iii-pour-y-retirer-la-recherche-universelle/",
+      "site": "mg"
+    },
+    {
+      "title": "Une faille de sécurité dans le Kindle Touch d'Amazon",
+      "date": "2012-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-faille-de-securite-dans-le-kindle-touch-damazon/",
+      "site": "ig"
+    },
+    {
+      "title": "Brevets : Motorola perd mais gagne, Google défend HTC, Apple et ses barres de défilement",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brevets-motorola-perd-mais-gagne-google-defend-htc-apple-et-ses-barres-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Chrome pour iOS : 1,5 % de parts d'usage",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/chrome-pour-ios-1-5-de-parts-dusage/",
+      "site": "ig"
+    },
+    {
+      "title": "Gizmodo : le sac à dos de Steve Wozniak",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gizmodo-le-sac-a-dos-de-steve-wozniak/",
+      "site": "mg"
+    },
+    {
+      "title": "L'EPEAT renforce sa surveillance des ordinateurs ultra-fins",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lepeat-renforce-sa-surveillance-des-ordinateurs-ultra-fins/",
+      "site": "mg"
+    },
+    {
+      "title": "Le catalogue de livres électroniques de Google Play disponible en France",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-catalogue-de-livres-electroniques-de-google-play-disponible-en-france/",
+      "site": "ig"
+    },
+    {
+      "title": "MacBook Air 2012 : un bogue sonore avec les écrans Thunderbolt",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-air-2012-un-bogue-sonore-avec-les-ecrans-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "OmniWeb s'adapte à Mountain Lion",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/omniweb-sadapte-a-mountain-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung ou Toshiba : les différences des SSD des MacBook Air",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-ou-toshiba-les-differences-des-ssd-des-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "Steam arrive sur Ubuntu",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steam-arrive-sur-ubuntu/",
+      "site": "mg"
+    },
+    {
+      "title": "Twelve South : le BookBook pour iPhone désormais en noir",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/twelve-south-le-bookbook-pour-iphone-desormais-en-noir/",
+      "site": "ig"
+    },
+    {
+      "title": "Walkman F800 : le nouveau baladeur Android de Sony",
+      "date": "2012-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/walkman-f800-le-nouveau-baladeur-android-de-sony/",
+      "site": "ig"
+    },
+    {
+      "title": "Dell remet un pied dans le marché Linux",
+      "date": "2012-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dell-remet-un-pied-dans-le-marche-linux/",
+      "site": "mg"
+    },
+    {
+      "title": "Nokia perd un milliard d'euros, mais vend 4 millions de Lumia",
+      "date": "2012-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-perd-un-milliard-deuros-mais-vend-4-millions-de-lumia/",
+      "site": "ig"
+    },
+    {
+      "title": "Installez Firefox OS sur votre Mac",
+      "date": "2012-07-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/installez-firefox-os-sur-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Android 4.1 est disponible",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-4-1-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Films dans le nuage : pas encore en France, mais avec la 20th Century Fox",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/films-dans-le-nuage-pas-encore-en-france-mais-avec-la-20th-century-fox/",
+      "site": "ig"
+    },
+    {
+      "title": "Le piratage des achats in-app corrigé dans iOS 6",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-piratage-des-achats-in-app-corrige-dans-ios-6/",
+      "site": "ig"
+    },
+    {
+      "title": "Musique : les classiques se vendent mieux que les nouveautés",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/musique-les-classiques-se-vendent-mieux-que-les-nouveautes/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X lui aussi sujet à la faille des achats in-app",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lui-aussi-sujet-a-la-faille-des-achats-in-app/",
+      "site": "mg"
+    },
+    {
+      "title": "Quelques problèmes avec l'App Store",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quelques-problemes-avec-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Quicksilver 1.0 se rapproche",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quicksilver-1-0-se-rapproche/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung v. Apple : un procès sans guerre thermonucléaire",
+      "date": "2012-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-v-apple-un-proces-sans-guerre-thermonucleaire/",
+      "site": "mg"
+    },
+    {
+      "title": "Spotify : un centime d'euro par écoute qui pèse lourd",
+      "date": "2012-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/spotify-un-centime-deuro-par-ecoute-qui-pese-lourd/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mountain Lion sera commercialisé demain",
+      "date": "2012-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mountain-lion-sera-commercialise-demain/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T3 2012 : tout ce qu'il faut savoir",
+      "date": "2012-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t3-2012-tout-ce-quil-faut-savoir/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple offre OS X Mountain Lion aux développeurs",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-offre-os-x-mountain-lion-aux-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple TV : le hobby qui se vendait comme des petits pains",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-tv-le-hobby-qui-se-vendait-comme-des-petits-pains/",
+      "site": "ig"
+    },
+    {
+      "title": "BUILD : la conférence des développeurs de Microsoft le 30 octobre",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/build-la-conference-des-developpeurs-de-microsoft-le-30-octobre/",
+      "site": "mg"
+    },
+    {
+      "title": "Combien Apple a-t-elle vendu d'iPod touch ?",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/combien-apple-a-t-elle-vendu-dipod-touch/",
+      "site": "ig"
+    },
+    {
+      "title": "Des ventes de Mac en forme de trompe-l'œil",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-ventes-de-mac-en-forme-de-trompe-loeil/",
+      "site": "mg"
+    },
+    {
+      "title": "Google-Motorola : 5,5 milliards de dollars de brevets",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-motorola-5-5-milliards-de-dollars-de-brevets/",
+      "site": "mg"
+    },
+    {
+      "title": "iCloud : 2 millions d'inscrits par semaine",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-2-millions-dinscrits-par-semaine/",
+      "site": "mg"
+    },
+    {
+      "title": "La transition d'automne et les rumeurs pour expliquer la chute des ventes d'iPhone",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-transition-dautomne-et-les-rumeurs-pour-expliquer-la-chute-des-ventes-diphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Le grand silence d'Apple au sujet de Passbook",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-grand-silence-dapple-au-sujet-de-passbook/",
+      "site": "ig"
+    },
+    {
+      "title": "Mac App Store : le Lion est mort cet après-midi [MàJ]",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-app-store-le-lion-est-mort-cet-apres-midi-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Nouveau record de ventes pour l'iPad",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nouveau-record-de-ventes-pour-lipad/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mountain Lion : détails sur le programme de mise à jour [MàJ]",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mountain-lion-details-sur-le-programme-de-mise-a-jour-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "RoaringApps : vos apps sont-elles compatibles avec Mountain Lion ?",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/roaringapps-vos-apps-sont-elles-compatibles-avec-mountain-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Une pétition pour que Google maintienne Sparrow",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-petition-pour-que-google-maintienne-sparrow/",
+      "site": "mg"
+    },
+    {
+      "title": "Xcode 4.4 est disponible",
+      "date": "2012-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/xcode-4-4-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Google, Facebook, Amazon et eBay forment l'Internet Association",
+      "date": "2012-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-facebook-amazon-et-ebay-forment-linternet-association/",
+      "site": "mg"
+    },
+    {
+      "title": "Pourquoi l'iPhone cale en France",
+      "date": "2012-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-liphone-cale-en-france/",
+      "site": "ig"
+    },
+    {
+      "title": "Une compilation des Beatles exclusive à iTunes",
+      "date": "2012-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-compilation-des-beatles-exclusive-a-itunes/",
+      "site": "ig"
+    },
+    {
+      "title": "Les nouveautés d'OS X Mountain Lion, notre nouveau livre",
+      "date": "2012-07-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-nouveautes-dos-x-mountain-lion-notre-nouveau-livre/",
+      "site": "mg"
+    },
+    {
+      "title": "« Ship first, fix later » : un monde en bêta",
+      "date": "2012-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ship-first-fix-later-un-monde-en-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "Gmail pour iOS plus fluide",
+      "date": "2012-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/gmail-pour-ios-plus-fluide/",
+      "site": "ig"
+    },
+    {
+      "title": "iWork.com tire sa révérence",
+      "date": "2012-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iwork-com-tire-sa-reverence/",
+      "site": "mg"
+    },
+    {
+      "title": "Light Detector parle et est plus précis",
+      "date": "2012-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/light-detector-parle-et-est-plus-precis/",
+      "site": "ig"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

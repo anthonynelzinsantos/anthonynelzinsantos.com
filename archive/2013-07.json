@@ -374,7 +374,416 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple et Samsung continuent à gagner des parts de marché",
+      "date": "2013-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-et-samsung-continuent-a-gagner-des-parts-de-marche/",
+      "site": "ig"
+    },
+    {
+      "title": "Darwin : iOS 7 plus évolué qu’OS X 10.9",
+      "date": "2013-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/darwin-ios-7-plus-evolue-quos-x-10-9/",
+      "site": "mg"
+    },
+    {
+      "title": "Les cadres d’Apple exercent 80 millions de dollars d’options",
+      "date": "2013-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-cadres-dapple-exercent-80-millions-de-dollars-doptions/",
+      "site": "mg"
+    },
+    {
+      "title": "Nokia prend le contrôle de Nokia Siemens Networks",
+      "date": "2013-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-prend-le-controle-de-nokia-siemens-networks/",
+      "site": "ig"
+    },
+    {
+      "title": "Sony présente le RX100 II",
+      "date": "2013-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sony-presente-le-rx100-ii/",
+      "site": "mg"
+    },
+    {
+      "title": "Le livre numérique entre dans les mœurs",
+      "date": "2013-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-livre-numerique-entre-dans-les-moeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "MacBook Air 2013 : mise à jour de notre guide des Mac",
+      "date": "2013-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-air-2013-mise-a-jour-de-notre-guide-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Shoebox se pique de généalogie",
+      "date": "2013-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/shoebox-se-pique-de-genealogie/",
+      "site": "ig"
+    },
+    {
+      "title": "Quel MacBook Air 2013 choisir ?",
+      "date": "2013-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quel-macbook-air-2013-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "Forums : la ballade des gens heureux",
+      "date": "2013-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/forums-la-ballade-des-gens-heureux/",
+      "site": "mg"
+    },
+    {
+      "title": "L’Arcep, un gendarme des télécoms sans bâton",
+      "date": "2013-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/larcep-un-gendarme-des-telecoms-sans-baton/",
+      "site": "ig"
+    },
+    {
+      "title": "Le soleil est de retour, les explosions de téléphones aussi",
+      "date": "2013-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-soleil-est-de-retour-les-explosions-de-telephones-aussi/",
+      "site": "ig"
+    },
+    {
+      "title": "Adblock : Google a-t-elle payé pour ne pas être bloquée ?",
+      "date": "2013-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adblock-google-a-t-elle-paye-pour-ne-pas-etre-bloquee/",
+      "site": "mg"
+    },
+    {
+      "title": "Des caisses iPad vendues en Apple Store",
+      "date": "2013-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-caisses-ipad-vendues-en-apple-store/",
+      "site": "ig"
+    },
+    {
+      "title": "« Designed by Apple in California » arrive en France",
+      "date": "2013-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/designed-by-apple-in-california-arrive-en-france/",
+      "site": "mg"
+    },
+    {
+      "title": "« Designed by Apple in California », une campagne de 30 ans",
+      "date": "2013-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/designed-by-apple-in-california-une-campagne-de-30-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "iBookstore : Apple perd son procès face au Département américain de la justice [MàJ]",
+      "date": "2013-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibookstore-apple-perd-son-proces-face-au-departement-americain-de-la-justice-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "1 500 jeux Steam en soldes",
+      "date": "2013-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/1-500-jeux-steam-en-soldes/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour de l'Utilitaire AirPort",
+      "date": "2013-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-de-lutilitaire-airport/",
+      "site": "mg"
+    },
+    {
+      "title": "Petite mise à jour pour OS X Mavericks",
+      "date": "2013-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/petite-mise-a-jour-pour-os-x-mavericks/",
+      "site": "mg"
+    },
+    {
+      "title": "Adblock : Google confirme avoir payé pour ne pas être bloquée",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adblock-google-confirme-avoir-paye-pour-ne-pas-etre-bloquee/",
+      "site": "mg"
+    },
+    {
+      "title": "Angry Birds Friends, sans friends",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/angry-birds-friends-sans-friends/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple mène l’enquête sur sa filière de fourniture en étain",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-mene-lenquete-sur-sa-filiere-de-fourniture-en-etain/",
+      "site": "mg"
+    },
+    {
+      "title": "L'Apple Store est fermé [MàJ]",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lapple-store-est-ferme-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Pebble a vendu 275 000 montres connectées",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pebble-a-vendu-275-000-montres-connectees/",
+      "site": "ig"
+    },
+    {
+      "title": "Tweetbot règle ses agaçants petits problèmes",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tweetbot-regle-ses-agacants-petits-problemes/",
+      "site": "mg"
+    },
+    {
+      "title": "Verizon pourrait devoir 14 milliards de dollars à Apple",
+      "date": "2013-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/verizon-pourrait-devoir-14-milliards-de-dollars-a-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "Notre livre sur OS X Server bientôt mis à jour",
+      "date": "2013-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/notre-livre-sur-os-x-server-bientot-mis-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Google et Microsoft combattent ensemble le piratage et la contrefaçon",
+      "date": "2013-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-et-microsoft-combattent-ensemble-le-piratage-et-la-contrefacon/",
+      "site": "mg"
+    },
+    {
+      "title": "Chrome communique mieux avec les autres apps Google",
+      "date": "2013-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/chrome-communique-mieux-avec-les-autres-apps-google/",
+      "site": "ig"
+    },
+    {
+      "title": "Mise à jour de sécurité pour Tumblr sur iOS",
+      "date": "2013-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mise-a-jour-de-securite-pour-tumblr-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X 10.8.5 en bêta 5",
+      "date": "2013-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-10-8-5-en-beta-5/",
+      "site": "mg"
+    },
+    {
+      "title": "Android 4.3 et la Nexus 7 2 présentés au milieu des croissants",
+      "date": "2013-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-4-3-et-la-nexus-7-2-presentes-au-milieu-des-croissants/",
+      "site": "ig"
+    },
+    {
+      "title": "G.fast : le cuivre à la rescousse de la fibre",
+      "date": "2013-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/g-fast-le-cuivre-a-la-rescousse-de-la-fibre/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Liquidmetal plus facile à produire à grande échelle",
+      "date": "2013-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-liquidmetal-plus-facile-a-produire-a-grande-echelle/",
+      "site": "ig"
+    },
+    {
+      "title": "PRISM : Apple, Google et Microsoft demandent la transparence",
+      "date": "2013-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/prism-apple-google-et-microsoft-demandent-la-transparence/",
+      "site": "mg"
+    },
+    {
+      "title": "Rappel : les limites de stockage d'iCloud",
+      "date": "2013-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rappel-les-limites-de-stockage-dicloud/",
+      "site": "mg"
+    },
+    {
+      "title": "OVH et les forums Ubuntu eux aussi piratés",
+      "date": "2013-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ovh-et-les-forums-ubuntu-eux-aussi-pirates/",
+      "site": "mg"
+    },
+    {
+      "title": "Qobuz streame en qualité CD",
+      "date": "2013-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qobuz-streame-en-qualite-cd/",
+      "site": "ig"
+    },
+    {
+      "title": "De bonnes affaires sur les accessoires iPad chez LDLC",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-bonnes-affaires-sur-les-accessoires-ipad-chez-ldlc/",
+      "site": "ig"
+    },
+    {
+      "title": "Des nouveautés Apple « tout au long » de l'année 2014",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-nouveautes-apple-tout-au-long-de-lannee-2014/",
+      "site": "mg"
+    },
+    {
+      "title": "Des sacs pensés pour le MacBook Air chez Kensington",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-sacs-penses-pour-le-macbook-air-chez-kensington/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour de l'app Apple Store",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mise-a-jour-de-lapp-apple-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats Apple T3 2013 : des ventes en légère hausse pour un bénéfice en forte baisse",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t3-2013-des-ventes-en-legere-hausse-pour-un-benefice-en-forte/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T3 2013 : tout ce qu’il faut savoir",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t3-2013-tout-ce-quil-faut-savoir/",
+      "site": "mg"
+    },
+    {
+      "title": "Viber piratée à son tour",
+      "date": "2013-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/viber-piratee-a-son-tour/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple planque l'iPod sous le tapis",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-planque-lipod-sous-le-tapis/",
+      "site": "ig"
+    },
+    {
+      "title": "Expliquer la chute des ventes d'iPad",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/expliquer-la-chute-des-ventes-dipad/",
+      "site": "ig"
+    },
+    {
+      "title": "iCloud compte 320 millions d'utilisateurs",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-compte-320-millions-dutilisateurs/",
+      "site": "mg"
+    },
+    {
+      "title": "L'App Store fait la fortune d'EA",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lapp-store-fait-la-fortune-dea/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPhone, surprise des résultats financiers d'Apple",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-surprise-des-resultats-financiers-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "Le bon démarrage des MacBook Air Haswell",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-bon-demarrage-des-macbook-air-haswell/",
+      "site": "mg"
+    },
+    {
+      "title": "Les Apple Store en chiffres",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-apple-store-en-chiffres/",
+      "site": "mg"
+    },
+    {
+      "title": "Tout comprendre des résultats Apple du T3 2013",
+      "date": "2013-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tout-comprendre-des-resultats-apple-du-t3-2013/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple développe Siri à Boston",
+      "date": "2013-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-developpe-siri-a-boston/",
+      "site": "ig"
+    },
+    {
+      "title": "Forums iGen : des iPhone qui prennent des congés",
+      "date": "2013-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/forums-igen-des-iphone-qui-prennent-des-conges/",
+      "site": "ig"
+    },
+    {
+      "title": "Forums MacG : les coups de chaleur des MacBook Pro Retina",
+      "date": "2013-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/forums-macg-les-coups-de-chaleur-des-macbook-pro-retina/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 7 bêta 4 est (enfin) disponible",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-7-beta-4-est-enfin-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 7 bêta 4 est disponible",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-7-beta-4-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 7 bêta 4 pointe du doigt des capteurs d'empreintes",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-7-beta-4-pointe-du-doigt-des-capteurs-dempreintes/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes 11.1 en bêta avec iTunes Radio",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-11-1-en-beta-avec-itunes-radio/",
+      "site": "ig"
+    },
+    {
+      "title": "Les nouveautés d'iOS 7 bêta 4",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-nouveautes-dios-7-beta-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Les problèmes d'iOS 7 bêta 4",
+      "date": "2013-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-problemes-dios-7-beta-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Info MacG : Apple Retail France se désiste de son pourvoi en cassation",
+      "date": "2013-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/info-macg-apple-retail-france-se-desiste-de-son-pourvoi-en-cassation/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 7b4 : une API rien que pour Snapchat",
+      "date": "2013-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-7b4-une-api-rien-que-pour-snapchat/",
+      "site": "ig"
+    },
+    {
+      "title": "L'Apple TV peut acheter de la musique",
+      "date": "2013-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lapple-tv-peut-acheter-de-la-musique/",
+      "site": "ig"
+    },
+    {
+      "title": "Tout va bien dans le meilleur des mondes pour Bob Mansfield",
+      "date": "2013-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tout-va-bien-dans-le-meilleur-des-mondes-pour-bob-mansfield/",
+      "site": "mg"
+    },
+    {
+      "title": "Xcode 5 et OS X Server pour Mavericks en DP4",
+      "date": "2013-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/xcode-5-et-os-x-server-pour-mavericks-en-dp4/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

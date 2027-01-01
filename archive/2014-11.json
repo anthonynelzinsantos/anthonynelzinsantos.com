@@ -94,7 +94,206 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "AirParrot dote Chrome OS du mode miroir AirPlay",
+      "date": "2014-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/airparrot-dote-chrome-os-du-mode-miroir-airplay/",
+      "site": "mg"
+    },
+    {
+      "title": "Quelques vidéos supplémentaires dans Les nouveautés d’OS X Yosemite",
+      "date": "2014-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quelques-videos-supplementaires-dans-les-nouveautes-dos-x-yosemite/",
+      "site": "mg"
+    },
+    {
+      "title": "Quels algorithmes pour la politique culturelle française ?",
+      "date": "2014-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/cm/politique-culturelle/",
+      "site": "cm"
+    },
+    {
+      "title": "Test du Philips Hue Tap",
+      "date": "2014-11-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-philips-hue-tap/",
+      "site": "ig"
+    },
+    {
+      "title": "Identifiez le modèle de votre Mac",
+      "date": "2014-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/identifiez-le-modele-de-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Yosemite : adaptez la barre d’adresse de Safari à vos goûts",
+      "date": "2014-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-adaptez-la-barre-dadresse-de-safari-a-vos-gouts/",
+      "site": "mg"
+    },
+    {
+      "title": "Typed : Realmac dévoile son éditeur de texte",
+      "date": "2014-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/typed-realmac-devoile-son-editeur-de-texte/",
+      "site": "mg"
+    },
+    {
+      "title": "Activité : le traqueur « Swiss Made » de Withings en précommande",
+      "date": "2014-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/activite-le-traqueur-swiss-made-de-withings-en-precommande/",
+      "site": "ig"
+    },
+    {
+      "title": "GTAT, le « fournisseur asservi » par Apple",
+      "date": "2014-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gtat-le-fournisseur-asservi-par-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Les nouveautés d’iOS 8 passe à iOS 8.1",
+      "date": "2014-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-nouveautes-dios-8-passe-a-ios-8-1/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 6 Plus : le re-test",
+      "date": "2014-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-6-plus-le-re-test/",
+      "site": "ig"
+    },
+    {
+      "title": "Dell XPS 11 « 2 en 1 » : entre MacBook Air et iPad Pro",
+      "date": "2014-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dell-xps-11-2-en-1-entre-macbook-air-et-ipad-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Kairos T-Band : un bracelet connecté pour montres mécaniques",
+      "date": "2014-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kairos-t-band-un-bracelet-connecte-pour-montres-mecaniques/",
+      "site": "ig"
+    },
+    {
+      "title": "Une nouvelle présentation pour les tutoriels de MacGeneration",
+      "date": "2014-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-nouvelle-presentation-pour-les-tutoriels-de-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "Xcode 6.1.1 : une GM avec des corrections pour Swift",
+      "date": "2014-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/xcode-6-1-1-une-gm-avec-des-corrections-pour-swift/",
+      "site": "mg"
+    },
+    {
+      "title": "ComfortWay : une coque iPhone pour réduire les frais d’itinérance",
+      "date": "2014-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comfortway-une-coque-iphone-pour-reduire-les-frais-ditinerance/",
+      "site": "ig"
+    },
+    {
+      "title": "Shhhh, une app pour lâcher son smartphone",
+      "date": "2014-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/shhhh-une-app-pour-lacher-son-smartphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Qui veut la peau des classes préparatoires ?",
+      "date": "2014-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/classes-prepa/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de l’Amazon Kindle 2014",
+      "date": "2014-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lamazon-kindle-2014/",
+      "site": "ig"
+    },
+    {
+      "title": "AirParrot diffuse sur le Chromecast",
+      "date": "2014-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/airparrot-diffuse-sur-le-chromecast/",
+      "site": "mg"
+    },
+    {
+      "title": "Anti-concurrence : le Parlement européen presse pour un démantèlement de Google",
+      "date": "2014-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/anti-concurrence-le-parlement-europeen-presse-pour-un-demantelement-de-google/",
+      "site": "mg"
+    },
+    {
+      "title": "iAd : Apple vend ses encarts publicitaires aux enchères",
+      "date": "2014-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iad-apple-vend-ses-encarts-publicitaires-aux-encheres/",
+      "site": "ig"
+    },
+    {
+      "title": "L’envoi de photos sur la photothèque iCloud quitte la bêta",
+      "date": "2014-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lenvoi-de-photos-sur-la-phototheque-icloud-quitte-la-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "iBooks : 450 millions de dollars pour clore un vieux dossier",
+      "date": "2014-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ibooks-450-millions-de-dollars-pour-clore-un-vieux-dossier/",
+      "site": "ig"
+    },
+    {
+      "title": "Home : Plex veut s’imposer dans tous les foyers",
+      "date": "2014-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/home-plex-veut-simposer-dans-tous-les-foyers/",
+      "site": "mg"
+    },
+    {
+      "title": "Quel Mac mini 2014 choisir ?",
+      "date": "2014-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quel-mac-mini-2014-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "10 % de réduction sur les Mac et les iPad à la Fnac",
+      "date": "2014-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/10-de-reduction-sur-les-mac-et-les-ipad-a-la-fnac/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Yosemite : le ⌘S façon Pinocchio",
+      "date": "2014-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-le-s-facon-pinocchio/",
+      "site": "mg"
+    },
+    {
+      "title": "« SFR sera la marque emblématique » du groupe Numericable",
+      "date": "2014-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sfr-sera-la-marque-emblematique-du-groupe-numericable/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : forcer à quitter l’application en cours",
+      "date": "2014-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-forcer-a-quitter-lapplication-en-cours/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : verrouiller le champ de Spotlight à l’écran",
+      "date": "2014-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-verrouiller-le-champ-de-spotlight-a-lecran/",
+      "site": "mg"
+    },
+    {
+      "title": "Iconic : un livre de photos de Mac avec un témoin de veille",
+      "date": "2014-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iconic-un-livre-de-photos-de-mac-avec-un-temoin-de-veille/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la batterie PowerSkin Pop’n 2 pour iPhone",
+      "date": "2014-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-batterie-powerskin-popn-2-pour-iphone/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

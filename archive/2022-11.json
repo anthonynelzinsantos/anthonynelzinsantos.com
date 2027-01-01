@@ -21,7 +21,116 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lentement (25)",
+      "date": "2022-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-25/",
+      "site": "mzd"
+    },
+    {
+      "title": "Anti-oups, Mail bégaie",
+      "date": "2022-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/anti-oups-mail-begaie/",
+      "site": "mg"
+    },
+    {
+      "title": "Faut-il activer le nouveau mode Isolement pour protéger ses appareils ?",
+      "date": "2022-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/faut-il-activer-le-nouveau-mode-isolement-pour-proteger-ses-appareils/",
+      "site": "mg"
+    },
+    {
+      "title": "Cafés Lugat — Gakira Estate",
+      "date": "2022-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/lugat-gakira-estate/",
+      "site": "mk"
+    },
+    {
+      "title": "Test de l'Asus ZenScreen Go MB16AWP : un bon écran USB-C compatible AirPlay",
+      "date": "2022-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-lasus-zenscreen-go-mb16awp-un-bon-ecran-usb-c-compatible-airplay/",
+      "site": "mg"
+    },
+    {
+      "title": "Stream Deck Plus : Elgato fait tourner les molettes",
+      "date": "2022-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/stream-deck-plus-elgato-fait-tourner-les-molettes/",
+      "site": "mg"
+    },
+    {
+      "title": "[DNP NÉCRO] Steve Wozniak, le génial cofondateur d’Apple, est mort",
+      "date": "2022-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dnp-necro-steve-wozniak-le-genial-cofondateur-dapple-est-mort/",
+      "site": "mg"
+    },
+    {
+      "title": "Audible lit ses livres audio sans connexion à l’iPhone",
+      "date": "2022-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/audible-lit-ses-livres-audio-sans-connexion-a-liphone/",
+      "site": "wg"
+    },
+    {
+      "title": "Corsair : quatre ports Thunderbolt 4 pour un dock passepartout",
+      "date": "2022-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/corsair-quatre-ports-thunderbolt-4-pour-un-dock-passepartout/",
+      "site": "mg"
+    },
+    {
+      "title": "Re-test de l’Apple Watch Ultra : une montre de (gens qui veulent jouer les) gros bras",
+      "date": "2022-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/re-test-de-lapple-watch-ultra-une-montre-de-gens-qui-veulent-jouer-les-gros-bras/",
+      "site": "wg"
+    },
+    {
+      "title": "La brûlerie verte — Costa Rica Tarrazú",
+      "date": "2022-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/brulerie-verte-tarrazu/",
+      "site": "mk"
+    },
+    {
+      "title": "Antidote améliore la correction dans Safari et des fichiers Markdown",
+      "date": "2022-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-ameliore-la-correction-dans-safari-et-des-fichiers-markdown/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft Excel : comment personnaliser le séparateur de décimales et le séparateur de milliers sur macOS Ventura",
+      "date": "2022-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-excel-comment-personnaliser-le-separateur-de-decimales-et-le/",
+      "site": "mg"
+    },
+    {
+      "title": "Vivlio, agitateur de souveraineté ?",
+      "date": "2022-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/vivlio-bookeen/",
+      "site": "mzd"
+    },
+    {
+      "title": "Publier sur Mastodon avec IFTTT",
+      "date": "2022-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mastodon-ifttt/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment faire des économies d’énergie sur les appareils électroniques ?",
+      "date": "2022-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-faire-des-economies-denergie-sur-les-appareils-electroniques/",
+      "site": "mg"
+    },
+    {
+      "title": "Terres de café — The Full Monkeys",
+      "date": "2022-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/terres-cafe-full-monkeys/",
+      "site": "mk"
+    },
+    {
+      "title": "Contre l’inflation, les Français choisissent les smartphones (et les ordinateurs) reconditionnés",
+      "date": "2022-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/contre-linflation-les-francais-choisissent-les-smartphones-et-les-ordinateurs/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -2,7 +2,140 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Club iGen : coup d’œil sur nos goodies",
+      "date": "2018-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/club-igen-coup-doeil-sur-nos-goodies/",
+      "site": "mg"
+    },
+    {
+      "title": "Repenser l’Apple Watch",
+      "date": "2018-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch/",
+      "site": "mzd"
+    },
+    {
+      "title": "Club iGen : pourquoi nous vous demandons 68 000 €",
+      "date": "2018-11-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/club-igen-pourquoi-nous-vous-demandons-68-000/",
+      "site": "mg"
+    },
+    {
+      "title": "LaCie : un Portable SSD rapide et compact",
+      "date": "2018-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lacie-un-portable-ssd-rapide-et-compact/",
+      "site": "mg"
+    },
+    {
+      "title": "À l’intérieur du Mac mini",
+      "date": "2018-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/a-linterieur-du-mac-mini/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l’iPhone XR",
+      "date": "2018-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-xr/",
+      "site": "ig"
+    },
+    {
+      "title": "Withings : édition limitée et fonctions supplémentaires pour la montre Steel HR",
+      "date": "2018-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-edition-limitee-et-fonctions-supplementaires-pour-la-montre-steel-hr/",
+      "site": "wg"
+    },
+    {
+      "title": "Des usages « professionnels » de l’iPad Pro",
+      "date": "2018-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ipad-pro/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pas-à-pas : changer les barrettes de mémoire RAM du Mac mini 2018",
+      "date": "2018-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-a-pas-changer-les-barrettes-de-memoire-ram-du-mac-mini-2018/",
+      "site": "mg"
+    },
+    {
+      "title": "Pulse HR : un nouveau traqueur d’activité chez Withings",
+      "date": "2018-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/pulse-hr-un-nouveau-traqueur-dactivite-chez-withings/",
+      "site": "wg"
+    },
+    {
+      "title": "Arlo Pro 2 : une caméra avec une alarme, mais sans fils",
+      "date": "2018-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/arlo-pro-2-une-camera-avec-une-alarme-mais-sans-fils/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Mac mini 2018",
+      "date": "2018-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-mini-2018/",
+      "site": "mg"
+    },
+    {
+      "title": "Arlo Smart disponible en France, HomeKit « très prochainement »",
+      "date": "2018-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/arlo-smart-disponible-en-france-homekit-tres-prochainement/",
+      "site": "ig"
+    },
+    {
+      "title": "Mac mini en cluster : une bonne idée en théorie, un casse-tête en pratique…",
+      "date": "2018-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-mini-en-cluster-une-bonne-idee-en-theorie-un-casse-tete-en-pratique/",
+      "site": "mg"
+    },
+    {
+      "title": "eGPU : peut-on utiliser deux cartes graphiques externes ?",
+      "date": "2018-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/egpu-peut-on-utiliser-deux-cartes-graphiques-externes/",
+      "site": "mg"
+    },
+    {
+      "title": "La puce T2, responsable du « retard » des nouveaux iMac ?",
+      "date": "2018-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-puce-t2-responsable-du-retard-des-nouveaux-imac/",
+      "site": "mg"
+    },
+    {
+      "title": "Repenser l’Apple Watch (2)",
+      "date": "2018-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Wacom Cintiq Pro 32 : un « écran interactif » 4K de 32 pouces",
+      "date": "2018-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wacom-cintiq-pro-32-un-ecran-interactif-4k-de-32-pouces/",
+      "site": "mg"
+    },
+    {
+      "title": "Club iGen : coup d'œil sur nos polos et tee-shirts !",
+      "date": "2018-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/club-igen-coup-doeil-sur-nos-polos-et-tee-shirts/",
+      "site": "mg"
+    },
+    {
+      "title": "Blackmagic, Gigabyte, Sonnet : trois eGPU à carte AMD Radeon RX 580",
+      "date": "2018-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blackmagic-gigabyte-sonnet-trois-egpu-a-carte-amd-radeon-rx-580/",
+      "site": "mg"
+    },
+    {
+      "title": "Capture One 12 : interface revue, nouveau système de plug-ins… et meilleure prise en charge d’AppleScript",
+      "date": "2018-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/capture-one-12-interface-revue-nouveau-systeme-de-plug-ins-et-meilleure-prise/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment nous avons pensé le futur site du Club iGen",
+      "date": "2018-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-nous-avons-pense-le-futur-site-du-club-igen/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

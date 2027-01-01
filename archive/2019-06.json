@@ -2,7 +2,284 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Test de l’Asus Lyra Voice, une (autre) enceinte connectée qui fait routeur Wi-Fi",
+      "date": "2019-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-lasus-lyra-voice-une-autre-enceinte-connectee-qui-fait-routeur-wi-fi/",
+      "site": "mg"
+    },
+    {
+      "title": "Firefox s’en va-t-en guerre contre Chrome",
+      "date": "2019-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/firefox-sen-va-t-en-guerre-contre-chrome/",
+      "site": "mg"
+    },
+    {
+      "title": "New York, une nouvelle police avec empattement signée Apple",
+      "date": "2019-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/new-york-une-nouvelle-police-avec-empattement-signee-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "RSS : NetNewsWire de retour dans une première version alpha",
+      "date": "2019-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rss-netnewswire-de-retour-dans-une-premiere-version-alpha/",
+      "site": "mg"
+    },
+    {
+      "title": "Valse des étiquettes dans les Apple Store",
+      "date": "2019-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/valse-des-etiquettes-dans-les-apple-store/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2019 : ce qu’il faut retenir d'iOS 13, iPadOS 13, macOS Catalina, et du nouveau Mac Pro",
+      "date": "2019-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2019-ce-quil-faut-retenir-dios-13-ipados-13-macos-catalina-et-du-nouveau/",
+      "site": "mg"
+    },
+    {
+      "title": "Catalyst aujourd’hui, SwiftUI demain, Apple prépare le futur des interfaces",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/catalyst-aujourdhui-swiftui-demain-apple-prepare-le-futur-des-interfaces/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 13 : les apps ne peuvent plus suivre votre localisation en continu par défaut",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-13-les-apps-ne-peuvent-plus-suivre-votre-localisation-en-continu-par-defaut/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes survit sur Windows, Musique gère les CD",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/itunes-survit-sur-windows-musique-gere-les-cd/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (6)",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-6/",
+      "site": "mzd"
+    },
+    {
+      "title": "Localiser : une nouvelle app pour localiser vos amis et vos appareils",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/localiser-une-nouvelle-app-pour-localiser-vos-amis-et-vos-appareils/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS Catalina : fin des apps 32 bits, suppression de Dashboard, dépréciation de Quartz Composer",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-fin-des-apps-32-bits-suppression-de-dashboard-depreciation-de/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS Catalina : un mode sombre automatique",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-un-mode-sombre-automatique/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS Catalina : zsh par défaut, Python et Ruby dépréciés",
+      "date": "2019-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-zsh-par-defaut-python-et-ruby-deprecies/",
+      "site": "mg"
+    },
+    {
+      "title": "DriverKit : Apple abandonne partiellement les kexts",
+      "date": "2019-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/driverkit-apple-abandonne-partiellement-les-kexts/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS Catalina : le système installé sur une partition en lecture seule",
+      "date": "2019-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-le-systeme-installe-sur-une-partition-en-lecture-seule/",
+      "site": "mg"
+    },
+    {
+      "title": "Sécurité : macOS Catalina restreint encore les permissions des apps",
+      "date": "2019-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/securite-macos-catalina-restreint-encore-les-permissions-des-apps/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu de Photos sur macOS Catalina et iOS 13",
+      "date": "2019-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-de-photos-sur-macos-catalina-et-ios-13/",
+      "site": "mg"
+    },
+    {
+      "title": "watchOS 6 : l’Apple Watch prend son indépendance",
+      "date": "2019-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/watchos-6-lapple-watch-prend-son-independance/",
+      "site": "wg"
+    },
+    {
+      "title": "WWDC 2019 : le récap’ de la semaine",
+      "date": "2019-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2019-le-recap-de-la-semaine/",
+      "site": "mg"
+    },
+    {
+      "title": "Le retour de l’enfant prodigue",
+      "date": "2019-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/nouwen-prodigue/",
+      "site": "mzd"
+    },
+    {
+      "title": "WWDC 2019 : Apple prépare l’ère « post iPhone »",
+      "date": "2019-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2019-apple-prepare-lere-post-iphone/",
+      "site": "mg"
+    },
+    {
+      "title": "Penser/Classer",
+      "date": "2019-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/perec-penser/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sign in with Apple : Apple devient fournisseur d’identité privée",
+      "date": "2019-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sign-in-with-apple-apple-devient-fournisseur-didentite-privee/",
+      "site": "mg"
+    },
+    {
+      "title": "Core NFC : iOS 13 capable de programmer des tags NFC",
+      "date": "2019-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/core-nfc-ios-13-capable-de-programmer-des-tags-nfc/",
+      "site": "ig"
+    },
+    {
+      "title": "Antidote 10 : le Glossaire médical de Mysoft revu et corrigé",
+      "date": "2019-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-10-le-glossaire-medical-de-mysoft-revu-et-corrige/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 13 : des (autocollants) memojis, même sans capteur True Depth",
+      "date": "2019-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-13-des-autocollants-memojis-meme-sans-capteur-true-depth/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Chrome prend en charge le mode sombre des sites web (en bêta)",
+      "date": "2019-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-chrome-prend-en-charge-le-mode-sombre-des-sites-web-en-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 13 : évitez les pannes du réveil automatique",
+      "date": "2019-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-13-evitez-les-pannes-du-reveil-automatique/",
+      "site": "ig"
+    },
+    {
+      "title": "Sécurité : 1Password prend en charge les clés U2F/WebAuthn",
+      "date": "2019-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/securite-1password-prend-en-charge-les-cles-u2f-webauthn/",
+      "site": "mg"
+    },
+    {
+      "title": "Sidecar : l’iPad devient un écran externe du Mac",
+      "date": "2019-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sidecar-lipad-devient-un-ecran-externe-du-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Dashboard est mort, vive Spotlight ! (Et peut-être Konfabulator ?)",
+      "date": "2019-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dashboard-est-mort-vive-spotlight-et-peut-etre-konfabulator/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec Calibra, Facebook ouvre Libra aux cryptomonnaies",
+      "date": "2019-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avec-calibra-facebook-ouvre-libra-aux-cryptomonnaies/",
+      "site": "mg"
+    },
+    {
+      "title": "Withings Timeless Chic : la Move, maintenant en acier",
+      "date": "2019-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-timeless-chic-la-move-maintenant-en-acier/",
+      "site": "wg"
+    },
+    {
+      "title": "Un « patch » pour installer macOS Catalina sur les anciens Mac",
+      "date": "2019-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-patch-pour-installer-macos-catalina-sur-les-anciens-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "RHA coupe le cordon de ses écouteurs T20 intra-auriculaires",
+      "date": "2019-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/rha-coupe-le-cordon-de-ses-ecouteurs-t20-intra-auriculaires/",
+      "site": "wg"
+    },
+    {
+      "title": "Audirvana se prépare à macOS Catalina et exporte sa télécommande vers Android",
+      "date": "2019-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/audirvana-se-prepare-a-macos-catalina-et-exporte-sa-telecommande-vers-android/",
+      "site": "mg"
+    },
+    {
+      "title": "iCloud : Apple crédite les contributions de Facebook et de Google",
+      "date": "2019-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-apple-credite-les-contributions-de-facebook-et-de-google/",
+      "site": "mg"
+    },
+    {
+      "title": "De la prétendue complexité des générateurs de blogs",
+      "date": "2019-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/generateurs-statiques/",
+      "site": "mzd"
+    },
+    {
+      "title": "Trulifi : des ampoules pour transférer des données à 250 Mbit/s",
+      "date": "2019-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/trulifi-des-ampoules-pour-transferer-des-donnees-a-250-mbit-s/",
+      "site": "ig"
+    },
+    {
+      "title": "De NeXTSTEP à SwiftUI, comment Apple a réarchitecturé ses systèmes",
+      "date": "2019-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/de-nextstep-a-swiftui-comment-apple-a-rearchitecture-ses-systemes/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Mac Pro passera-t-il l’ARM à gauche ?",
+      "date": "2019-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mac-arm/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sauvegarde : StorCentric, la maison-mère de Drobo, achète Retrospect",
+      "date": "2019-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegarde-storcentric-la-maison-mere-de-drobo-achete-retrospect/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l’iPod touch 7G",
+      "date": "2019-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lipod-touch-7g/",
+      "site": "ig"
+    },
+    {
+      "title": "Le prochain Mac Pro sera « Made in China »",
+      "date": "2019-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-prochain-mac-pro-sera-made-in-china/",
+      "site": "mg"
+    },
+    {
+      "title": "Mellel se met aux tables",
+      "date": "2019-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mellel-se-met-aux-tables/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

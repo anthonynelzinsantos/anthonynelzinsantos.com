@@ -150,7 +150,188 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Les livres de MacGeneration : 100 000 exemplaires !",
+      "date": "2016-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-livres-de-macgeneration-100-000-exemplaires/",
+      "site": "mg"
+    },
+    {
+      "title": "EarPods Lightning : et les iPod, alors ?",
+      "date": "2016-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/earpods-lightning-et-les-ipod-alors/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 7 en retard : ce cas de Corée qui turlupine UPS [MàJ]",
+      "date": "2016-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-7-en-retard-ce-cas-de-coree-qui-turlupine-ups-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "Pixel : un premier G pour Google",
+      "date": "2016-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pixel-un-premier-g-pour-google/",
+      "site": "mg"
+    },
+    {
+      "title": "Exolens/Zeiss : de nouvelles optiques adaptées à l’iPhone 7",
+      "date": "2016-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/exolens-zeiss-de-nouvelles-optiques-adaptees-a-liphone-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Glisser pour déverrouiller : Samsung devra bien payer 120 millions de dollars",
+      "date": "2016-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/glisser-pour-deverrouiller-samsung-devra-bien-payer-120-millions-de-dollars/",
+      "site": "mg"
+    },
+    {
+      "title": "EarPods Lightning : des EarPods… à prise Lightning",
+      "date": "2016-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/earpods-lightning-des-earpods-a-prise-lightning/",
+      "site": "ig"
+    },
+    {
+      "title": "Et si Apple revoyait Messages ?",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/et-si-apple-revoyait-messages/",
+      "site": "mg"
+    },
+    {
+      "title": "Faire fonctionner LibreOffice Base sous macOS Sierra",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/faire-fonctionner-libreoffice-base-sous-macos-sierra/",
+      "site": "mg"
+    },
+    {
+      "title": "La bêta 3 de watchOS 3.1 est finalement disponible",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/la-beta-3-de-watchos-3-1-est-finalement-disponible/",
+      "site": "wg"
+    },
+    {
+      "title": "La quinzième Safari Technology Preview est disponible",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-quinzieme-safari-technology-preview-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung va « se débarrasser » des Galaxy Note7 restitués",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-va-se-debarrasser-des-galaxy-note7-restitues/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l’iPhone 7 Plus : plus qu’un grand iPhone 7",
+      "date": "2016-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-7-plus-plus-quun-grand-iphone-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Pourquoi une batterie peut exploser ?",
+      "date": "2016-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-une-batterie-peut-exploser/",
+      "site": "ig"
+    },
+    {
+      "title": "Les nouveautés d’iOS 10 avec l’iPhone 7",
+      "date": "2016-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-nouveautes-dios-10-avec-liphone-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Beats 1 sur Facebook et à la SXSW",
+      "date": "2016-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/beats-1-sur-facebook-et-a-la-sxsw/",
+      "site": "ig"
+    },
+    {
+      "title": "L’internet ralenti dans le monde entier par une attaque DDoS [MàJ]",
+      "date": "2016-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linternet-ralenti-dans-le-monde-entier-par-une-attaque-ddos-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Comme Google et avant Lenovo, LG abandonne l’approche modulaire",
+      "date": "2016-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comme-google-et-avant-lenovo-lg-abandonne-lapproche-modulaire/",
+      "site": "ig"
+    },
+    {
+      "title": "L’iPhone, un laboratoire mobile pour détecter les cancers",
+      "date": "2016-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-un-laboratoire-mobile-pour-detecter-les-cancers/",
+      "site": "ig"
+    },
+    {
+      "title": "Montres connectées : Apple en tête, Garmin à la fête",
+      "date": "2016-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/montres-connectees-apple-en-tete-garmin-a-la-fete/",
+      "site": "wg"
+    },
+    {
+      "title": "Non, Samsung n’achètera pas Focal",
+      "date": "2016-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/non-samsung-nachetera-pas-focal/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple revoit sa section « Assistance »… pour le pire",
+      "date": "2016-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-revoit-sa-section-assistance-pour-le-pire/",
+      "site": "mg"
+    },
+    {
+      "title": "Des images de la Magic Toolbar des nouveaux MacBook Pro dans macOS Sierra 10.12.1",
+      "date": "2016-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-images-de-la-magic-toolbar-des-nouveaux-macbook-pro-dans-macos-sierra-10-12/",
+      "site": "mg"
+    },
+    {
+      "title": "La demande en iPhone 7 noir de jais « dépasse toutes les attentes »",
+      "date": "2016-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-demande-en-iphone-7-noir-de-jais-depasse-toutes-les-attentes/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats financiers T4 2016 : Apple en termine avec son annus horribilis",
+      "date": "2016-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-financiers-t4-2016-apple-en-termine-avec-son-annus-horribilis/",
+      "site": "mg"
+    },
+    {
+      "title": "Virtuo : déverrouillez votre voiture de location avec votre Apple Watch",
+      "date": "2016-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/virtuo-deverrouillez-votre-voiture-de-location-avec-votre-apple-watch/",
+      "site": "wg"
+    },
+    {
+      "title": "HomeKit : 100 appareils certifiés, 0 faille Mirai",
+      "date": "2016-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/homekit-100-appareils-certifies-0-faille-mirai/",
+      "site": "ig"
+    },
+    {
+      "title": "Surprise : Apple promet « des nouvelles palpitantes » aux utilisateurs de Mac",
+      "date": "2016-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/surprise-apple-promet-des-nouvelles-palpitantes-aux-utilisateurs-de-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Tim Cook : de nouvelles technologies vont « révolutionner » la voiture",
+      "date": "2016-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-de-nouvelles-technologies-vont-revolutionner-la-voiture/",
+      "site": "mg"
+    },
+    {
+      "title": "Une fois n’est pas coutume, la Chine plombe les résultats d’Apple",
+      "date": "2016-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-fois-nest-pas-coutume-la-chine-plombe-les-resultats-dapple/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

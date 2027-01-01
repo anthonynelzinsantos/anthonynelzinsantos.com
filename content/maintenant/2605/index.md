@@ -5,7 +5,7 @@ monthName: "mai"
 year: 2026
 date: "2026-05-01T12:00:00.000Z"
 month: "2026-05"
-tally: {"livres":2,"albums":41,"films":3,"séries":3,"contributions":52,"dispatches":5,"épisodes":1,"villes":1}
+tally: {"livres":2,"albums":41,"films":3,"séries":3,"contributions":52,"articles":5,"épisodes":1,"villes":1}
 aliases: ["/maintenant/mai-2026/","/now/mai-2026/"]
 photos:
   "2605-1.jpg": "Parce que pourquoi pas."
@@ -24,7 +24,7 @@ photos:
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 7 de _Bones_
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 11 et 12 de _The Big Bang Theory_ et les saisons 1 à 5 de _30 Rock_
 - j’ai fait cinquante-deux contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-- j’ai publié cinq _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
+- j’ai publié cinq articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 - j’ai parcouru 860 km en train pour me rendre à Paris
 <!-- archive:fin -->

@@ -452,7 +452,242 @@
       "originalTitle": "Il sol dell'avvenire"
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "App Store : les applications visionOS commencent à apparaitre",
+      "date": "2024-02-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/app-store-les-applications-visionos-commencent-a-apparaitre/",
+      "site": "wg"
+    },
+    {
+      "title": "Résultats financiers T1 2024 : Noël n’est pas un cadeau pour Apple",
+      "date": "2024-02-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-financiers-t1-2024-noel-nest-pas-un-cadeau-pour-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple n’a pas peur du DMA, l’Union européenne ne représente que 7 % de son chiffre d’affaires",
+      "date": "2024-02-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-na-pas-peur-du-dma-lunion-europeenne-ne-represente-que-7-de-son-chiffre/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Watch : Tim Cook n’a pas l’intention de signer un accord avec Masimo",
+      "date": "2024-02-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apple-watch-tim-cook-na-pas-lintention-de-signer-un-accord-avec-masimo/",
+      "site": "wg"
+    },
+    {
+      "title": "L’insolente santé financière des services d’Apple",
+      "date": "2024-02-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linsolente-sante-financiere-des-services-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Tout faire pour ne rien faire",
+      "date": "2024-02-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/morimoto-nothing/",
+      "site": "mzd"
+    },
+    {
+      "title": "Environnement : le Vision Pro pollue plus que le Mac Studio",
+      "date": "2024-02-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/environnement-le-vision-pro-pollue-plus-que-le-mac-studio/",
+      "site": "wg"
+    },
+    {
+      "title": "Et si on démontait la Freebox Ultra ?",
+      "date": "2024-02-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/et-si-on-demontait-la-freebox-ultra/",
+      "site": "mg"
+    },
+    {
+      "title": "Interop 2024 : Apple, Google, Microsoft et Mozilla s’affrontent amicalement pour améliorer leurs navigateurs",
+      "date": "2024-02-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/interop-2024-apple-google-microsoft-et-mozilla-saffrontent-amicalement-pour/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple présente Pkl, un langage de programmation pour la configuration",
+      "date": "2024-02-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-presente-pkl-un-langage-de-programmation-pour-la-configuration/",
+      "site": "mg"
+    },
+    {
+      "title": "Bluesky, le réseau des orphelins de Twitter, ouvre grand ses portes",
+      "date": "2024-02-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bluesky-le-reseau-des-orphelins-de-twitter-ouvre-grand-ses-portes/",
+      "site": "mg"
+    },
+    {
+      "title": "Spotify compte 236 millions d’abonnés mais perd toujours de l’argent",
+      "date": "2024-02-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/spotify-compte-236-millions-dabonnes-mais-perd-toujours-de-largent/",
+      "site": "ig"
+    },
+    {
+      "title": "Une Freebox Pop Wi-Fi 7 et 100 % fibre dans les starting-blocks",
+      "date": "2024-02-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-freebox-pop-wi-fi-7-et-100-fibre-dans-les-starting-blocks/",
+      "site": "mg"
+    },
+    {
+      "title": "Les boitiers mirrorless sauvent le marché des appareils photo",
+      "date": "2024-02-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-boitiers-mirrorless-sauvent-le-marche-des-appareils-photo/",
+      "site": "mg"
+    },
+    {
+      "title": "Linux sur Windows : Microsoft propose la commande sudo",
+      "date": "2024-02-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linux-sur-windows-microsoft-propose-la-commande-sudo/",
+      "site": "mg"
+    },
+    {
+      "title": "Mozilla change de direction (avec une nouvelle CEO) pour changer de direction (vers l’IA et les services)",
+      "date": "2024-02-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mozilla-change-de-direction-avec-une-nouvelle-ceo-pour-changer-de-direction/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du routeur D-Link DWR-978 : quand y’en a plus (de fibre), y’en a encore (de 5G)",
+      "date": "2024-02-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-routeur-d-link-dwr-978-quand-yen-a-plus-de-fibre-yen-a-encore-de-5g/",
+      "site": "mg"
+    },
+    {
+      "title": "Trojan.MAC.RustDoor : une nouvelle porte dérobée cible macOS à travers Visual Studio",
+      "date": "2024-02-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/trojan-mac-rustdoor-une-nouvelle-porte-derobee-cible-macos-a-travers-visual/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu de l’étui de voyage de l’Apple Vision Pro",
+      "date": "2024-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-de-letui-de-voyage-de-lapple-vision-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Comme un manque de vision",
+      "date": "2024-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/manque-vision/",
+      "site": "mzd"
+    },
+    {
+      "title": "Workbrew : un service pour gérer Homebrew dans les entreprises",
+      "date": "2024-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/workbrew-un-service-pour-gerer-homebrew-dans-les-entreprises/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment nettoyer votre casque Vision Pro",
+      "date": "2024-02-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-nettoyer-votre-casque-vision-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Mozilla réduit la voilure pour « intégrer une IA responsable à Firefox »",
+      "date": "2024-02-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mozilla-reduit-la-voilure-pour-integrer-une-ia-responsable-a-firefox/",
+      "site": "mg"
+    },
+    {
+      "title": "La France abandonne son « indice de durabilité » des smartphones",
+      "date": "2024-02-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-france-abandonne-son-indice-de-durabilite-des-smartphones/",
+      "site": "ig"
+    },
+    {
+      "title": "Magnetic Leather Back : Nomad se met au dos de l’iPhone",
+      "date": "2024-02-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/magnetic-leather-back-nomad-se-met-au-dos-de-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Astropad Slate transforme l’iPad en palette graphique",
+      "date": "2024-02-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astropad-slate-transforme-lipad-en-palette-graphique/",
+      "site": "ig"
+    },
+    {
+      "title": "DMA : l’abandon des applications web par Apple est « digne de Cthulhu »",
+      "date": "2024-02-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dma-labandon-des-applications-web-par-apple-est-digne-de-cthulhu/",
+      "site": "ig"
+    },
+    {
+      "title": "Epic retrouve son compte Apple Developer… pour ouvrir son Games Store sur l’iPhone",
+      "date": "2024-02-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/epic-retrouve-son-compte-apple-developer-pour-ouvrir-son-games-store-sur-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 16 : des photos de pièces détachées confirment l’arrangement vertical des objectifs",
+      "date": "2024-02-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iphone-16-des-photos-de-pieces-detachees-confirment-larrangement-vertical-des/",
+      "site": "mg"
+    },
+    {
+      "title": "Spotify disponible sur le Vision Pro… grâce à un développeur tiers",
+      "date": "2024-02-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/spotify-disponible-sur-le-vision-pro-grace-a-un-developpeur-tiers/",
+      "site": "wg"
+    },
+    {
+      "title": "Android 15 se dévoile… sans rien montrer",
+      "date": "2024-02-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-15-se-devoile-sans-rien-montrer/",
+      "site": "ig"
+    },
+    {
+      "title": "Non, votre Apple Watch Ultra 2 n’a pas été hackée",
+      "date": "2024-02-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/non-votre-apple-watch-ultra-2-na-pas-ete-hackee/",
+      "site": "mg"
+    },
+    {
+      "title": "« Gestion à distance » : le fléau des Mac et des iPhone d’entreprise mal reconditionnés",
+      "date": "2024-02-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gestion-a-distance-le-fleau-des-mac-et-des-iphone-dentreprise-mal-reconditionnes/",
+      "site": "mg"
+    },
+    {
+      "title": "Comme tous les autres moteurs de rendu, WebKit (ré)adopte la bibliothèque graphique Skia",
+      "date": "2024-02-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comme-tous-les-autres-moteurs-de-rendu-webkit-re-adopte-la-bibliotheque/",
+      "site": "mg"
+    },
+    {
+      "title": "PWA Builder : une solution pour proposer des applications web sur l’App Store",
+      "date": "2024-02-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pwa-builder-une-solution-pour-proposer-des-applications-web-sur-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Après quatorze ans de bataille judiciaire, Apple gagne définitivement contre le patent troll VirnetX",
+      "date": "2024-02-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apres-quatorze-ans-de-bataille-judiciaire-apple-gagne-definitivement-contre-le/",
+      "site": "mg"
+    },
+    {
+      "title": "Un p’tit tour et puis s’en va",
+      "date": "2024-02-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lewis-orwell/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mini-test du chargeur Anker MagGo : 3-en-1, Qi2, 0 compromis",
+      "date": "2024-02-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mini-test-du-chargeur-anker-maggo-3-en-1-qi2-0-compromis/",
+      "site": "ig"
+    },
+    {
+      "title": "Je veux le.top : quelle est la meilleure serrure connectée compatible HomeKit ?",
+      "date": "2024-02-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/je-veux-le-top-quelle-est-la-meilleure-serrure-connectee-compatible-homekit/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

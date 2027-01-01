@@ -2,7 +2,98 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Dividende et rachat d’actions : une rallonge de 100 milliards de dollars",
+      "date": "2018-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dividende-et-rachat-dactions-une-rallonge-de-100-milliards-de-dollars/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats financiers T2 2018 : Apple portée par le succès de l’iPhone X et de l’Apple Watch",
+      "date": "2018-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-financiers-t2-2018-apple-portee-par-le-succes-de-liphone-x-et-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Éric Carreel, cofondateur de Withings, entre en négociations exclusives pour acheter Nokia Health",
+      "date": "2018-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/eric-carreel-cofondateur-de-withings-entre-en-negociations-exclusives-pour/",
+      "site": "wg"
+    },
+    {
+      "title": "L’Apple Watch et les AirPods, moteurs auxiliaires de croissance d’Apple",
+      "date": "2018-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/lapple-watch-et-les-airpods-moteurs-auxiliaires-de-croissance-dapple/",
+      "site": "wg"
+    },
+    {
+      "title": "HomePod : un ordinateur audio",
+      "date": "2018-05-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/homepod-un-ordinateur-audio/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’« addiction » à Facebook",
+      "date": "2018-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/addiction-facebook/",
+      "site": "mzd"
+    },
+    {
+      "title": "10 nm, 7 nm, 5 nm : la finesse de gravure, enjeu du monde mobile",
+      "date": "2018-05-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/10-nm-7-nm-5-nm-la-finesse-de-gravure-enjeu-du-monde-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "Des intelligences artificielles comme instrument d’oppression",
+      "date": "2018-05-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ia-oppression/",
+      "site": "mzd"
+    },
+    {
+      "title": "Rétro MacG : Mac OS X est désormais plus vieux que Mac OS",
+      "date": "2018-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/retro-macg-mac-os-x-est-desormais-plus-vieux-que-mac-os/",
+      "site": "mg"
+    },
+    {
+      "title": "MacGeneration et le RGPD",
+      "date": "2018-05-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-et-le-rgpd/",
+      "site": "mg"
+    },
+    {
+      "title": "De la montre connectée comme oreille connectée",
+      "date": "2018-05-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/role-smartwatch/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment notre monde a cessé d’être chrétien",
+      "date": "2018-05-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/cuchet-chretien/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’âge d’or de la corruption parlementaire (1930-1980)",
+      "date": "2018-05-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mollier-corruption/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du clavier Cherry Strait 3.0 pour Mac",
+      "date": "2018-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-clavier-cherry-strait-3-0-pour-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "#AppleEDUchat : Apple veut former une communauté d’enseignants-évangélistes sur Twitter",
+      "date": "2018-05-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/appleeduchat-apple-veut-former-une-communaute-denseignants-evangelistes-sur/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

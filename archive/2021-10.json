@@ -2,7 +2,104 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Mini-test des films Spigen Glas.tR pour iPhone 13 et iPhone 13 Pro",
+      "date": "2021-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mini-test-des-films-spigen-glas-tr-pour-iphone-13-et-iphone-13-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "Désherber",
+      "date": "2021-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/desherber/",
+      "site": "mzd"
+    },
+    {
+      "title": "Siri : l’intelligence superficielle",
+      "date": "2021-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/siri-lintelligence-superficielle/",
+      "site": "ig"
+    },
+    {
+      "title": "De la tentation du technosolutionnisme vert",
+      "date": "2021-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/technosolutionnisme-vert/",
+      "site": "mzd"
+    },
+    {
+      "title": "Seiko se met à l’heure de l’Apple Watch",
+      "date": "2021-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/seiko-se-met-a-lheure-de-lapple-watch/",
+      "site": "wg"
+    },
+    {
+      "title": "De l’insondable stupidité des bloqueurs de bloqueurs de publicités",
+      "date": "2021-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/anti-bloqueurs/",
+      "site": "mzd"
+    },
+    {
+      "title": "« Digital » : pan sur les doigts (13)",
+      "date": "2021-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/digital-pan-13/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la mobylette déguisée en vélo électrique",
+      "date": "2021-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mobylette-electrique/",
+      "site": "mzd"
+    },
+    {
+      "title": "ReMarkable dépouille sa tablette pour vendre un abonnement",
+      "date": "2021-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/remarkable-depouille-sa-tablette-pour-vendre-un-abonnement/",
+      "site": "ig"
+    },
+    {
+      "title": "Antidote 11 : un moteur neuronal pour corriger, parler, et rimer",
+      "date": "2021-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-11-un-moteur-neuronal-pour-corriger-parler-et-rimer/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (15)",
+      "date": "2021-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-15/",
+      "site": "mzd"
+    },
+    {
+      "title": "MacBook Pro 2021 : ces petits détails qui vous ont échappé",
+      "date": "2021-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2021-ces-petits-details-qui-vous-ont-echappe/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro 2021 : l’encoche joue à cache-cache",
+      "date": "2021-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2021-lencoche-joue-a-cache-cache/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari 15 : chronique d’un rétropédalage",
+      "date": "2021-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-15-chronique-dun-retropedalage/",
+      "site": "mg"
+    },
+    {
+      "title": "M1 Pro/Max : un système sur puce, une puce hors système",
+      "date": "2021-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/m1-pro-max-un-systeme-sur-puce-une-puce-hors-systeme/",
+      "site": "mg"
+    },
+    {
+      "title": "Une autre fin du monde est possible",
+      "date": "2021-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/servigne-fin/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -2,7 +2,152 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Les ventes d’appareils photo n’en finissent plus de chuter",
+      "date": "2019-09-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-ventes-dappareils-photo-nen-finissent-plus-de-chuter/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple présente l’iPhone 11 et l'iPhone 11 Pro, l'Apple Watch Series 5, et l'iPad 7",
+      "date": "2019-09-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-presente-liphone-11-et-liphone-11-pro-lapple-watch-series-5-et-lipad-7/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 11 : le DAS en légère baisse",
+      "date": "2019-09-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-11-le-das-en-legere-baisse/",
+      "site": "ig"
+    },
+    {
+      "title": "Meural Canvas II, une « toile numérique » avec 30 000 œuvres d’art",
+      "date": "2019-09-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/meural-canvas-ii-une-toile-numerique-avec-30-000-oeuvres-dart/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 11, iOS 13, Apple TV+ : le calendrier des sorties de l’automne",
+      "date": "2019-09-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iphone-11-ios-13-apple-tv-le-calendrier-des-sorties-de-lautomne/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (7)",
+      "date": "2019-09-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-7/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les Apple Watch Edition en titane et céramique fournies avec deux bracelets",
+      "date": "2019-09-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/les-apple-watch-edition-en-titane-et-ceramique-fournies-avec-deux-bracelets/",
+      "site": "wg"
+    },
+    {
+      "title": "U1 : Apple pose les bases d’un « radar personnel »",
+      "date": "2019-09-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/u1-apple-pose-les-bases-dun-radar-personnel/",
+      "site": "ig"
+    },
+    {
+      "title": "Un chargeur 5 W pour l’iPhone 11, un chargeur 18 W pour l’iPhone 11 Pro",
+      "date": "2019-09-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-chargeur-5-w-pour-liphone-11-un-chargeur-18-w-pour-liphone-11-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "AppleCare+ maintenant disponible avec un renouvèlement mensuel",
+      "date": "2019-09-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/applecare-maintenant-disponible-avec-un-renouvelement-mensuel/",
+      "site": "ig"
+    },
+    {
+      "title": "Formation Flex : Bowers & Wilkins présente son HomePod",
+      "date": "2019-09-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/formation-flex-bowers-wilkins-presente-son-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 13 et macOS Catalina : nos nouveaux livres en précommande",
+      "date": "2019-09-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-13-et-macos-catalina-nos-nouveaux-livres-en-precommande/",
+      "site": "mg"
+    },
+    {
+      "title": "Special event : un easter egg et une fin en eau de boudin",
+      "date": "2019-09-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/special-event-un-easter-egg-et-une-fin-en-eau-de-boudin/",
+      "site": "mg"
+    },
+    {
+      "title": "Special event iPhone 11 : le récap’ de la semaine",
+      "date": "2019-09-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/special-event-iphone-11-le-recap-de-la-semaine/",
+      "site": "ig"
+    },
+    {
+      "title": "Des batteries sans cobalt ni nickel",
+      "date": "2019-09-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batteries-fluorides/",
+      "site": "mzd"
+    },
+    {
+      "title": "Repenser l’Apple Watch (5)",
+      "date": "2019-09-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch-5/",
+      "site": "mzd"
+    },
+    {
+      "title": "Aperçu de l’iPhone 11 et de l’iPhone 11 Pro",
+      "date": "2019-09-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-de-liphone-11-et-de-liphone-11-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "Du cas de conscience que l’Apple Watch pose aux amateurs de montres mécaniques",
+      "date": "2019-09-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/watch-mecanique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple Watch Series 5 : six détails que vous avez manqués",
+      "date": "2019-09-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apple-watch-series-5-six-details-que-vous-avez-manques/",
+      "site": "wg"
+    },
+    {
+      "title": "iPhone 11 et iPhone 11 Pro : onze détails que vous avez manqués",
+      "date": "2019-09-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-11-et-iphone-11-pro-onze-details-que-vous-avez-manques/",
+      "site": "ig"
+    },
+    {
+      "title": "Des bords du livre et des trous des applications",
+      "date": "2019-09-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bords-livre/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le livre du roi",
+      "date": "2019-09-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/indridason-roi/",
+      "site": "mzd"
+    },
+    {
+      "title": "Écran « toujours allumé » : et si vous désactiviez l’activation « au lever du poignet » ?",
+      "date": "2019-09-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/ecran-toujours-allume-et-si-vous-desactiviez-lactivation-au-lever-du-poignet/",
+      "site": "wg"
+    },
+    {
+      "title": "Test de l’iPhone 11 Pro : un appareil photo qui téléphone",
+      "date": "2019-09-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-11-pro-un-appareil-photo-qui-telephone/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

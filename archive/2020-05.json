@@ -2,7 +2,92 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Mini-test du LaCie Rugged RAID Shuttle, un système RAID mobile avec 8 To de stockage",
+      "date": "2020-05-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-lacie-rugged-raid-shuttle-un-systeme-raid-mobile-avec-8-to-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Mini-test du Crucial X8, le premier SSD portable de Crucial",
+      "date": "2020-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-crucial-x8-le-premier-ssd-portable-de-crucial/",
+      "site": "mg"
+    },
+    {
+      "title": "Du soudain intérêt d’Apple pour l’édition numérique",
+      "date": "2020-05-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/apple-livres/",
+      "site": "mzd"
+    },
+    {
+      "title": "Faut-il installer un antivirus sur macOS ? Notre guide pour renforcer la sécurité de votre Mac",
+      "date": "2020-05-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/faut-il-installer-un-antivirus-sur-macos-notre-guide-pour-renforcer-la-securite/",
+      "site": "mg"
+    },
+    {
+      "title": "Les pionniers français du multitouch veulent Joué de la musique",
+      "date": "2020-05-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-pionniers-francais-du-multitouch-veulent-joue-de-la-musique/",
+      "site": "ig"
+    },
+    {
+      "title": "Ex Libris: Confessions of a Common Reader",
+      "date": "2020-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/fadiman-libris/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de la ReMarkable RM102, une tablette à « encre électronique »",
+      "date": "2020-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-remarkable-rm102-une-tablette-a-encre-electronique/",
+      "site": "ig"
+    },
+    {
+      "title": "Lentement (10)",
+      "date": "2020-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-10/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’enracinement : ou prélude à une déclaration des devoirs envers l’être humain",
+      "date": "2020-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/weil-enracinement/",
+      "site": "mzd"
+    },
+    {
+      "title": "Caddy 2, PWA, et IPv6",
+      "date": "2020-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/caddy-pwa-ipv6/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Sonos Amp",
+      "date": "2020-05-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-sonos-amp/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du MacBook Pro 13\" 2020 : deux machines pour le prix de trois",
+      "date": "2020-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-pro-13-2020-deux-machines-pour-le-prix-de-trois/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Air ou MacBook Pro ? Quel ordinateur portable 13\" choisir",
+      "date": "2020-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-air-ou-macbook-pro-quel-ordinateur-portable-13-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "Du mirage des objets distribués",
+      "date": "2020-05-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/microsoft-fluid/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

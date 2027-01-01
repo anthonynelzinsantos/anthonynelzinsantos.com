@@ -2,7 +2,122 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lutte contre le gaspillage : « c’est le consommateur qui choisira, pas le fabricant ou le législateur  »",
+      "date": "2020-04-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lutte-contre-le-gaspillage-cest-le-consommateur-qui-choisira-pas-le-fabricant/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone disparu : la localisation hors ligne d'iOS 13 aide-t-elle vraiment ?",
+      "date": "2020-04-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-disparu-la-localisation-hors-ligne-dios-13-aide-t-elle-vraiment/",
+      "site": "ig"
+    },
+    {
+      "title": "Rétro MacG : l’iPad fête son 10e anniversaire",
+      "date": "2020-04-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retro-macg-lipad-fete-son-10e-anniversaire/",
+      "site": "ig"
+    },
+    {
+      "title": "Attestation numérique : des problèmes de conception… et de matériel sur le terrain",
+      "date": "2020-04-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/attestation-numerique-des-problemes-de-conception-et-de-materiel-sur-le-terrain/",
+      "site": "ig"
+    },
+    {
+      "title": "Du (vrai) danger de la démocratie en ligne",
+      "date": "2020-04-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/democratie-online/",
+      "site": "mzd"
+    },
+    {
+      "title": "Switch, le plus grand revendeur Apple belge, repris par la SFAM, actionnaire de Fnac Darty",
+      "date": "2020-04-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/switch-le-plus-grand-revendeur-apple-belge-repris-par-la-sfam-actionnaire-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Le ministère de l’Intérieur améliore l’attestation de déplacement numérique",
+      "date": "2020-04-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-ministere-de-linterieur-ameliore-lattestation-de-deplacement-numerique/",
+      "site": "ig"
+    },
+    {
+      "title": "Des ordinateurs à encre électronique",
+      "date": "2020-04-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ordinateur-eink/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le sujet dépressif",
+      "date": "2020-04-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/wallace-depressif/",
+      "site": "mzd"
+    },
+    {
+      "title": "LaTeX : la distribution MacTeX 2020 bute sur les exigences de sécurité de macOS",
+      "date": "2020-04-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/latex-la-distribution-mactex-2020-bute-sur-les-exigences-de-securite-de-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Lentement (8)",
+      "date": "2020-04-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-8/",
+      "site": "mzd"
+    },
+    {
+      "title": "MacStadium : « le nouveau Mac Pro ne sera probablement pas très populaire chez nous »",
+      "date": "2020-04-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macstadium-le-nouveau-mac-pro-ne-sera-probablement-pas-tres-populaire-chez-nous/",
+      "site": "mg"
+    },
+    {
+      "title": "De la nouvelle gestion des batteries des MacBook",
+      "date": "2020-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batterie-macbook/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple ouvre l’App Store dans 20 nouveaux pays et Apple Music dans 52 pays supplémentaires",
+      "date": "2020-04-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-ouvre-lapp-store-dans-20-nouveaux-pays-et-apple-music-dans-52-pays/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment forcer le réglage de l’heure sur Mac",
+      "date": "2020-04-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-forcer-le-reglage-de-lheure-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Withings : les Français dorment mieux et ne grossissent pas pendant le confinement",
+      "date": "2020-04-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-les-francais-dorment-mieux-et-ne-grossissent-pas-pendant-le-confinement/",
+      "site": "wg"
+    },
+    {
+      "title": "Des petites erreurs et des grosses corrections",
+      "date": "2020-04-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/erreurs-corrections/",
+      "site": "mzd"
+    },
+    {
+      "title": "Facebook: The Inside Story",
+      "date": "2020-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/levy-facebook/",
+      "site": "mzd"
+    },
+    {
+      "title": "Lentement (9)",
+      "date": "2020-04-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-9/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -5,7 +5,7 @@ monthName: "aout"
 year: 2025
 date: "2025-08-01T12:00:00.000Z"
 month: "2025-08"
-tally: {"livres":4,"albums":46,"films":1,"séries":4,"contributions":21,"villes":5}
+tally: {"livres":4,"albums":46,"films":1,"séries":4,"contributions":21,"articles":8,"villes":5}
 aliases: ["/maintenant/aout-2025/","/now/aout-2025/"]
 ---
 
@@ -16,6 +16,7 @@ aliases: ["/maintenant/aout-2025/","/now/aout-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _The Thursday Murder Club_ de Chris Columbus
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Dept. Q_, la saison 1 de _The Four Seasons_, la saison 3 de _Fisk_ et la saison 1 de _Poker Face_
 - j’ai fait vingt-et-une contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié huit articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/), _MacGeneration_ et _iGeneration_
 - j’ai parcouru 1 668 km en train pour me rendre à Paris, Chantilly, Villers-Cotterêts, Reims et Nancy
 <!-- archive:fin -->
 - j’ai visité l’exposition consacrée aux [*Très riches heures du duc de Berry*](https://fr.wikipedia.org/wiki/Fr%C3%A8res_de_Limbourg) au château de Chantilly

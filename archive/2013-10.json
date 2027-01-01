@@ -297,7 +297,494 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple et Microsoft, deux machines au fonctionnement bien différent",
+      "date": "2013-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-et-microsoft-deux-machines-au-fonctionnement-bien-different/",
+      "site": "mg"
+    },
+    {
+      "title": "Bouygues Telecom lance son réseau 4G LTE « national »",
+      "date": "2013-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bouygues-telecom-lance-son-reseau-4g-lte-national/",
+      "site": "ig"
+    },
+    {
+      "title": "Le fabricant de téléviseurs Loewe en redressement judiciaire",
+      "date": "2013-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-fabricant-de-televiseurs-loewe-en-redressement-judiciaire/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple embauche un spécialiste de la télévision par câble",
+      "date": "2013-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-embauche-un-specialiste-de-la-television-par-cable/",
+      "site": "ig"
+    },
+    {
+      "title": "Belkin décline son Express Dock pour l’iPad",
+      "date": "2013-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/belkin-decline-son-express-dock-pour-lipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Un script pour faciliter la création de cartes SD pour Raspberry Pi",
+      "date": "2013-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-script-pour-faciliter-la-creation-de-cartes-sd-pour-raspberry-pi/",
+      "site": "mg"
+    },
+    {
+      "title": "Zut, Zapd ferme ses sites photo dans cinq jours",
+      "date": "2013-10-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/zut-zapd-ferme-ses-sites-photo-dans-cinq-jours/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple a fait l'acquisition de l'assistant personnel Cue",
+      "date": "2013-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-a-fait-lacquisition-de-lassistant-personnel-cue/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple met à jour OS X 10.8.5",
+      "date": "2013-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-met-a-jour-os-x-10-8-5/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes 11.1.1 règle les problèmes de gestion des podcasts",
+      "date": "2013-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-11-1-1-regle-les-problemes-de-gestion-des-podcasts/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mavericks bientôt finalisé, OS X 10.10 en développement",
+      "date": "2013-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mavericks-bientot-finalise-os-x-10-10-en-developpement/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe piratée, les informations de 2,9 millions de comptes compromises",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-piratee-les-informations-de-2-9-millions-de-comptes-compromises/",
+      "site": "mg"
+    },
+    {
+      "title": "Baldur's Gate II disponible sur OS X le 15 novembre",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/baldurs-gate-ii-disponible-sur-os-x-le-15-novembre/",
+      "site": "mg"
+    },
+    {
+      "title": "Derrière the wall, des Mac mini",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/derriere-the-wall-des-mac-mini/",
+      "site": "mg"
+    },
+    {
+      "title": "iAd Producer crée des pubs pour iTunes Radio",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iad-producer-cree-des-pubs-pour-itunes-radio/",
+      "site": "mg"
+    },
+    {
+      "title": "L'Apple TV d'Amazon prévue pour Noël",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lapple-tv-damazon-prevue-pour-noel/",
+      "site": "ig"
+    },
+    {
+      "title": "Mac App Store : l'achat en volume enfin disponible",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-app-store-lachat-en-volume-enfin-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Prss, un nouvel outil pour créer des magazines pour iPad",
+      "date": "2013-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/prss-un-nouvel-outil-pour-creer-des-magazines-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "iGeneration pour iOS",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/igeneration-pour-ios/",
+      "site": "mg"
+    },
+    {
+      "title": "iGeneration pour iPad",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/igeneration-pour-ipad/",
+      "site": "mg"
+    },
+    {
+      "title": "iGeneration pour Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/igeneration-pour-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "iMac - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/imac-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Les apps de MacGeneration",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-apps-de-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac mini - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-mini-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac Pro - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Air - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-air-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro Retina - Le guide d'achat des Mac",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-retina-le-guide-dachat-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Scott Forstall retrouvera bientôt sa liberté de parole",
+      "date": "2013-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/scott-forstall-retrouvera-bientot-sa-liberte-de-parole/",
+      "site": "mg"
+    },
+    {
+      "title": "Nouveau site : Oxytude, sur l'accessibilité des outils informatiques",
+      "date": "2013-10-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouveau-site-oxytude-sur-laccessibilite-des-outils-informatiques/",
+      "site": "mg"
+    },
+    {
+      "title": "De nouvelles séries TV « en avant-première » sur l'iTunes Store",
+      "date": "2013-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-nouvelles-series-tv-en-avant-premiere-sur-litunes-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Les TAT quittent le navire BlackBerry",
+      "date": "2013-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-tat-quittent-le-navire-blackberry/",
+      "site": "ig"
+    },
+    {
+      "title": "Une petite maintenance de MacG demain matin",
+      "date": "2013-10-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-petite-maintenance-de-macg-demain-matin/",
+      "site": "mg"
+    },
+    {
+      "title": "Archos présente la deuxième génération de sa console GamePad",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/archos-presente-la-deuxieme-generation-de-sa-console-gamepad/",
+      "site": "ig"
+    },
+    {
+      "title": "KeyCue vous apprend toujours vos raccourcis clavier",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/keycue-vous-apprend-toujours-vos-raccourcis-clavier/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Mac perd du terrain aux États-Unis",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-mac-perd-du-terrain-aux-etats-unis/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Mac Pro disponible ce mois-ci ?",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-mac-pro-disponible-ce-mois-ci/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft propose le dual-boot à Samsung et Huawei",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-propose-le-dual-boot-a-samsung-et-huawei/",
+      "site": "ig"
+    },
+    {
+      "title": "Prise en main de Capo 3",
+      "date": "2013-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/prise-en-main-de-capo-3/",
+      "site": "mg"
+    },
+    {
+      "title": "Il fallait y penser",
+      "date": "2013-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/il-fallait-y-penser/",
+      "site": "mg"
+    },
+    {
+      "title": "Angela Ahrendts quitte Burberry pour diriger les Apple Store",
+      "date": "2013-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/angela-ahrendts-quitte-burberry-pour-diriger-les-apple-store/",
+      "site": "mg"
+    },
+    {
+      "title": "iBookstore : l'auditeur qui surveillera Apple a été nommé",
+      "date": "2013-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibookstore-lauditeur-qui-surveillera-apple-a-ete-nomme/",
+      "site": "mg"
+    },
+    {
+      "title": "Le prix des apps augmente au Japon",
+      "date": "2013-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-prix-des-apps-augmente-au-japon/",
+      "site": "ig"
+    },
+    {
+      "title": "Les Kindle Fire HDX disponibles (à la pré-commande) en France",
+      "date": "2013-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-kindle-fire-hdx-disponibles-a-la-pre-commande-en-france/",
+      "site": "ig"
+    },
+    {
+      "title": "Oracle bouche 51 failles de Java 7",
+      "date": "2013-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/oracle-bouche-51-failles-de-java-7/",
+      "site": "mg"
+    },
+    {
+      "title": "Adidas se met à l'heure des montres connectées",
+      "date": "2013-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/adidas-se-met-a-lheure-des-montres-connectees/",
+      "site": "ig"
+    },
+    {
+      "title": "Dans la chambre de Steve Jobs, des cartons d'Apple I",
+      "date": "2013-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dans-la-chambre-de-steve-jobs-des-cartons-dapple-i/",
+      "site": "mg"
+    },
+    {
+      "title": "Environnement : Lisa Jackson veut poursuivre les efforts d'Apple",
+      "date": "2013-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/environnement-lisa-jackson-veut-poursuivre-les-efforts-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Le prix des iPhone augmente de quelques euros",
+      "date": "2013-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-prix-des-iphone-augmente-de-quelques-euros/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mavericks Server en Golden Master",
+      "date": "2013-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mavericks-server-en-golden-master/",
+      "site": "mg"
+    },
+    {
+      "title": "Caméra Spark : un Vine sans réseau social",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/camera-spark-un-vine-sans-reseau-social/",
+      "site": "ig"
+    },
+    {
+      "title": "La Smart Cover pourrait intégrer un clavier",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-smart-cover-pourrait-integrer-un-clavier/",
+      "site": "ig"
+    },
+    {
+      "title": "Le bouton « Eject » du campus d’Apple",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-bouton-eject-du-campus-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Les offres d'emploi selon Apple",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-offres-demploi-selon-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Pourquoi Google ferme Android",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pourquoi-google-ferme-android/",
+      "site": "mg"
+    },
+    {
+      "title": "Tweet7, un client Twitter à la sauce iOS 7",
+      "date": "2013-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tweet7-un-client-twitter-a-la-sauce-ios-7/",
+      "site": "ig"
+    },
+    {
+      "title": "La deuxième GM d'OS X Mavericks alourdit iBooks",
+      "date": "2013-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-deuxieme-gm-dos-x-mavericks-alourdit-ibooks/",
+      "site": "mg"
+    },
+    {
+      "title": "Les nouveautés d’OS X Mavericks : notre premier livre conçu pour iBooks",
+      "date": "2013-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-nouveautes-dos-x-mavericks-notre-premier-livre-concu-pour-ibooks/",
+      "site": "mg"
+    },
+    {
+      "title": "Les nouveautés d'OS X Mavericks, notre premier livre « conçu pour iBooks »",
+      "date": "2013-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-nouveautes-dos-x-mavericks-notre-premier-livre-concu-pour-ibooks-77434/",
+      "site": "mg"
+    },
+    {
+      "title": "Special event : des nouveautés pour tout le monde et tous les budgets",
+      "date": "2013-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/special-event-des-nouveautes-pour-tout-le-monde-et-tous-les-budgets/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : afficher le dossier Bibliothèque sur OS X Mavericks",
+      "date": "2013-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-afficher-le-dossier-bibliotheque-sur-os-x-mavericks/",
+      "site": "mg"
+    },
+    {
+      "title": "iPad Air : les Apple Store seront ouverts le 1er novembre",
+      "date": "2013-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-air-les-apple-store-seront-ouverts-le-1er-novembre/",
+      "site": "ig"
+    },
+    {
+      "title": "MacBook Pro Retina : les prix éducation",
+      "date": "2013-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-retina-les-prix-education/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de Pages 5, Keynote 6 et Numbers 3",
+      "date": "2013-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-pages-5-keynote-6-et-numbers-3/",
+      "site": "mg"
+    },
+    {
+      "title": "Le nouveau Mac Pro, fruit d’habiles compromis",
+      "date": "2013-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-nouveau-mac-pro-fruit-dhabiles-compromis/",
+      "site": "mg"
+    },
+    {
+      "title": "MacGeneration : des livres gratuits et d'autres à moitié prix",
+      "date": "2013-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-des-livres-gratuits-et-dautres-a-moitie-prix/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple n'aura peut-être pas assez d'iPad mini pour Noël",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-naura-peut-etre-pas-assez-dipad-mini-pour-noel/",
+      "site": "ig"
+    },
+    {
+      "title": "La première tablette Tizen commercialisée au Japon",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-premiere-tablette-tizen-commercialisee-au-japon/",
+      "site": "ig"
+    },
+    {
+      "title": "Logitech présente des claviers aussi fins que l'Air",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/logitech-presente-des-claviers-aussi-fins-que-lair/",
+      "site": "ig"
+    },
+    {
+      "title": "Réservez et retirez votre iPad Air dès le 1er novembre",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/reservez-et-retirez-votre-ipad-air-des-le-1er-novembre/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats Apple T4 2013 : à quoi s’attendre",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t4-2013-a-quoi-sattendre/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple T4 2013 : tout ce qu’il faut savoir",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t4-2013-tout-ce-quil-faut-savoir/",
+      "site": "mg"
+    },
+    {
+      "title": "Tim Cook repousse les avances de Carl Icahn",
+      "date": "2013-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-repousse-les-avances-de-carl-icahn/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple a réalisé quinze acquisitions stratégiques en 2013",
+      "date": "2013-10-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-a-realise-quinze-acquisitions-strategiques-en-2013/",
+      "site": "mg"
+    },
+    {
+      "title": "Le succès de l'iPad 2 et de l'iPhone 4S ne se dément pas",
+      "date": "2013-10-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-succes-de-lipad-2-et-de-liphone-4s-ne-se-dement-pas/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mavericks, iLife et iWork : une gratuité à 900 millions de dollars",
+      "date": "2013-10-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mavericks-ilife-et-iwork-une-gratuite-a-900-millions-de-dollars/",
+      "site": "mg"
+    },
+    {
+      "title": "Jot Script : le « stylet Evernote » est disponible",
+      "date": "2013-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jot-script-le-stylet-evernote-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Les « inédits » des Beatles à la BBC sur l'iTunes Store",
+      "date": "2013-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-inedits-des-beatles-a-la-bbc-sur-litunes-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Les iPad Air arrivent dans les Apple Store et les Fnac",
+      "date": "2013-10-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-ipad-air-arrivent-dans-les-apple-store-et-les-fnac/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple va dépenser plus qu’Intel en matière de technologies en 2014  ? Oui, mais non.",
+      "date": "2013-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-va-depenser-plus-quintel-en-matiere-de-technologies-en-2014-oui-mais-non/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes Radio use et abuse de l’égaliseur de volume",
+      "date": "2013-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-radio-use-et-abuse-de-legaliseur-de-volume/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

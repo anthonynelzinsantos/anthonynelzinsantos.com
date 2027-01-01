@@ -2,7 +2,80 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lentement (3)",
+      "date": "2020-02-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-3/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les ventes d’appareils photo divisées par huit en dix ans",
+      "date": "2020-02-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-ventes-dappareils-photo-divisees-par-huit-en-dix-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : MPX et le triomphe du Thunderbolt",
+      "date": "2020-02-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-mpx-et-le-triomphe-du-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Bridage d’iPhone : Apple publie sa condamnation sur son site",
+      "date": "2020-02-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bridage-diphone-apple-publie-sa-condamnation-sur-son-site/",
+      "site": "ig"
+    },
+    {
+      "title": "De nouvelles puces AMD référencées dans macOS 10.15.4",
+      "date": "2020-02-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/de-nouvelles-puces-amd-referencees-dans-macos-10-15-4/",
+      "site": "mg"
+    },
+    {
+      "title": "L’entête à l’envers",
+      "date": "2020-02-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/entete-envers/",
+      "site": "mzd"
+    },
+    {
+      "title": "Slideas, une application pour créer des présentations en Markdown",
+      "date": "2020-02-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/slideas-une-application-pour-creer-des-presentations-en-markdown/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2019 : que reste-t-il à l’iMac Pro ?",
+      "date": "2020-02-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2019-que-reste-t-il-a-limac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Darkroom change de modèle économique, et la suite ne va pas vous étonner",
+      "date": "2020-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/darkroom-change-de-modele-economique-et-la-suite-ne-va-pas-vous-etonner/",
+      "site": "ig"
+    },
+    {
+      "title": "Essential, la start-up du cocréateur d’Android, ferme ses portes",
+      "date": "2020-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/essential-la-start-up-du-cocreateur-dandroid-ferme-ses-portes/",
+      "site": "ig"
+    },
+    {
+      "title": "Le MWC 2020 annulé à cause du coronavirus",
+      "date": "2020-02-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-mwc-2020-annule-a-cause-du-coronavirus/",
+      "site": "ig"
+    },
+    {
+      "title": "Lentement (4)",
+      "date": "2020-02-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-4/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

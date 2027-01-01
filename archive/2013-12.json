@@ -227,7 +227,242 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple améliore la gestion de Filevault en entreprise",
+      "date": "2013-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-ameliore-la-gestion-de-filevault-en-entreprise/",
+      "site": "mg"
+    },
+    {
+      "title": "Des pilotes pour utiliser le Thunderbolt d’un Mac sous Linux",
+      "date": "2013-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-pilotes-pour-utiliser-le-thunderbolt-dun-mac-sous-linux/",
+      "site": "mg"
+    },
+    {
+      "title": "L’iPhone 5c attire les utilisateurs d’Android",
+      "date": "2013-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-5c-attire-les-utilisateurs-dandroid/",
+      "site": "ig"
+    },
+    {
+      "title": "Aperçu des nouveautés de FileMaker Pro 13",
+      "date": "2013-12-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-des-nouveautes-de-filemaker-pro-13/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple commercialise un écran 4K… de Sharp",
+      "date": "2013-12-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-commercialise-un-ecran-4k-de-sharp/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple réclame 16 millions de dollars de frais de justice à Samsung",
+      "date": "2013-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-reclame-16-millions-de-dollars-de-frais-de-justice-a-samsung/",
+      "site": "mg"
+    },
+    {
+      "title": "Des Nexus TV pour faire oublier Google TV",
+      "date": "2013-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-nexus-tv-pour-faire-oublier-google-tv/",
+      "site": "ig"
+    },
+    {
+      "title": "HeyDay, un journal intime automatique",
+      "date": "2013-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/heyday-un-journal-intime-automatique/",
+      "site": "ig"
+    },
+    {
+      "title": "Un nouvel Olloclip dédié à la macro",
+      "date": "2013-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-nouvel-olloclip-dedie-a-la-macro/",
+      "site": "ig"
+    },
+    {
+      "title": "Le codec Opus améliore sa qualité",
+      "date": "2013-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-codec-opus-ameliore-sa-qualite/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple revoit la présentation de son assistance en ligne",
+      "date": "2013-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-revoit-la-presentation-de-son-assistance-en-ligne/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 7.1b2 est disponible",
+      "date": "2013-12-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-7-1b2-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Le nouveau Mac Pro ratera Noël (ou pas)",
+      "date": "2013-12-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-nouveau-mac-pro-ratera-noel-ou-pas/",
+      "site": "mg"
+    },
+    {
+      "title": "Ecoute simplifie son interface pour iOS 7",
+      "date": "2013-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ecoute-simplifie-son-interface-pour-ios-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Médicaments : une édition 2014 avec 11 000 monographies",
+      "date": "2013-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/medicaments-une-edition-2014-avec-11-000-monographies/",
+      "site": "ig"
+    },
+    {
+      "title": "Skitch allège les captures Retina",
+      "date": "2013-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/skitch-allege-les-captures-retina/",
+      "site": "mg"
+    },
+    {
+      "title": "SteamOS : construisez votre propre console",
+      "date": "2013-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/steamos-construisez-votre-propre-console/",
+      "site": "ig"
+    },
+    {
+      "title": "Les avancées d’Apple saluées par Walt Mossberg",
+      "date": "2013-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-avancees-dapple-saluees-par-walt-mossberg/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu de la coque Issentiel Collection Pure pour iPhone 5/5s",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-de-la-coque-issentiel-collection-pure-pour-iphone-5-5s/",
+      "site": "ig"
+    },
+    {
+      "title": "Google affine l’interface de son application de recherche",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-affine-linterface-de-son-application-de-recherche/",
+      "site": "ig"
+    },
+    {
+      "title": "Nouveau Mac Pro : à peine sorti, déjà mis à jour",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouveau-mac-pro-a-peine-sorti-deja-mis-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Mavericks 10.9.2 : première bêta",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mavericks-10-9-2-premiere-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "Un câble Thunderbolt aussi noir que le nouveau Mac Pro",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-cable-thunderbolt-aussi-noir-que-le-nouveau-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Une mise à jour VPN pour OS X Mavericks Server",
+      "date": "2013-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-mise-a-jour-vpn-pour-os-x-mavericks-server/",
+      "site": "mg"
+    },
+    {
+      "title": "Antidote : une mise à jour pour OS X 10.9.1 et bientôt pour iOS 7",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-une-mise-a-jour-pour-os-x-10-9-1-et-bientot-pour-ios-7/",
+      "site": "mg"
+    },
+    {
+      "title": "Dernières heures pour les commandes de Noël sur l’Apple Store en ligne",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dernieres-heures-pour-les-commandes-de-noel-sur-lapple-store-en-ligne/",
+      "site": "mg"
+    },
+    {
+      "title": "Flow, un navigateur Instagram pour iPad",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/flow-un-navigateur-instagram-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Glassboard, le « Facebook privé », change de mains",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/glassboard-le-facebook-prive-change-de-mains/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Mavericks 10.9.2 active FaceTime Audio sur Mac",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-mavericks-10-9-2-active-facetime-audio-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung présentera enfin un smartphone sous Tizen en février",
+      "date": "2013-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-presentera-enfin-un-smartphone-sous-tizen-en-fevrier/",
+      "site": "ig"
+    },
+    {
+      "title": "Aperçu de la Nodus Access Case pour iPhone",
+      "date": "2013-12-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-de-la-nodus-access-case-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Accélérer les rendus Compressor en multipliant les instances",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/accelerer-les-rendus-compressor-en-multipliant-les-instances/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple a acheté un concurrent d'Evernote et un énième spécialiste de la cartographie [MàJ]",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-a-achete-un-concurrent-devernote-et-un-enieme-specialiste-de-la/",
+      "site": "mg"
+    },
+    {
+      "title": "Geeksphone Revolution : Firefox OS et Android sur un processeur Intel",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/geeksphone-revolution-firefox-os-et-android-sur-un-processeur-intel/",
+      "site": "ig"
+    },
+    {
+      "title": "Oggl, l’Instagram d’Hipstamatic, s'inspire de Pinterest",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/oggl-linstagram-dhipstamatic-sinspire-de-pinterest/",
+      "site": "ig"
+    },
+    {
+      "title": "Pourquoi Apple ne commercialisera pas de Retina Thunderbolt Display (pour le moment)",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pourquoi-apple-ne-commercialisera-pas-de-retina-thunderbolt-display-pour-le/",
+      "site": "mg"
+    },
+    {
+      "title": "Writer Pro: le grand enfumage",
+      "date": "2013-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/writer-pro-le-grand-enfumage/",
+      "site": "mg"
+    },
+    {
+      "title": "Cheers : trinquez virtuellement avec un parfait inconnu",
+      "date": "2013-12-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/cheers-trinquez-virtuellement-avec-un-parfait-inconnu/",
+      "site": "ig"
+    },
+    {
+      "title": "Les promotions de Noël de MacGeneration",
+      "date": "2013-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-promotions-de-noel-de-macgeneration/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

@@ -548,7 +548,68 @@
       "originalTitle": "Les Fugitifs"
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Retest du Vision Pro : un pète au casque",
+      "date": "2024-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/retest-du-vision-pro-un-pete-au-casque/",
+      "site": "wg"
+    },
+    {
+      "title": "Mini-test du Kingston XS2000 : un SSD portable bien dans sa chaussette",
+      "date": "2024-08-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-kingston-xs2000-un-ssd-portable-bien-dans-sa-chaussette/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec les Pixel 9, Google rappelle que la norme Qi2 n’est pas exactement identique au MagSafe",
+      "date": "2024-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/avec-les-pixel-9-google-rappelle-que-la-norme-qi2-nest-pas-exactement-identique/",
+      "site": "ig"
+    },
+    {
+      "title": "Node Nano : BlueSound connecte les vieilles chaines Hi-Fi en AirPlay 2",
+      "date": "2024-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/node-nano-bluesound-connecte-les-vieilles-chaines-hi-fi-en-airplay-2/",
+      "site": "ig"
+    },
+    {
+      "title": "Schwarz Digits : Lidl ouvre grand son cloud souverain",
+      "date": "2024-08-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/schwarz-digits-lidl-ouvre-grand-son-cloud-souverain/",
+      "site": "mg"
+    },
+    {
+      "title": "Ubiquiti : après le Wi-Fi, la Hi-Fi",
+      "date": "2024-08-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ubiquiti-apres-le-wi-fi-la-hi-fi/",
+      "site": "ig"
+    },
+    {
+      "title": "WebKit (presque) de retour sur Android",
+      "date": "2024-08-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/webkit-presque-de-retour-sur-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Docker : Apple réclame le retrait d’une image contenant macOS",
+      "date": "2024-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/docker-apple-reclame-le-retrait-dune-image-contenant-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "DuckDuckGo publie le code source de son navigateur macOS",
+      "date": "2024-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/duckduckgo-publie-le-code-source-de-son-navigateur-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Les premiers produits Thunderbolt 5 arrivent… mais pas pour vous",
+      "date": "2024-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-premiers-produits-thunderbolt-5-arrivent-mais-pas-pour-vous/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

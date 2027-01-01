@@ -589,7 +589,260 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "5G Home : Orange (re)lance la 5G à la maison",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/5g-home-orange-re-lance-la-5g-a-la-maison/",
+      "site": "mg"
+    },
+    {
+      "title": "Il suffira d’un cygne",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/zhang-cygne/",
+      "site": "mzd"
+    },
+    {
+      "title": "Même désactivées, les extensions Safari ne sont pas inopérantes",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/meme-desactivees-les-extensions-safari-ne-sont-pas-inoperantes/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft veut proposer un Xbox Store sur iOS et Android",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-veut-proposer-un-xbox-store-sur-ios-et-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Play : Eve commercialise un boitier AirPlay pour les nostalgiques des bornes AirPort Express",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/play-eve-commercialise-un-boitier-airplay-pour-les-nostalgiques-des-bornes/",
+      "site": "ig"
+    },
+    {
+      "title": "Un bouton d’action capacitif sur l’ensemble de la gamme iPhone 16",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-bouton-daction-capacitif-sur-lensemble-de-la-gamme-iphone-16/",
+      "site": "ig"
+    },
+    {
+      "title": "Unifi Express : Ubiquiti ressuscite la borne AirPort Extreme",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unifi-express-ubiquiti-ressuscite-la-borne-airport-extreme/",
+      "site": "mg"
+    },
+    {
+      "title": "Vidéo : Apple et Paramount planchent sur une offre de streaming combinée",
+      "date": "2023-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/video-apple-et-paramount-planchent-sur-une-offre-de-streaming-combinee/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple fait vibrer la corde sensible pour promouvoir sa fonctionnalité de « voix personnelle »",
+      "date": "2023-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-fait-vibrer-la-corde-sensible-pour-promouvoir-sa-fonctionnalite-de-voix/",
+      "site": "mg"
+    },
+    {
+      "title": "Harry Potter et le voile de l’ignorance",
+      "date": "2023-12-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ai-potter/",
+      "site": "mzd"
+    },
+    {
+      "title": "Nova : Withings met les fonctions de la ScanWatch 2 dans une montre de plongée",
+      "date": "2023-12-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/nova-withings-met-les-fonctions-de-la-scanwatch-2-dans-une-montre-de-plongee/",
+      "site": "wg"
+    },
+    {
+      "title": "MLX : un framework de machine learning adapté aux puces Apple",
+      "date": "2023-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mlx-un-framework-de-machine-learning-adapte-aux-puces-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "AirPods Max : après trois ans, faut-il encore attendre un successeur ?",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/airpods-max-apres-trois-ans-faut-il-encore-attendre-un-successeur/",
+      "site": "wg"
+    },
+    {
+      "title": "glTF : une application pour consulter les fichiers « JPEG de la 3D »",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/gltf-une-application-pour-consulter-les-fichiers-jpeg-de-la-3d/",
+      "site": "wg"
+    },
+    {
+      "title": "LDLC négocie l’acquisition de Rue du Commerce",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ldlc-negocie-lacquisition-de-rue-du-commerce/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Magic Keyboard, le Magic Trackpad et la Magic Mouse passeront à l’USB-C en 2024",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-magic-keyboard-le-magic-trackpad-et-la-magic-mouse-passeront-a-lusb-c-en-2024/",
+      "site": "mg"
+    },
+    {
+      "title": "Mastodon : Mammoth et Ivory s’attaquent au problème de la découverte de contenus",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mastodon-mammoth-et-ivory-sattaquent-au-probleme-de-la-decouverte-de-contenus/",
+      "site": "ig"
+    },
+    {
+      "title": "Quitte à faire payer un abonnement, Genius Scan ne veut plus « garder de fonctions sous le coude »",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quitte-a-faire-payer-un-abonnement-genius-scan-ne-veut-plus-garder-de-fonctions/",
+      "site": "ig"
+    },
+    {
+      "title": "Une deuxième release candidate pour tvOS 17.2",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-deuxieme-release-candidate-pour-tvos-17-2/",
+      "site": "ig"
+    },
+    {
+      "title": "Vous ne devinerez jamais quel jeu Apple Arcade a été nommé aux Game Awards 🆕 et n’a pas gagné",
+      "date": "2023-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vous-ne-devinerez-jamais-quel-jeu-apple-arcade-a-ete-nomme-aux-game-awards-et/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la liseuse Vivlio Inkpad 4 : en attendant le prochain chapitre",
+      "date": "2023-12-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-liseuse-vivlio-inkpad-4-en-attendant-le-prochain-chapitre/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la Yale Linus : une serrure connectée qui se goupille bien",
+      "date": "2023-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-yale-linus-une-serrure-connectee-qui-se-goupille-bien/",
+      "site": "ig"
+    },
+    {
+      "title": "Interview : avec la reformulation dopée à l’IA générative, le correcteur Antidote fait un « saut poétique »",
+      "date": "2023-12-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/interview-avec-la-reformulation-dopee-a-lia-generative-le-correcteur-antidote/",
+      "site": "mg"
+    },
+    {
+      "title": "Meta lance officiellement Threads en Europe 🆕",
+      "date": "2023-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/meta-lance-officiellement-threads-en-europe/",
+      "site": "ig"
+    },
+    {
+      "title": "OmniFocus 4 : une interface SwiftUI et une licence universelle pour gérer vos tâches",
+      "date": "2023-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/omnifocus-4-une-interface-swiftui-et-une-licence-universelle-pour-gerer-vos/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment Apple a cassé la synchronisation de Photos",
+      "date": "2023-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-apple-a-casse-la-synchronisation-de-photos/",
+      "site": "mg"
+    },
+    {
+      "title": "Home Assistant : un partenariat pour soutenir l’intégration du protocole Z-Wave",
+      "date": "2023-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/home-assistant-un-partenariat-pour-soutenir-lintegration-du-protocole-z-wave/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS Sonoma 14.2 : attention au partage d’écran 🆕",
+      "date": "2023-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-sonoma-14-2-attention-au-partage-decran/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari : StopTheMadness Pro force encore plus le respect de l’utilisateur",
+      "date": "2023-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-stopthemadness-pro-force-encore-plus-le-respect-de-lutilisateur/",
+      "site": "mg"
+    },
+    {
+      "title": "Skylum met l’IA de Luminar Neo derrière un paywall",
+      "date": "2023-12-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/skylum-met-lia-de-luminar-neo-derriere-un-paywall/",
+      "site": "mg"
+    },
+    {
+      "title": "Pour son quatrième anniversaire, le Club iGen s’offre un petit lifting et inaugure iGen Connect",
+      "date": "2023-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pour-son-quatrieme-anniversaire-le-club-igen-soffre-un-petit-lifting-et/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 12 : la commercialisation reprend dans les départements d’outre-mer",
+      "date": "2023-12-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-12-la-commercialisation-reprend-dans-les-departements-doutre-mer/",
+      "site": "ig"
+    },
+    {
+      "title": "Mellel se coupe en deux pour mieux comparer les langues",
+      "date": "2023-12-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mellel-se-coupe-en-deux-pour-mieux-comparer-les-langues/",
+      "site": "mg"
+    },
+    {
+      "title": "Tangara : un baladeur open source vaguement inspiré par l’iPod",
+      "date": "2023-12-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tangara-un-baladeur-open-source-vaguement-inspire-par-lipod/",
+      "site": "ig"
+    },
+    {
+      "title": "Test des écouteurs Nothing Ear (2) : un rien vaut mieux que deux tu l’auras",
+      "date": "2023-12-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-ecouteurs-nothing-ear-2-un-rien-vaut-mieux-que-deux-tu-lauras/",
+      "site": "wg"
+    },
+    {
+      "title": "Un livre comme une couverture chauffante",
+      "date": "2023-12-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hwang-bookshop/",
+      "site": "mzd"
+    },
+    {
+      "title": "Hilda et le train",
+      "date": "2023-12-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/pearson-hilda/",
+      "site": "mzd"
+    },
+    {
+      "title": "Quand l’iPhone n’est pas un cadeau : les dix réglages à faire au pied du sapin",
+      "date": "2023-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quand-liphone-nest-pas-un-cadeau-les-dix-reglages-a-faire-au-pied-du-sapin/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l’iPhone 15 Pro Max : zoom zoom zoom (zoom zoom)",
+      "date": "2023-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-15-pro-max-zoom-zoom-zoom-zoom-zoom/",
+      "site": "ig"
+    },
+    {
+      "title": "L’année 2023 en mots",
+      "date": "2023-12-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mots-2023/",
+      "site": "mzd"
+    },
+    {
+      "title": "Newzik : l’intelligence artificielle « ne remplacera pas l’humain dans l’enseignement de la musique »",
+      "date": "2023-12-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/newzik-lintelligence-artificielle-ne-remplacera-pas-lhumain-dans-lenseignement/",
+      "site": "ig"
+    },
+    {
+      "title": "L’année 2023 en livres",
+      "date": "2023-12-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/livres-2023/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -912,7 +912,96 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Writing with the infinite monkey machine",
+      "date": "2025-06-08",
+      "source": "https://z1nz0l1n.com/writing-with-the-infinite-monkey-machine/"
+    },
+    {
+      "title": "WWDC 2025 : (re)vivez le keynote en vidéo",
+      "date": "2025-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2025-re-vivez-le-keynote-en-video/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2025 : à fond la forme",
+      "date": "2025-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2025-a-fond-la-forme/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 26 : Apple met de l’intelligence artificielle dans les batteries",
+      "date": "2025-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-26-apple-met-de-lintelligence-artificielle-dans-les-batteries/",
+      "site": "ig"
+    },
+    {
+      "title": "Liquid Glass : le verre est dans la pomme",
+      "date": "2025-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/liquid-glass-le-verre-est-dans-la-pomme/",
+      "site": "mg"
+    },
+    {
+      "title": "Xcode 26 : c’est pas Cursor, mais c’est pas mal",
+      "date": "2025-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/xcode-26-cest-pas-cursor-mais-cest-pas-mal/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS 26 met les conteneurs Linux en boite",
+      "date": "2025-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-26-met-les-conteneurs-linux-en-boite/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari 26 parachève la prise en charge des applications web progressives",
+      "date": "2025-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/safari-26-paracheve-la-prise-en-charge-des-applications-web-progressives/",
+      "site": "ig"
+    },
+    {
+      "title": "« C’est un peu de la merde, mais il y a de l’idée » : l’avis partagé des designers sur Liquid Glass",
+      "date": "2025-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cest-un-peu-de-la-merde-mais-il-y-a-de-lidee-lavis-partage-des-designers-sur/",
+      "site": "mg"
+    },
+    {
+      "title": "L’application Journal enfin disponible sur le Mac et l’iPad",
+      "date": "2025-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lapplication-journal-enfin-disponible-sur-le-mac-et-lipad/",
+      "site": "mg"
+    },
+    {
+      "title": "Widgets spatiaux, personas améliorées… Les 5 grosses nouveautés de visionOS 26",
+      "date": "2025-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/widgets-spatiaux-personas-ameliorees-les-5-grosses-nouveautes-de-visionos-26/",
+      "site": "wg"
+    },
+    {
+      "title": "Avec EnergyKit, Apple veut charger votre watture au moment le plus opportun",
+      "date": "2025-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avec-energykit-apple-veut-charger-votre-watture-au-moment-le-plus-opportun/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec Tahoe, les applications macOS pourront s’afficher sur le Vision Pro",
+      "date": "2025-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/avec-tahoe-les-applications-macos-pourront-safficher-sur-le-vision-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Not Boring Camera : comme Halide, mais en plus fun",
+      "date": "2025-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/not-boring-camera-comme-halide-mais-en-plus-fun/",
+      "site": "ig"
+    },
+    {
+      "title": "Why do people look at their smartphones while walking?",
+      "date": "2025-06-15",
+      "source": "https://z1nz0l1n.com/why-do-people-look-at-their-smartphones-while-walking/"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

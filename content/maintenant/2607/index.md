@@ -5,7 +5,7 @@ monthName: "juillet"
 year: 2026
 date: "2026-07-01T12:00:00.000Z"
 month: "2026-07"
-tally: {"livres":1,"albums":28,"films":2,"séries":3,"contributions":130,"dispatches":4,"architypes":10,"épisodes":1,"concerts":7,"villes":3}
+tally: {"livres":1,"albums":28,"films":2,"séries":3,"contributions":130,"articles":4,"architypes":10,"épisodes":1,"concerts":7,"villes":3}
 aliases: ["/maintenant/juillet-2026/","/now/juillet-2026/"]
 photos:
   "2607-1.jpg": "Ma première sortie officielle avec ce titre ."
@@ -21,7 +21,7 @@ photos:
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _The Odyssey_ de Christopher Nolan et _The Dink_ de Josh Greenbaum
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Widow's Bay_, la saison 3 de _Resident Alien_ et la saison 1 de _Witch Hat Atelier_
 - j’ai fait cent-trente contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-- j’ai publié quatre _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
+- j’ai publié quatre articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai publié dix architypes sur [_Architypes_](https://archityp.es/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 - j’ai parcouru 1 185 km en train pour me rendre à Paris, Vienne et Grenoble

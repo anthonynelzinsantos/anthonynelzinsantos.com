@@ -5,7 +5,7 @@ monthName: "mars"
 year: 2026
 date: "2026-03-01T12:00:00.000Z"
 month: "2026-03"
-tally: {"livres":1,"albums":30,"films":1,"séries":3,"contributions":25,"dispatches":5,"épisodes":1,"concerts":2,"villes":2}
+tally: {"livres":1,"albums":30,"films":1,"séries":3,"contributions":25,"articles":5,"épisodes":1,"concerts":2,"villes":2}
 aliases: ["/maintenant/mars-2026/","/now/mars-2026/"]
 ---
 
@@ -17,7 +17,7 @@ aliases: ["/maintenant/mars-2026/","/now/mars-2026/"]
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 2 de _Drops of God_
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 3 et 4 de _Bones_ et les saisons 7 à 10 de _The Big Bang Theory_
 - j’ai fait vingt-cinq contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-- j’ai publié cinq _dispatches_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
+- j’ai publié cinq articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 - j’ai parcouru 1 727 km en train pour me rendre plusieurs fois à Paris
 <!-- archive:fin -->

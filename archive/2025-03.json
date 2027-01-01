@@ -554,7 +554,284 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Mon écran d’accueil : plongez dans les iPhone des journalistes de MacGeneration",
+      "date": "2025-03-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mon-ecran-daccueil-plongez-dans-les-iphone-des-journalistes-de-macgeneration/",
+      "site": "ig"
+    },
+    {
+      "title": "Xiaomi colle un objectif modulaire derrière ses téléphones avec un simili-MagSafe",
+      "date": "2025-03-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/xiaomi-colle-un-objectif-modulaire-derriere-ses-telephones-avec-un-simili/",
+      "site": "ig"
+    },
+    {
+      "title": "À l’intérieur de l’iPhone 16E, une grande batterie et un petit modem",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/a-linterieur-de-liphone-16e-une-grande-batterie-et-un-petit-modem/",
+      "site": "ig"
+    },
+    {
+      "title": "Belkin lance des hub multifonction, station de recharge de voyage et batteries externes avec écran",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/belkin-lance-des-hub-multifonction-station-de-recharge-de-voyage-et-batteries/",
+      "site": "ig"
+    },
+    {
+      "title": "Firefox met ses onglets à la verticale et ses promesses de confidentialité à l’horizontale",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/firefox-met-ses-onglets-a-la-verticale-et-ses-promesses-de-confidentialite-a/",
+      "site": "mg"
+    },
+    {
+      "title": "L’iPad adopte la puce A16 et double son stockage sans changer de prix",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-adopte-la-puce-a16-et-double-son-stockage-sans-changer-de-prix/",
+      "site": "ig"
+    },
+    {
+      "title": "La « neutralité carbone » des Apple Watch attaquée en justice",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/la-neutralite-carbone-des-apple-watch-attaquee-en-justice/",
+      "site": "wg"
+    },
+    {
+      "title": "macOS 15.4 débride le lecteur de carte SD(UC) des machines Apple Silicon",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-15-4-debride-le-lecteur-de-carte-sd-uc-des-machines-apple-silicon/",
+      "site": "mg"
+    },
+    {
+      "title": "My kSuite : Infomaniak propose 1 To de stockage pour 19 €… par an",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/my-ksuite-infomaniak-propose-1-to-de-stockage-pour-19-par-an/",
+      "site": "mg"
+    },
+    {
+      "title": "Taara : Google veut faire passer internet dans des lasers",
+      "date": "2025-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/taara-google-veut-faire-passer-internet-dans-des-lasers/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple devra bien autoriser le sideloading au Brésil",
+      "date": "2025-03-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-devra-bien-autoriser-le-sideloading-au-bresil/",
+      "site": "ig"
+    },
+    {
+      "title": "Antitrust : Google doit vendre Chrome, mais pas Android",
+      "date": "2025-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antitrust-google-doit-vendre-chrome-mais-pas-android/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Arcade ressuscite Katamari et Space Invaders",
+      "date": "2025-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-arcade-ressuscite-katamari-et-space-invaders/",
+      "site": "ig"
+    },
+    {
+      "title": "Home Assistant officiellement certifié Matter",
+      "date": "2025-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/home-assistant-officiellement-certifie-matter/",
+      "site": "ig"
+    },
+    {
+      "title": "Quand l’Apple Watch tousse, le marché des montres connectées s’enrhume",
+      "date": "2025-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/quand-lapple-watch-tousse-le-marche-des-montres-connectees-senrhume/",
+      "site": "wg"
+    },
+    {
+      "title": "Windows 11 prend en charge les fichiers JPEG XL de l’iPhone 16 Pro",
+      "date": "2025-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/windows-11-prend-en-charge-les-fichiers-jpeg-xl-de-liphone-16-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "Avec Gemma 3, Google veut mieux concurrencer DeepSeek",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avec-gemma-3-google-veut-mieux-concurrencer-deepseek/",
+      "site": "mg"
+    },
+    {
+      "title": "Dropbox prend (enfin !) en charge les Live Photos",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dropbox-prend-enfin-en-charge-les-live-photos/",
+      "site": "ig"
+    },
+    {
+      "title": "Gail Slater devient le nouveau visage de l’antitrust américain",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gail-slater-devient-le-nouveau-visage-de-lantitrust-americain/",
+      "site": "mg"
+    },
+    {
+      "title": "iRobot présente les aspirateurs-robots Roomba de la dernière chance",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/irobot-presente-les-aspirateurs-robots-roomba-de-la-derniere-chance/",
+      "site": "ig"
+    },
+    {
+      "title": "Le solde de votre compte Apple apparait dans l’application Cartes… en Suisse",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-solde-de-votre-compte-apple-apparait-dans-lapplication-cartes-en-suisse/",
+      "site": "ig"
+    },
+    {
+      "title": "Pocket Casts : le lecteur de podcasts devient gratuit sur Mac et sur le web",
+      "date": "2025-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pocket-casts-le-lecteur-de-podcasts-devient-gratuit-sur-mac-et-sur-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Music Classical est maintenant disponible sur le web",
+      "date": "2025-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-music-classical-est-maintenant-disponible-sur-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Freebox Ultra : Bouygues Telecom accuse Free de publicité mensongère sur le Wi-Fi 7",
+      "date": "2025-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/freebox-ultra-bouygues-telecom-accuse-free-de-publicite-mensongere-sur-le-wi-fi/",
+      "site": "mg"
+    },
+    {
+      "title": "Skich Store, une nouvelle boutique tierce de jeux pour iPhone",
+      "date": "2025-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/skich-store-une-nouvelle-boutique-tierce-de-jeux-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Tusk présente des optiques et des filtres pour filmer avec l’iPhone comme à Hollywood",
+      "date": "2025-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tusk-presente-des-optiques-et-des-filtres-pour-filmer-avec-liphone-comme-a/",
+      "site": "ig"
+    },
+    {
+      "title": "WebKit : le régulateur britannique accuse Apple de freiner l’innovation dans les navigateurs mobiles",
+      "date": "2025-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/webkit-le-regulateur-britannique-accuse-apple-de-freiner-linnovation-dans-les/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Gemini peut utiliser votre historique de recherche pour personnaliser ses réponses",
+      "date": "2025-03-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-gemini-peut-utiliser-votre-historique-de-recherche-pour-personnaliser/",
+      "site": "mg"
+    },
+    {
+      "title": "Clés de voiture : la Volvo EX30 peut être démarrée avec un iPhone",
+      "date": "2025-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/cles-de-voiture-la-volvo-ex30-peut-etre-demarree-avec-un-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Google débourse 32 milliards de dollars pour acheter Wiz et renforcer la sécurité de son nuage",
+      "date": "2025-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-debourse-32-milliards-de-dollars-pour-acheter-wiz-et-renforcer-la/",
+      "site": "mg"
+    },
+    {
+      "title": "Quand fileproviderd bloque tout votre Mac",
+      "date": "2025-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quand-fileproviderd-bloque-tout-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple a discrètement corrigé une faille de l’application Mots de passe en décembre 2024",
+      "date": "2025-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-a-discretement-corrige-une-faille-de-lapplication-mots-de-passe-en/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple propose une nouvelle mise à jour mystérieuse du chargeur MagSafe",
+      "date": "2025-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-propose-une-nouvelle-mise-a-jour-mysterieuse-du-chargeur-magsafe/",
+      "site": "ig"
+    },
+    {
+      "title": "Today : une application pour s’essayer au timeboxing en toute simplicité",
+      "date": "2025-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/today-une-application-pour-sessayer-au-timeboxing-en-toute-simplicite/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple accusée de « publicité mensongère » sur Apple Intelligence",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-accusee-de-publicite-mensongere-sur-apple-intelligence/",
+      "site": "ig"
+    },
+    {
+      "title": "Bending Spoons, le saigneur d’Evernote, s’attaque à l’excellente application de randonnée Komoot",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bending-spoons-le-saigneur-devernote-sattaque-a-lexcellente-application-de/",
+      "site": "ig"
+    },
+    {
+      "title": "Calibre synchronise les liseuses Kobo comme un iPod",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/calibre-synchronise-les-liseuses-kobo-comme-un-ipod/",
+      "site": "mg"
+    },
+    {
+      "title": "Ce que les exigences de la Commission européenne vont changer dans (le développement) d’iOS 19 et iOS 20",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ce-que-les-exigences-de-la-commission-europeenne-vont-changer-dans-le/",
+      "site": "ig"
+    },
+    {
+      "title": "Google confie la recherche de Gmail aux bons soins de l’IA",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-confie-la-recherche-de-gmail-aux-bons-soins-de-lia/",
+      "site": "mg"
+    },
+    {
+      "title": "Un utilisateur de Qobuz rapporte cinq fois plus qu’un utilisateur de Spotify",
+      "date": "2025-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-utilisateur-de-qobuz-rapporte-cinq-fois-plus-quun-utilisateur-de-spotify/",
+      "site": "ig"
+    },
+    {
+      "title": "AirFly 2 : Twelve South améliore son adapteur Bluetooth pour l’avion",
+      "date": "2025-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/airfly-2-twelve-south-ameliore-son-adapteur-bluetooth-pour-lavion/",
+      "site": "wg"
+    },
+    {
+      "title": "Bouygues Telecom abandonne le Wi-Fi 5",
+      "date": "2025-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bouygues-telecom-abandonne-le-wi-fi-5/",
+      "site": "mg"
+    },
+    {
+      "title": "Les voitures Apple Maps enrichiront les modèles d’intelligence artificielle de Photos",
+      "date": "2025-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-voitures-apple-maps-enrichiront-les-modeles-dintelligence-artificielle-de/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS 15.4 : les utilisateurs européens toujours privés de recopie de l’iPhone",
+      "date": "2025-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-15-4-les-utilisateurs-europeens-toujours-prives-de-recopie-de-liphone/",
+      "site": "mg"
+    },
+    {
+      "title": "Connect+ : Garmin fait payer des conseils par IA",
+      "date": "2025-03-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/connect-garmin-fait-payer-des-conseils-par-ia/",
+      "site": "wg"
+    },
+    {
+      "title": "Vanessa Trigub prend la direction des Apple Store",
+      "date": "2025-03-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vanessa-trigub-prend-la-direction-des-apple-store/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

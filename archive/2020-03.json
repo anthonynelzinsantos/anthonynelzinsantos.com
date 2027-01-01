@@ -2,7 +2,266 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Certifié reconditionné #1 : de l’usine au client, les métiers du reconditionnement",
+      "date": "2020-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-1-de-lusine-au-client-les-metiers-du-reconditionnement/",
+      "site": "ig"
+    },
+    {
+      "title": "Sapiens: A Brief History of Humankind",
+      "date": "2020-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/harari-sapiens/",
+      "site": "mzd"
+    },
+    {
+      "title": "Withings s’associe à la première Journée mondiale unifiée contre l’obésité",
+      "date": "2020-03-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-sassocie-a-la-premiere-journee-mondiale-unifiee-contre-lobesite/",
+      "site": "wg"
+    },
+    {
+      "title": "Certifié reconditionné #2 : comment reconditionne-t-on un iPhone ?",
+      "date": "2020-03-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-2-comment-reconditionne-t-on-un-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Certifié reconditionné #3 : les pièces « compatibles » et le problème de la confiance",
+      "date": "2020-03-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-3-les-pieces-compatibles-et-le-probleme-de-la-confiance/",
+      "site": "ig"
+    },
+    {
+      "title": "Certifié reconditionné #4 : l’effet du reconditionnement sur le marché de l’occasion",
+      "date": "2020-03-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-4-leffet-du-reconditionnement-sur-le-marche-de-loccasion/",
+      "site": "ig"
+    },
+    {
+      "title": "Certifié reconditionné #5 : Apple, amie-ennemie du reconditionnement",
+      "date": "2020-03-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-5-apple-amie-ennemie-du-reconditionnement/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’impossible (et indésirable) objectivité journalistique",
+      "date": "2020-03-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/objectivite-journalistique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Certifié reconditionné #6 : l’émergence d’un marché des téléphones Android",
+      "date": "2020-03-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-6-lemergence-dun-marche-des-telephones-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Lentement (5)",
+      "date": "2020-03-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-5/",
+      "site": "mzd"
+    },
+    {
+      "title": "Certifié reconditionné #7 : la visibilité du marché de la seconde vie",
+      "date": "2020-03-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-7-la-visibilite-du-marche-de-la-seconde-vie/",
+      "site": "ig"
+    },
+    {
+      "title": "Certifié reconditionné #8 : une exception française",
+      "date": "2020-03-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-8-une-exception-francaise/",
+      "site": "ig"
+    },
+    {
+      "title": "Certifié reconditionné #9 : une bulle du reconditionnement ?",
+      "date": "2020-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-9-une-bulle-du-reconditionnement/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment nettoyer vos AirPods",
+      "date": "2020-03-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-nettoyer-vos-airpods/",
+      "site": "wg"
+    },
+    {
+      "title": "Certifié reconditionné : la série au complet pour les abonnés au Club iGen",
+      "date": "2020-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/certifie-reconditionne-la-serie-au-complet-pour-les-abonnes-au-club-igen/",
+      "site": "ig"
+    },
+    {
+      "title": "Coronavirus : Switch, le plus grand revendeur Apple en Belgique, ferme toutes ses boutiques",
+      "date": "2020-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/coronavirus-switch-le-plus-grand-revendeur-apple-en-belgique-ferme-toutes-ses/",
+      "site": "mg"
+    },
+    {
+      "title": "Momentum True Wireless 2 : les écouteurs sans-fil de Sennheiser réduisent maintenant le bruit",
+      "date": "2020-03-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/momentum-true-wireless-2-les-ecouteurs-sans-fil-de-sennheiser-reduisent/",
+      "site": "wg"
+    },
+    {
+      "title": "Audirvana change de modèle économique… sans passer à l’abonnement",
+      "date": "2020-03-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/audirvana-change-de-modele-economique-sans-passer-a-labonnement/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment augmenter le volume des annonces des messages avec Siri",
+      "date": "2020-03-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-augmenter-le-volume-des-annonces-des-messages-avec-siri/",
+      "site": "wg"
+    },
+    {
+      "title": "Lentement (6)",
+      "date": "2020-03-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-6/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple présente sa collection printemps/été de bracelets pour Apple Watch",
+      "date": "2020-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apple-presente-sa-collection-printemps-ete-de-bracelets-pour-apple-watch/",
+      "site": "wg"
+    },
+    {
+      "title": "Apple présente un nouveau MacBook Air avec un clavier révisé et des processeurs quadricœur",
+      "date": "2020-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-presente-un-nouveau-macbook-air-avec-un-clavier-revise-et-des-processeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac Pro : la carte Afterburner disponible à l’unité",
+      "date": "2020-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-pro-la-carte-afterburner-disponible-a-lunite/",
+      "site": "mg"
+    },
+    {
+      "title": "ReMarkable : deuxième essai pour la tablette à encre électronique",
+      "date": "2020-03-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/remarkable-deuxieme-essai-pour-la-tablette-a-encre-electronique/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple au sommet du « meilleur design des temps modernes »",
+      "date": "2020-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-au-sommet-du-meilleur-design-des-temps-modernes/",
+      "site": "mg"
+    },
+    {
+      "title": "Google suspend les prochaines révisions de Chrome et Chrome OS",
+      "date": "2020-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-suspend-les-prochaines-revisions-de-chrome-et-chrome-os/",
+      "site": "mg"
+    },
+    {
+      "title": "Restez chez vous, et",
+      "date": "2020-03-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/restez-chez-vous/",
+      "site": "mzd"
+    },
+    {
+      "title": "Adobe ouvre une bêta publique des applications du Creative Cloud",
+      "date": "2020-03-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-ouvre-une-beta-publique-des-applications-du-creative-cloud/",
+      "site": "mg"
+    },
+    {
+      "title": "HMD ressuscite le Nokia 5310 XpressMusic et devient un opérateur virtuel mondial",
+      "date": "2020-03-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hmd-ressuscite-le-nokia-5310-xpressmusic-et-devient-un-operateur-virtuel-mondial/",
+      "site": "ig"
+    },
+    {
+      "title": "YouTube et Amazon réduisent à leur tour la qualité du streaming en Europe 🆕",
+      "date": "2020-03-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/youtube-et-amazon-reduisent-a-leur-tour-la-qualite-du-streaming-en-europe/",
+      "site": "ig"
+    },
+    {
+      "title": "Pourquoi le gouvernement interdit l’attestation de déplacement dérogatoire sur smartphone 🆕",
+      "date": "2020-03-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-le-gouvernement-interdit-lattestation-de-deplacement-derogatoire-sur/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’entête aux pieds",
+      "date": "2020-03-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/entete-pied/",
+      "site": "mzd"
+    },
+    {
+      "title": "Interview : « la sextech est nécessairement positive »",
+      "date": "2020-03-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/interview-la-sextech-est-necessairement-positive/",
+      "site": "wg"
+    },
+    {
+      "title": "« Digital » : pan sur les doigts (10)",
+      "date": "2020-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/digital-pan-10/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Catalina gère les écrans et téléviseurs HDR",
+      "date": "2020-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-catalina-gere-les-ecrans-et-televiseurs-hdr/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari bloque (à nouveau) tous les cookies tiers",
+      "date": "2020-03-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-bloque-a-nouveau-tous-les-cookies-tiers/",
+      "site": "mg"
+    },
+    {
+      "title": "Coronavirus : huit opérateurs européens, dont Orange, partageront des données de localisation",
+      "date": "2020-03-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/coronavirus-huit-operateurs-europeens-dont-orange-partageront-des-donnees-de/",
+      "site": "ig"
+    },
+    {
+      "title": "Appel à témoins : comment utilisez-vous votre Mac Pro ?",
+      "date": "2020-03-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/appel-a-temoins-comment-utilisez-vous-votre-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Le non-test de la non-révision du Mac mini",
+      "date": "2020-03-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-non-test-de-la-non-revision-du-mac-mini/",
+      "site": "mg"
+    },
+    {
+      "title": "Attestation de déplacement : une faillite du design des services publics",
+      "date": "2020-03-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/attestation-de-deplacement-une-faillite-du-design-des-services-publics/",
+      "site": "ig"
+    },
+    {
+      "title": "Du doux confinement des findumondistes bourgeois",
+      "date": "2020-03-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/confinement-collapsologues/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple Configurator sait restaurer le programme interne du Mac Pro",
+      "date": "2020-03-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-configurator-sait-restaurer-le-programme-interne-du-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Lentement (7)",
+      "date": "2020-03-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-7/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

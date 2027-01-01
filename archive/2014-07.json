@@ -206,7 +206,416 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "AppleCare+ remplace AppleCare pour les iPhone et iPad",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/applecare-remplace-applecare-pour-les-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Cartel Mère, où l’art rencontre la technique",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/cm/cartel-mere/",
+      "site": "cm"
+    },
+    {
+      "title": "Quelques changements sur le site de MacGeneration",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quelques-changements-sur-le-site-de-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung 850 Pro : le premier SSD à mémoire NAND 3D",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/samsung-850-pro-le-premier-ssd-a-memoire-nand-3d/",
+      "site": "mg"
+    },
+    {
+      "title": "Threshold : un Windows 9 pour séduire les utilisateurs de Windows 7",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/threshold-un-windows-9-pour-seduire-les-utilisateurs-de-windows-7/",
+      "site": "mg"
+    },
+    {
+      "title": "Tim Cook et Eddy Cue de retour à la conférence Sun Valley",
+      "date": "2014-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tim-cook-et-eddy-cue-de-retour-a-la-conference-sun-valley/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple propose un adaptateur antivol pour Mac Pro",
+      "date": "2014-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-propose-un-adaptateur-antivol-pour-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Les ventes d’iPhone 5c reprennent des couleurs",
+      "date": "2014-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-ventes-diphone-5c-reprennent-des-couleurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du LaCie Rugged Thunderbolt",
+      "date": "2014-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-lacie-rugged-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Wi-Drive : le disque Wi-Fi de Kingston en promo",
+      "date": "2014-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/wi-drive-le-disque-wi-fi-de-kingston-en-promo/",
+      "site": "ig"
+    },
+    {
+      "title": "Withings change encore son Compagnon santé",
+      "date": "2014-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/withings-change-encore-son-compagnon-sante/",
+      "site": "ig"
+    },
+    {
+      "title": "Acronis True Image : payez plus pour sauvegarder moins",
+      "date": "2014-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/acronis-true-image-payez-plus-pour-sauvegarder-moins/",
+      "site": "mg"
+    },
+    {
+      "title": "Android Wear : de premières apps qui doivent faire leurs preuves",
+      "date": "2014-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-wear-de-premieres-apps-qui-doivent-faire-leurs-preuves/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X 10.7.2 obligatoire pour clavarder avec une adresse @mac/@me",
+      "date": "2014-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-10-7-2-obligatoire-pour-clavarder-avec-une-adresse-mac-me/",
+      "site": "mg"
+    },
+    {
+      "title": "CloudKit : Apple va faire le ménage",
+      "date": "2014-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cloudkit-apple-va-faire-le-menage/",
+      "site": "mg"
+    },
+    {
+      "title": "Le verrouillage d’activation pas si verrouillé que ça",
+      "date": "2014-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-verrouillage-dactivation-pas-si-verrouille-que-ca/",
+      "site": "ig"
+    },
+    {
+      "title": "Samsung Galaxy F : beaucoup de Galaxy S5… et un peu d’iPhone 5s",
+      "date": "2014-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-galaxy-f-beaucoup-de-galaxy-s5-et-un-peu-diphone-5s/",
+      "site": "ig"
+    },
+    {
+      "title": "4G LTE : 3,7 millions de clients et une facture en baisse",
+      "date": "2014-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/4g-lte-3-7-millions-de-clients-et-une-facture-en-baisse/",
+      "site": "ig"
+    },
+    {
+      "title": "iConcept : une (petite) récompense pour les bacheliers",
+      "date": "2014-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iconcept-une-petite-recompense-pour-les-bacheliers/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Yosemite : Safari bloque moins de cookies publicitaires",
+      "date": "2014-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-safari-bloque-moins-de-cookies-publicitaires/",
+      "site": "mg"
+    },
+    {
+      "title": "Moment Smartwatch : un écran autour du poignet",
+      "date": "2014-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/moment-smartwatch-un-ecran-autour-du-poignet/",
+      "site": "ig"
+    },
+    {
+      "title": "Le prix de la mémoire vive s’envole",
+      "date": "2014-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-prix-de-la-memoire-vive-senvole/",
+      "site": "mg"
+    },
+    {
+      "title": "Musique : le streaming qui rit, le téléchargement qui pleure",
+      "date": "2014-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/musique-le-streaming-qui-rit-le-telechargement-qui-pleure/",
+      "site": "ig"
+    },
+    {
+      "title": "WiGig : du Wi-Fi à 7 Gb/s chez Qualcomm",
+      "date": "2014-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/wigig-du-wi-fi-a-7-gb-s-chez-qualcomm/",
+      "site": "ig"
+    },
+    {
+      "title": "Explorez la photo urbaine et Lightroom avec Elephorm et MacGeneration",
+      "date": "2014-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/explorez-la-photo-urbaine-et-lightroom-avec-elephorm-et-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "La fragmentation d’Android, de l’histoire ancienne ?",
+      "date": "2014-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-fragmentation-dandroid-de-lhistoire-ancienne/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Galaxy S5 ne suffit pas à redresser Samsung",
+      "date": "2014-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-galaxy-s5-ne-suffit-pas-a-redresser-samsung/",
+      "site": "ig"
+    },
+    {
+      "title": "4G LTE : l’Arcep recadre SFR",
+      "date": "2014-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/4g-lte-larcep-recadre-sfr/",
+      "site": "ig"
+    },
+    {
+      "title": "PunchClock, une pointeuse avec iBeacon et du geofencing",
+      "date": "2014-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/punchclock-une-pointeuse-avec-ibeacon-et-du-geofencing/",
+      "site": "ig"
+    },
+    {
+      "title": "Vers une classification des apps selon leur accessibilité ?",
+      "date": "2014-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vers-une-classification-des-apps-selon-leur-accessibilite/",
+      "site": "ig"
+    },
+    {
+      "title": "Le programme d’achat en volume d’Apple arrive en Belgique et en Suisse",
+      "date": "2014-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-programme-dachat-en-volume-dapple-arrive-en-belgique-et-en-suisse/",
+      "site": "mg"
+    },
+    {
+      "title": "Loi « anti-Amazon » : les livres désormais plus chers sur internet",
+      "date": "2014-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/loi-anti-amazon-les-livres-desormais-plus-chers-sur-internet/",
+      "site": "ig"
+    },
+    {
+      "title": "Mathematica 10 apprend, fait de la géométrie et dessine des cartes",
+      "date": "2014-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mathematica-10-apprend-fait-de-la-geometrie-et-dessine-des-cartes/",
+      "site": "mg"
+    },
+    {
+      "title": "Capo décortique les morceaux sur iOS",
+      "date": "2014-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/capo-decortique-les-morceaux-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Inbox veut (aussi) réinventer (encore) l’e-mail",
+      "date": "2014-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/inbox-veut-aussi-reinventer-encore-le-mail/",
+      "site": "mg"
+    },
+    {
+      "title": "L’Arcep tacle SFR et Free Mobile",
+      "date": "2014-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/larcep-tacle-sfr-et-free-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "Les astuces Wi-Fi d’un ancien ingénieur d’Apple",
+      "date": "2014-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-astuces-wi-fi-dun-ancien-ingenieur-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft : les services d’abord, le mobile d’abord, et puis tout le reste en prime",
+      "date": "2014-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-les-services-dabord-le-mobile-dabord-et-puis-tout-le-reste-en-prime/",
+      "site": "mg"
+    },
+    {
+      "title": "C’est de la Bâle, il y a un nouvel Apple Store en Suisse !",
+      "date": "2014-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cest-de-la-bale-il-y-a-un-nouvel-apple-store-en-suisse/",
+      "site": "mg"
+    },
+    {
+      "title": "Les jeunes préfèrent le smartphone, les moins jeunes préfèrent la tablette",
+      "date": "2014-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-jeunes-preferent-le-smartphone-les-moins-jeunes-preferent-la-tablette/",
+      "site": "ig"
+    },
+    {
+      "title": "Un nouveau Raspberry Model B+ pour plus de bidouilles",
+      "date": "2014-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-nouveau-raspberry-model-b-pour-plus-de-bidouilles/",
+      "site": "mg"
+    },
+    {
+      "title": "Pas de jaquettes sur iOS ? Elles sont peut-être trop lourdes",
+      "date": "2014-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pas-de-jaquettes-sur-ios-elles-sont-peut-etre-trop-lourdes/",
+      "site": "ig"
+    },
+    {
+      "title": "L’accord Apple-IBM n’augmentera pas les ventes… mais est-ce seulement son objectif ?",
+      "date": "2014-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/laccord-apple-ibm-naugmentera-pas-les-ventes-mais-est-ce-seulement-son-objectif/",
+      "site": "ig"
+    },
+    {
+      "title": "Reconnaissance vocale sur Mac : test de Dragon Dictate 4",
+      "date": "2014-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/reconnaissance-vocale-sur-mac-test-de-dragon-dictate-4/",
+      "site": "mg"
+    },
+    {
+      "title": "DEVONtechnologies met à jour ses assistants de recherche web",
+      "date": "2014-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/devontechnologies-met-a-jour-ses-assistants-de-recherche-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Explorez la photo urbaine et Lightroom (2) : photographiez de tous temps",
+      "date": "2014-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/explorez-la-photo-urbaine-et-lightroom-2-photographiez-de-tous-temps/",
+      "site": "mg"
+    },
+    {
+      "title": "Typed : (bientôt) un nouvel éditeur Markdown chez Realmac",
+      "date": "2014-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/typed-bientot-un-nouvel-editeur-markdown-chez-realmac/",
+      "site": "mg"
+    },
+    {
+      "title": "Blue colle une prise Lightning à son micro Mikey Digital",
+      "date": "2014-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/blue-colle-une-prise-lightning-a-son-micro-mikey-digital/",
+      "site": "ig"
+    },
+    {
+      "title": "Enceinte Bluetooth : test de l'UE Boom",
+      "date": "2014-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/enceinte-bluetooth-test-de-lue-boom/",
+      "site": "ig"
+    },
+    {
+      "title": "Kindle Unlimited : payez 9,99 $ par mois, lisez autant que vous voulez",
+      "date": "2014-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kindle-unlimited-payez-9-99-par-mois-lisez-autant-que-vous-voulez/",
+      "site": "ig"
+    },
+    {
+      "title": "Rumeur : pas de MacBook Air Retina avant début 2015",
+      "date": "2014-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rumeur-pas-de-macbook-air-retina-avant-debut-2015/",
+      "site": "mg"
+    },
+    {
+      "title": "Si l’écran de votre MacBook Air reste noir à la sortie de veille",
+      "date": "2014-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/si-lecran-de-votre-macbook-air-reste-noir-a-la-sortie-de-veille/",
+      "site": "mg"
+    },
+    {
+      "title": "Un easter-egg de plus dans l'app iOS de Google",
+      "date": "2014-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-easter-egg-de-plus-dans-lapp-ios-de-google/",
+      "site": "mg"
+    },
+    {
+      "title": "Chrome OS va lui aussi adopter le « material design »",
+      "date": "2014-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/chrome-os-va-lui-aussi-adopter-le-material-design/",
+      "site": "mg"
+    },
+    {
+      "title": "Explorez la photo urbaine et Lightroom (3) : le droit des biens",
+      "date": "2014-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/explorez-la-photo-urbaine-et-lightroom-3-le-droit-des-biens/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple a reversé 20 milliards de dollars aux développeurs",
+      "date": "2014-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-a-reverse-20-milliards-de-dollars-aux-developpeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Keynote de la WWDC : 20 millions de spectateurs",
+      "date": "2014-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/keynote-de-la-wwdc-20-millions-de-spectateurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats T3 2014 : le Mac à la fête, l'iPhone comme prévu, l'iPad en berne",
+      "date": "2014-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-t3-2014-le-mac-a-la-fete-liphone-comme-prevu-lipad-en-berne/",
+      "site": "mg"
+    },
+    {
+      "title": "Bêta publique d'OS X Yosemite : ce qu'il faut savoir avant de se lancer",
+      "date": "2014-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/beta-publique-dos-x-yosemite-ce-quil-faut-savoir-avant-de-se-lancer/",
+      "site": "mg"
+    },
+    {
+      "title": "Concours : 15 exemplaires de Trucs et astuces pour OS X à gagner",
+      "date": "2014-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/concours-15-exemplaires-de-trucs-et-astuces-pour-os-x-a-gagner/",
+      "site": "mg"
+    },
+    {
+      "title": "L’iPad attend des jours meilleurs",
+      "date": "2014-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-attend-des-jours-meilleurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Le succès tardif de l’iPhone 5c se confirme",
+      "date": "2014-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-succes-tardif-de-liphone-5c-se-confirme/",
+      "site": "ig"
+    },
+    {
+      "title": "Rétro MacG : la Mac OS X Public Beta",
+      "date": "2014-07-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/retro-macg-la-mac-os-x-public-beta/",
+      "site": "mg"
+    },
+    {
+      "title": "Explorez la photo urbaine et Lightroom (4) : les outils de développement de Lightroom",
+      "date": "2014-07-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/explorez-la-photo-urbaine-et-lightroom-4-les-outils-de-developpement-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Une porte-fenêtre ouverte sur un placard à balais",
+      "date": "2014-07-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/porte-fenetre/",
+      "site": "mzd"
+    },
+    {
+      "title": "Bibliographie : Papers s’ouvre (à nouveau) sur le web",
+      "date": "2014-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bibliographie-papers-souvre-a-nouveau-sur-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Interview : l'accord Apple/IBM, « une très bonne nouvelle »",
+      "date": "2014-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/interview-laccord-apple-ibm-une-tres-bonne-nouvelle/",
+      "site": "ig"
+    },
+    {
+      "title": "Pas encore invité à la bêta d’OS X Yosemite ? Patientez encore un peu !",
+      "date": "2014-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-encore-invite-a-la-beta-dos-x-yosemite-patientez-encore-un-peu/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

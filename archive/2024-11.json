@@ -779,7 +779,164 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "MacGeneration a 25 ans et 185 000 articles",
+      "date": "2024-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-a-25-ans-et-185-000-articles/",
+      "site": "mg"
+    },
+    {
+      "title": "Mais qu’est-ce qu’Apple va donc faire de Pixelmator ?",
+      "date": "2024-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mais-quest-ce-quapple-va-donc-faire-de-pixelmator/",
+      "site": "mg"
+    },
+    {
+      "title": "MacGeneration a 25 ans et des journalistes toujours fringants",
+      "date": "2024-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-a-25-ans-et-des-journalistes-toujours-fringants/",
+      "site": "mg"
+    },
+    {
+      "title": "Plus de 1 200 soutiens pour notre campagne de sociofinancement, et si on allait jusqu’à 100 000 € ?",
+      "date": "2024-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/plus-de-1-200-soutiens-pour-notre-campagne-de-sociofinancement-et-si-on-allait/",
+      "site": "mg"
+    },
+    {
+      "title": "Horizon : Marantz présente son HomePod à 3 800 €",
+      "date": "2024-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/horizon-marantz-presente-son-homepod-a-3-800/",
+      "site": "ig"
+    },
+    {
+      "title": "MacGeneration a 25 ans et 3,5 millions de commentaires",
+      "date": "2024-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macgeneration-a-25-ans-et-3-5-millions-de-commentaires/",
+      "site": "mg"
+    },
+    {
+      "title": "OWC présente un petit hub Thunderbolt 5",
+      "date": "2024-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/owc-presente-un-petit-hub-thunderbolt-5/",
+      "site": "mg"
+    },
+    {
+      "title": "VMware Fusion et Workstation deviennent complètement gratuits",
+      "date": "2024-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vmware-fusion-et-workstation-deviennent-completement-gratuits/",
+      "site": "mg"
+    },
+    {
+      "title": "Lexar présente une station de (dé)stockage modulaire très professionnelle",
+      "date": "2024-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lexar-presente-une-station-de-de-stockage-modulaire-tres-professionnelle/",
+      "site": "mg"
+    },
+    {
+      "title": "Spotify : un jailbreak ressuscite le Car Thing",
+      "date": "2024-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/spotify-un-jailbreak-ressuscite-le-car-thing/",
+      "site": "ig"
+    },
+    {
+      "title": "Thule achète les coques et les supports de Quad Lock",
+      "date": "2024-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/thule-achete-les-coques-et-les-supports-de-quad-lock/",
+      "site": "ig"
+    },
+    {
+      "title": "Un SSD de 60 To, ça vous dit ?",
+      "date": "2024-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ssd-de-60-to-ca-vous-dit/",
+      "site": "mg"
+    },
+    {
+      "title": "Framework joue à RISC-V avec ses cartes",
+      "date": "2024-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/framework-joue-a-risc-v-avec-ses-cartes/",
+      "site": "mg"
+    },
+    {
+      "title": "La tasse et la gourde des 25 ans de MacGeneration en images",
+      "date": "2024-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-tasse-et-la-gourde-des-25-ans-de-macgeneration-en-images/",
+      "site": "mg"
+    },
+    {
+      "title": "Oura : caser les composants d’une montre dans une bague, « c’est dur », même pour Apple",
+      "date": "2024-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/oura-caser-les-composants-dune-montre-dans-une-bague-cest-dur-meme-pour-apple/",
+      "site": "wg"
+    },
+    {
+      "title": "Le pare-feu de macOS Sequoia pose décidément des problèmes",
+      "date": "2024-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-pare-feu-de-macos-sequoia-pose-decidement-des-problemes/",
+      "site": "mg"
+    },
+    {
+      "title": "Les écrans des MacBook Pro M4 adoptent des quantum dots sans cadmium",
+      "date": "2024-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-ecrans-des-macbook-pro-m4-adoptent-des-quantum-dots-sans-cadmium/",
+      "site": "mg"
+    },
+    {
+      "title": "Sasquatch et l’orque Willy parmi les émojis de l’année 2026",
+      "date": "2024-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sasquatch-et-lorque-willy-parmi-les-emojis-de-lannee-2026/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la Wiz Portrait, une lampe contorsionniste et connectée avec Matter",
+      "date": "2024-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-wiz-portrait-une-lampe-contorsionniste-et-connectee-avec-matter/",
+      "site": "ig"
+    },
+    {
+      "title": "Découvrez les bureaux sur lesquels nous fabriquons MacGeneration",
+      "date": "2024-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/decouvrez-les-bureaux-sur-lesquels-nous-fabriquons-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "Magazine des 25 ans de MacGeneration : choisissez votre article supplémentaire !",
+      "date": "2024-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/magazine-des-25-ans-de-macgeneration-choisissez-votre-article-supplementaire/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du système mesh Wi-Fi 7 Netgear Orbi 970 : une poignée de mégabits, pour quelques centaines d’euros de plus",
+      "date": "2024-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-systeme-mesh-wi-fi-7-netgear-orbi-970-une-poignee-de-megabits-pour/",
+      "site": "mg"
+    },
+    {
+      "title": "La maison au soleil : nos articles pour tout savoir sur les kits solaires",
+      "date": "2024-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-maison-au-soleil-nos-articles-pour-tout-savoir-sur-les-kits-solaires/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Dyson OnTrac : il n’a pas l’air, mais il a la chanson",
+      "date": "2024-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-dyson-ontrac-il-na-pas-lair-mais-il-a-la-chanson/",
+      "site": "wg"
+    },
+    {
+      "title": "Test du Kindle Colorsoft Signature Edition : lire jaune",
+      "date": "2024-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-kindle-colorsoft-signature-edition-lire-jaune/",
+      "site": "ig"
+    },
+    {
+      "title": "Save : 25 € de bonus pour faire réparer son smartphone, « ce n’est pas rien »",
+      "date": "2024-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/save-25-de-bonus-pour-faire-reparer-son-smartphone-ce-nest-pas-rien/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -5,7 +5,7 @@ monthName: "mars"
 year: 2023
 date: "2023-03-01T12:00:00.000Z"
 month: "2023-03"
-tally: {"albums":73,"films":1,"séries":1,"contributions":29}
+tally: {"albums":73,"films":1,"séries":1,"contributions":29,"articles":8}
 aliases: ["/maintenant/mars-2023/"]
 ---
 
@@ -15,4 +15,5 @@ aliases: ["/maintenant/mars-2023/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Everything Everywhere All at Once_ de Daniel Scheinert et Daniel Kwan
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Shrinking_
 - j’ai fait vingt-neuf contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié huit articles sur [_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/), _MacGeneration_ et _iGeneration_
 <!-- archive:fin -->

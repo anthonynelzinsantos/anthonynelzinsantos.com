@@ -116,7 +116,28 @@
     }
   ],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "The shape of RSS",
+      "date": "2026-02-01",
+      "source": "https://z1nz0l1n.com/26w05/"
+    },
+    {
+      "title": "Learning a language with the machine",
+      "date": "2026-02-08",
+      "source": "https://z1nz0l1n.com/25w06/"
+    },
+    {
+      "title": "Intersecting interests",
+      "date": "2026-02-15",
+      "source": "https://z1nz0l1n.com/26w07/"
+    },
+    {
+      "title": "Safe travels",
+      "date": "2026-02-22",
+      "source": "https://z1nz0l1n.com/26w08/"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

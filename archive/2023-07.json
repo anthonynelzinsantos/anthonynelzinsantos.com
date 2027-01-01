@@ -194,7 +194,92 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple Silicon : l’heure du bilan",
+      "date": "2023-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-lheure-du-bilan/",
+      "site": "mg"
+    },
+    {
+      "title": "Pour tout savoir sur iOS 17 et macOS Sonoma, abonnez-vous au Club iGen !",
+      "date": "2023-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pour-tout-savoir-sur-ios-17-et-macos-sonoma-abonnez-vous-au-club-igen/",
+      "site": "mg"
+    },
+    {
+      "title": "Jony Ive relooke une platine vinyle de Linn… et double son prix",
+      "date": "2023-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/jony-ive-relooke-une-platine-vinyle-de-linn-et-double-son-prix/",
+      "site": "mg"
+    },
+    {
+      "title": "Les MacBook Air et MacBook Pro à écran OLED repoussés à 2027 ?",
+      "date": "2023-07-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-macbook-air-et-macbook-pro-a-ecran-oled-repousses-a-2027/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple perd la marque « Apple Music »",
+      "date": "2023-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-perd-la-marque-apple-music/",
+      "site": "ig"
+    },
+    {
+      "title": "Fairphone : « nous devrions avoir des téléphones à la fois durables et réparables »",
+      "date": "2023-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fairphone-nous-devrions-avoir-des-telephones-a-la-fois-durables-et-reparables/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la Commande intelligente de climatiseur de Netatmo",
+      "date": "2023-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-commande-intelligente-de-climatiseur-de-netatmo/",
+      "site": "ig"
+    },
+    {
+      "title": "C’est quoi, les passkeys ?",
+      "date": "2023-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cest-quoi-les-passkeys/",
+      "site": "mg"
+    },
+    {
+      "title": "Aptos : Microsoft remplace la police Calibri",
+      "date": "2023-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/aptos-microsoft-remplace-la-police-calibri/",
+      "site": "mg"
+    },
+    {
+      "title": "Une puce sur l’épaule",
+      "date": "2023-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/miller-chip/",
+      "site": "mzd"
+    },
+    {
+      "title": "Fermez la parenthèse",
+      "date": "2023-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jarvis-parenthesis/",
+      "site": "mzd"
+    },
+    {
+      "title": "Nelzin on Ayoade on Top",
+      "date": "2023-07-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ayoade-top/",
+      "site": "mzd"
+    },
+    {
+      "title": "Je veux le.top : quel est le meilleur VPN ?",
+      "date": "2023-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/je-veux-le-top-quel-est-le-meilleur-vpn/",
+      "site": "mg"
+    },
+    {
+      "title": "Les accessoires indispensables dans votre trousse de voyage high-tech",
+      "date": "2023-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-accessoires-indispensables-dans-votre-trousse-de-voyage-high-tech/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

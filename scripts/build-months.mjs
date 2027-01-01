@@ -85,13 +85,29 @@ const PROFILES = {
 	albums: "https://www.last.fm/user/z1nz0l1n",
 };
 
+// Harvested articles carry no site: they come from Z1NZ0L1N.
+const PUBLICATIONS = {
+	z1nz0l1n: "[_Z1NZ0L1N_](https://z1nz0l1n.com/)",
+	mzd: "[_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/)",
+	cm: "[_Cartel Mère_](https://4rch1v3.z1nz0l1n.com/cm/)",
+	mk: "[_Moka Moka_](https://4rch1v3.z1nz0l1n.com/mk/)",
+	mg: "_MacGeneration_",
+	ig: "_iGeneration_",
+	wg: "_WatchGeneration_",
+};
+
+function publications(items) {
+	const sites = new Set(items.map((x) => x.site ?? "z1nz0l1n"));
+	return join(Object.keys(PUBLICATIONS).filter((s) => sites.has(s)).map((s) => PUBLICATIONS[s]));
+}
+
 const PUBLISHED = [
 	{ shelf: "contributions", verb: "fait", feminine: true,
 		noun: ["contribution", "contributions"],
 		where: "[GitHub](https://github.com/anthonynelzinsantos)" },
-	{ shelf: "dispatches", verb: "publié",
-		noun: ["_dispatch_", "_dispatches_"],
-		where: "[_Z1NZ0L1N_](https://z1nz0l1n.com/)" },
+	{ shelf: "articles", verb: "publié",
+		noun: ["article", "articles"],
+		where: publications },
 	{ shelf: "architypes", verb: "publié",
 		noun: ["architype", "architypes"],
 		where: "[_Architypes_](https://archityp.es/)" },
@@ -216,7 +232,7 @@ function sentences(month, byHand) {
 		const n = count(month[p.shelf]);
 		if (!n) continue;
 		const noun = p.noun[n === 1 ? 0 : 1];
-		lines.push(`j’ai ${p.verb} ${spell(n, p.feminine)} ${noun} ${p.join ?? "sur"} ${p.where}`);
+		lines.push(`j’ai ${p.verb} ${spell(n, p.feminine)} ${noun} ${p.join ?? "sur"} ${typeof p.where === "function" ? p.where(month[p.shelf]) : p.where}`);
 	}
 
 	if (month.trips?.length && !byHand) lines.push(train(month.trips));

@@ -402,7 +402,152 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "iOS 18 animera le texte des messages",
+      "date": "2024-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-18-animera-le-texte-des-messages/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du casque Sonos Ace : tout vient à point à qui sait entendre",
+      "date": "2024-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-casque-sonos-ace-tout-vient-a-point-a-qui-sait-entendre/",
+      "site": "wg"
+    },
+    {
+      "title": "Test du routeur Netgear Nighthawk RS700S : le Wi-Fi 7, c’est (pas) pour demain",
+      "date": "2024-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-routeur-netgear-nighthawk-rs700s-le-wi-fi-7-cest-pas-pour-demain/",
+      "site": "mg"
+    },
+    {
+      "title": "Antidote reformule les phrases longues et ennuyeuses",
+      "date": "2024-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-reformule-les-phrases-longues-et-ennuyeuses/",
+      "site": "mg"
+    },
+    {
+      "title": "Throwboy : des coussins en forme d’icônes du Finder, de Musique et Mail",
+      "date": "2024-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/throwboy-des-coussins-en-forme-dicones-du-finder-de-musique-et-mail/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2024 : Apple présente une intelligence artificielle « qui vous connait »",
+      "date": "2024-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2024-apple-presente-une-intelligence-artificielle-qui-vous-connait/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec Apple Intelligence, Xcode intègre son propre Copilot",
+      "date": "2024-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avec-apple-intelligence-xcode-integre-son-propre-copilot/",
+      "site": "mg"
+    },
+    {
+      "title": "EcoFlow : un chargeur d’alternateur pour camper en toute autonomie",
+      "date": "2024-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ecoflow-un-chargeur-dalternateur-pour-camper-en-toute-autonomie/",
+      "site": "mg"
+    },
+    {
+      "title": "Private Cloud Compute : comment Apple veut faire rimer « intelligence » et « confidentialité »",
+      "date": "2024-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/private-cloud-compute-comment-apple-veut-faire-rimer-intelligence-et/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu de la nouvelle Calculette d'Apple : les bons comptes font les bonnes applis",
+      "date": "2024-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-de-la-nouvelle-calculette-dapple-les-bons-comptes-font-les-bonnes-applis/",
+      "site": "ig"
+    },
+    {
+      "title": "Aperçu de visionOS 2 : Apple voit moins flou, mais pas encore très clair",
+      "date": "2024-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apercu-de-visionos-2-apple-voit-moins-flou-mais-pas-encore-tres-clair/",
+      "site": "wg"
+    },
+    {
+      "title": "Applebot : comment Apple « pille » le web… depuis dix ans",
+      "date": "2024-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/applebot-comment-apple-pille-le-web-depuis-dix-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "Mais pourquoi les icônes colorées d’iOS 18 sont-elles si moches ?",
+      "date": "2024-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mais-pourquoi-les-icones-colorees-dios-18-sont-elles-si-moches/",
+      "site": "ig"
+    },
+    {
+      "title": "Arte, myCanal, M6+ et OQEE prêts pour le lancement du Vision Pro en France",
+      "date": "2024-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/arte-mycanal-m6-et-oqee-prets-pour-le-lancement-du-vision-pro-en-france/",
+      "site": "wg"
+    },
+    {
+      "title": "SF Symbols : une sixième version avec 6 000 icônes pour les développeurs",
+      "date": "2024-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sf-symbols-une-sixieme-version-avec-6-000-icones-pour-les-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Sous pression d’OpenAI et de Google, Apple s’arrange avec ses valeurs sociales et environnementales",
+      "date": "2024-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sous-pression-dopenai-et-de-google-apple-sarrange-avec-ses-valeurs-sociales-et/",
+      "site": "mg"
+    },
+    {
+      "title": "macOS Sequoia : les fenêtres se tiennent à carreau(x)",
+      "date": "2024-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-sequoia-les-fenetres-se-tiennent-a-carreau-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Intelligence ne sera pas disponible en Europe « cette année » à cause du DMA",
+      "date": "2024-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-intelligence-ne-sera-pas-disponible-en-europe-cette-annee-a-cause-du-dma/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec le Nighthawk RS300, Netgear veut démocratiser le Wi-Fi 7",
+      "date": "2024-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avec-le-nighthawk-rs300-netgear-veut-democratiser-le-wi-fi-7/",
+      "site": "mg"
+    },
+    {
+      "title": "1Password veut empêcher la perte des coffres-forts",
+      "date": "2024-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/1password-veut-empecher-la-perte-des-coffres-forts/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Intelligence : le DMA est-il vraiment la cause du retard dans l’Union européenne ?",
+      "date": "2024-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-intelligence-le-dma-est-il-vraiment-la-cause-du-retard-dans-lunion/",
+      "site": "mg"
+    },
+    {
+      "title": "Mini-test du support rotatif Pro avec DockKit de Belkin : et l’iPhone devient un iMac G4",
+      "date": "2024-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mini-test-du-support-rotatif-pro-avec-dockkit-de-belkin-et-liphone-devient-un/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple resserre la sécurité de macOS Sequoia et d’iOS 18 en donnant plus de contrôle à l’utilisateur",
+      "date": "2024-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-resserre-la-securite-de-macos-sequoia-et-dios-18-en-donnant-plus-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Plaqué par Canal+, OpenDNS abandonne la France",
+      "date": "2024-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/plaque-par-canal-opendns-abandonne-la-france/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

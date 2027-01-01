@@ -94,7 +94,80 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Orange Cash avec Apple Pay : une bonne idée, une mauvaise exécution",
+      "date": "2016-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-cash-avec-apple-pay-une-bonne-idee-une-mauvaise-execution/",
+      "site": "ig"
+    },
+    {
+      "title": "Trump président : ce que cela signifie pour Apple et la Silicon Valley",
+      "date": "2016-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/trump-president-ce-que-cela-signifie-pour-apple-et-la-silicon-valley/",
+      "site": "mg"
+    },
+    {
+      "title": "Orange Cash : « nous avons été victimes de notre succès »",
+      "date": "2016-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-cash-nous-avons-ete-victimes-de-notre-succes/",
+      "site": "ig"
+    },
+    {
+      "title": "Withings : vous allez adorer la Steel dorée",
+      "date": "2016-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-vous-allez-adorer-la-steel-doree/",
+      "site": "wg"
+    },
+    {
+      "title": "Test du NAS Drobo 5N",
+      "date": "2016-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-nas-drobo-5n/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple publie les composants open source de macOS Sierra",
+      "date": "2016-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-publie-les-composants-open-source-de-macos-sierra/",
+      "site": "mg"
+    },
+    {
+      "title": "iBlazr Case : 40 diodes pour éclairer vos vidéos, et une batterie 2 500 mAh",
+      "date": "2016-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iblazr-case-40-diodes-pour-eclairer-vos-videos-et-une-batterie-2-500-mah/",
+      "site": "ig"
+    },
+    {
+      "title": "Amazon Dash : un bouton pour acheter qui donne de l’urticaire",
+      "date": "2016-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/amazon-dash-un-bouton-pour-acheter-qui-donne-de-lurticaire/",
+      "site": "ig"
+    },
+    {
+      "title": "Les nouveaux MacBook Pro codent les couleurs sur 8 bits",
+      "date": "2016-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-nouveaux-macbook-pro-codent-les-couleurs-sur-8-bits/",
+      "site": "mg"
+    },
+    {
+      "title": "Samsung Electronics, sous pression, réfléchit à une scission",
+      "date": "2016-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-electronics-sous-pression-reflechit-a-une-scission/",
+      "site": "ig"
+    },
+    {
+      "title": "Samsung Electronics repousse la scission… pour le moment",
+      "date": "2016-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-electronics-repousse-la-scission-pour-le-moment/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Belkin Rockstar : pour brancher un casque sur l’iPhone 7 tout en le rechargeant",
+      "date": "2016-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-belkin-rockstar-pour-brancher-un-casque-sur-liphone-7-tout-en-le/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

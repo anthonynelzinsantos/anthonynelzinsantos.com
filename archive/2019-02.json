@@ -2,7 +2,116 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Du peuple éparpillé façon puzzle",
+      "date": "2019-02-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/peuple-puzzle/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le projet Marzipan, une chance pour le Mac… et l’iPad",
+      "date": "2019-02-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-projet-marzipan-une-chance-pour-le-mac-et-lipad/",
+      "site": "ig"
+    },
+    {
+      "title": "The Shape of Design",
+      "date": "2019-02-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/chimero-shape/",
+      "site": "mzd"
+    },
+    {
+      "title": "900 millions d’iPhone, 200 millions d’iPad, et 100 millions de Mac, la bonne santé de l’écosystème Apple",
+      "date": "2019-02-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/900-millions-diphone-200-millions-dipad-et-100-millions-de-mac-la-bonne-sante/",
+      "site": "mg"
+    },
+    {
+      "title": "Du départ d’Angela Ahrendts",
+      "date": "2019-02-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ahrendts-obrien/",
+      "site": "mzd"
+    },
+    {
+      "title": "Jamf achète ZuluDesk pour accélérer le déploiement d’appareils Apple dans le monde de l’éducation",
+      "date": "2019-02-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/jamf-achete-zuludesk-pour-accelerer-le-deploiement-dappareils-apple-dans-le/",
+      "site": "mg"
+    },
+    {
+      "title": "Sketch 53 facilite la gestion des couleurs et la réutilisation des composants",
+      "date": "2019-02-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sketch-53-facilite-la-gestion-des-couleurs-et-la-reutilisation-des-composants/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Plume Flow, un capteur personnel de pollution de l’air",
+      "date": "2019-02-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-plume-flow-un-capteur-personnel-de-pollution-de-lair/",
+      "site": "wg"
+    },
+    {
+      "title": "De « l’Airbus des batteries »",
+      "date": "2019-02-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/airbus-batteries/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’importance des journalistes face aux « fake news » dopées à l’IA",
+      "date": "2019-02-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/journalisme-ia/",
+      "site": "mzd"
+    },
+    {
+      "title": "Orange Bank laisse filer les pertes pour séduire de nouveaux clients",
+      "date": "2019-02-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-bank-laisse-filer-les-pertes-pour-seduire-de-nouveaux-clients/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment AirPlay 2 fonctionne sur une chaine Hi-Fi ? Prise en main de la Denon Ceol RCD-N10",
+      "date": "2019-02-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-airplay-2-fonctionne-sur-une-chaine-hi-fi-prise-en-main-de-la-denon/",
+      "site": "ig"
+    },
+    {
+      "title": "Mini-test du Transcend JetDrive 855, un SSD NVMe de remplacement pour les Mac de 2013 à 2015",
+      "date": "2019-02-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-transcend-jetdrive-855-un-ssd-nvme-de-remplacement-pour-les-mac-de/",
+      "site": "mg"
+    },
+    {
+      "title": "Du piège du « piratage » du vote électronique suisse",
+      "date": "2019-02-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/piege-piratage-vote/",
+      "site": "mzd"
+    },
+    {
+      "title": "Om Malik sur les stylos-plumes",
+      "date": "2019-02-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/om-malik/",
+      "site": "mzd"
+    },
+    {
+      "title": "MWC 2019 : Quick Charge coupe le cordon et USB-C Power Delivery se démocratise",
+      "date": "2019-02-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mwc-2019-quick-charge-coupe-le-cordon-et-usb-c-power-delivery-se-democratise/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Netgear Orbi Voice, une enceinte connectée qui fait routeur Wi-Fi",
+      "date": "2019-02-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-netgear-orbi-voice-une-enceinte-connectee-qui-fait-routeur-wi-fi/",
+      "site": "mg"
+    },
+    {
+      "title": "Withings intègre un programme de méditation à l’application Health Mate",
+      "date": "2019-02-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-integre-un-programme-de-meditation-a-lapplication-health-mate/",
+      "site": "wg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -1,0 +1,1517 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "[MàJ] Intego : un spyware OSX/OpinionSpy distribué avec des applications",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maj-intego-un-spyware-osx-opinionspy-distribue-avec-des-applications/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe montre sa solution de création de magazines iPad",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/adobe-montre-sa-solution-de-creation-de-magazines-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "App Store et la FSF : GPL, non merci ?",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/app-store-et-la-fsf-gpl-non-merci/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4G/HD : pas encore sorti, déjà copié !",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4g-hd-pas-encore-sorti-deja-copie/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad, le fossoyeur de Nintendo ?",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-le-fossoyeur-de-nintendo/",
+      "site": "ig"
+    },
+    {
+      "title": "La cinquième colonne d'Apple : les erreurs de Microsoft",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-cinquieme-colonne-dapple-les-erreurs-de-microsoft/",
+      "site": "mg"
+    },
+    {
+      "title": "Lala : c'est fini !",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lala-cest-fini/",
+      "site": "mg"
+    },
+    {
+      "title": "Logiciels : MacTracker, Nambu",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/logiciels-mactracker-nambu/",
+      "site": "mg"
+    },
+    {
+      "title": "Mails de Steve Jobs : Foxconn et App Store",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mails-de-steve-jobs-foxconn-et-app-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Navigateurs : IE sous les 60 %, iPad et Android en hausse",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/navigateurs-ie-sous-les-60-ipad-et-android-en-hausse/",
+      "site": "mg"
+    },
+    {
+      "title": "NVIDIA : Android, OS pour tablettes par excellence",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nvidia-android-os-pour-tablettes-par-excellence/",
+      "site": "ig"
+    },
+    {
+      "title": "Orange : 6.000 forfaits iPad 3G écoulés",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-6-000-forfaits-ipad-3g-ecoules/",
+      "site": "ig"
+    },
+    {
+      "title": "Socialite est désormais financé par la pub",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/socialite-est-desormais-finance-par-la-pub/",
+      "site": "mg"
+    },
+    {
+      "title": "Synaptics : les trackpads PC vont rattraper leur retard",
+      "date": "2010-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/synaptics-les-trackpads-pc-vont-rattraper-leur-retard/",
+      "site": "mg"
+    },
+    {
+      "title": "Android : \"la fragmentation est un mythe\"",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-la-fragmentation-est-un-mythe/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple : modèles déposés et brevets sur les trackpads multitouch",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-modeles-deposes-et-brevets-sur-les-trackpads-multitouch/",
+      "site": "mg"
+    },
+    {
+      "title": "AT&T change ses forfaits iPad et s'inspire d'Orange",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/at-t-change-ses-forfaits-ipad-et-sinspire-dorange/",
+      "site": "ig"
+    },
+    {
+      "title": "BookExpo : des éditeurs pour un format d'eBooks universel",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bookexpo-des-editeurs-pour-un-format-debooks-universel/",
+      "site": "ig"
+    },
+    {
+      "title": "Documents to Go débarque sur iPad",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/documents-to-go-debarque-sur-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "HP : un 30\" haut de gamme à DisplayPort",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/hp-un-30-haut-de-gamme-a-displayport/",
+      "site": "mg"
+    },
+    {
+      "title": "Iomega : les eGo en Mac Edition",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iomega-les-ego-en-mac-edition/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4G/HD blanc : le retour des photos",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4g-hd-blanc-le-retour-des-photos/",
+      "site": "ig"
+    },
+    {
+      "title": "Kensington : un nouveau logiciel pour gérer les trackballs",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kensington-un-nouveau-logiciel-pour-gerer-les-trackballs/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPad, star du D8",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-star-du-d8/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft : Android ne gagnera pas sur les tablettes",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-android-ne-gagnera-pas-sur-les-tablettes/",
+      "site": "ig"
+    },
+    {
+      "title": "Pas d'iPhone OS4ß5 : ça sent la GM",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pas-diphone-os4b5-ca-sent-la-gm/",
+      "site": "ig"
+    },
+    {
+      "title": "Ventes iPad : Munster en hausse, Wolf pas sûr",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ventes-ipad-munster-en-hausse-wolf-pas-sur/",
+      "site": "mg"
+    },
+    {
+      "title": "Verizon en lice pour distribuer l'iPad ?",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/verizon-en-lice-pour-distribuer-lipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Windows EC7 : la porte d'entrée de Microsoft dans le monde des tablettes ?",
+      "date": "2010-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/windows-ec7-la-porte-dentree-de-microsoft-dans-le-monde-des-tablettes/",
+      "site": "ig"
+    },
+    {
+      "title": "5 nouveaux thèmes pour iWeb",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/5-nouveaux-themes-pour-iweb/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple supprime les applications à widget pour en mettre dans l'OS 4 ?",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-supprime-les-applications-a-widget-pour-en-mettre-dans-los-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Flurry répond à la pique de Steve Jobs",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/flurry-repond-a-la-pique-de-steve-jobs/",
+      "site": "mg"
+    },
+    {
+      "title": "Kno, la tablette-manuel scolaire",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kno-la-tablette-manuel-scolaire/",
+      "site": "ig"
+    },
+    {
+      "title": "L'Objective-C dans le top 10 des langages les plus populaires",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lobjective-c-dans-le-top-10-des-langages-les-plus-populaires/",
+      "site": "mg"
+    },
+    {
+      "title": "Les apps iPhone et Android dans les résultats de recherche Google",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-apps-iphone-et-android-dans-les-resultats-de-recherche-google/",
+      "site": "ig"
+    },
+    {
+      "title": "Libé : Foxconn, l'usine aux suicidés d'Apple",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/libe-foxconn-lusine-aux-suicides-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Pas-à-pas : se débarrasser de OpinionSpy/PremierOpinion",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-a-pas-se-debarrasser-de-opinionspy-premieropinion/",
+      "site": "mg"
+    },
+    {
+      "title": "Petites mises à jour pour Path Finder et VirtualBox",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/petites-mises-a-jour-pour-path-finder-et-virtualbox/",
+      "site": "mg"
+    },
+    {
+      "title": "Skype intégré à l'iPhone OS 4 ?",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/skype-integre-a-liphone-os-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Sonic rachète DivX",
+      "date": "2010-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sonic-rachete-divx/",
+      "site": "mg"
+    },
+    {
+      "title": "5 % des Français ont lu un livre numérique",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/5-des-francais-ont-lu-un-livre-numerique/",
+      "site": "ig"
+    },
+    {
+      "title": "AdMob a son SDK iPad",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/admob-a-son-sdk-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple : 64 % du trafic de Twitter la semaine dernière",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-64-du-trafic-de-twitter-la-semaine-derniere/",
+      "site": "mg"
+    },
+    {
+      "title": "AT&T : l'iPhone 3G, c'est fini !",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/at-t-liphone-3g-cest-fini/",
+      "site": "ig"
+    },
+    {
+      "title": "AT&T : l'iPhone comme modem pour l'iPad serait possible",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/at-t-liphone-comme-modem-pour-lipad-serait-possible/",
+      "site": "ig"
+    },
+    {
+      "title": "Bill Gates : l'iPad « pas encore tout à fait » parfaite",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bill-gates-lipad-pas-encore-tout-a-fait-parfaite/",
+      "site": "ig"
+    },
+    {
+      "title": "D&AD : Apple gagne un prix pour son site Internet",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/d-ad-apple-gagne-un-prix-pour-son-site-internet/",
+      "site": "mg"
+    },
+    {
+      "title": "Dans les secrets d'iTunes Genius",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dans-les-secrets-ditunes-genius/",
+      "site": "mg"
+    },
+    {
+      "title": "E. Libre : pourquoi les applis presse sur iPad sont-elles mauvaises ?",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/e-libre-pourquoi-les-applis-presse-sur-ipad-sont-elles-mauvaises/",
+      "site": "mg"
+    },
+    {
+      "title": "HP restera dans le smartphone",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-restera-dans-le-smartphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Samsung présente sa tablette Galaxy",
+      "date": "2010-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/samsung-presente-sa-tablette-galaxy/",
+      "site": "ig"
+    },
+    {
+      "title": "Blog : l'iPad, au-delà de la chasse aux sorcières",
+      "date": "2010-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blog-lipad-au-dela-de-la-chasse-aux-sorcieres/",
+      "site": "mg"
+    },
+    {
+      "title": "Exclu : Mac OS 10.6.4 et Safari 5 pour la WWDC",
+      "date": "2010-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/exclu-mac-os-10-6-4-et-safari-5-pour-la-wwdc/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : le transfert de fichier du Mac à l'iPad et vice-versa",
+      "date": "2010-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-le-transfert-de-fichier-du-mac-a-lipad-et-vice-versa/",
+      "site": "ig"
+    },
+    {
+      "title": "PadSync : synchroniser ses fichiers avec l'iPad",
+      "date": "2010-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/padsync-synchroniser-ses-fichiers-avec-lipad/",
+      "site": "mg"
+    },
+    {
+      "title": "US : 3 fois plus d'iPhone en circulation que de smartphones Android",
+      "date": "2010-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/us-3-fois-plus-diphone-en-circulation-que-de-smartphones-android/",
+      "site": "ig"
+    },
+    {
+      "title": "[MàJ] WWDC : présentation d'un Magic Trackpad ?",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maj-wwdc-presentation-dun-magic-trackpad/",
+      "site": "mg"
+    },
+    {
+      "title": "App Store : 1 milliard de dollars aux développeurs",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/app-store-1-milliard-de-dollars-aux-developpeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple présente l'iPhone 4, iMovie pour iPhone et iOS 4",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-presente-liphone-4-imovie-pour-iphone-et-ios-4/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple présente l'iPhone 4, iMovie pour iPhone et iOS 4",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-presente-liphone-4-imovie-pour-iphone-et-ios-4/",
+      "site": "ig"
+    },
+    {
+      "title": "FaceTime : quelques explications",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/facetime-quelques-explications/",
+      "site": "mg"
+    },
+    {
+      "title": "Finale 2011 : nouveaux outils et meilleurs instruments virtuels",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/finale-2011-nouveaux-outils-et-meilleurs-instruments-virtuels/",
+      "site": "mg"
+    },
+    {
+      "title": "HP : des imprimantes pour l'« ère iPhone »",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-des-imprimantes-pour-l-ere-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "iBooks : annotations, marque-pages et support du PDF",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ibooks-annotations-marque-pages-et-support-du-pdf/",
+      "site": "ig"
+    },
+    {
+      "title": "One more thing… : FaceTime, les appels vidéo sur iPhone 4",
+      "date": "2010-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/one-more-thing-facetime-les-appels-video-sur-iphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple licencie la marque iOS et achète la marque FaceTime",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-licencie-la-marque-ios-et-achete-la-marque-facetime/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : 199 € le 16 Go, 299 € le 32 Go ?",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-199-le-16-go-299-le-32-go/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : pentabande et 802.11n",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-pentabande-et-802-11n/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad et les tablettes : plus fort que les netbooks ?",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-et-les-tablettes-plus-fort-que-les-netbooks/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPhone 4, un appareil photo de poche ?",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-4-un-appareil-photo-de-poche/",
+      "site": "ig"
+    },
+    {
+      "title": "Le New York Times fait retirer Pulse de l'App Store",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-new-york-times-fait-retirer-pulse-de-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Office Mac 2004 & 2008 Mac mis à jour",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/office-mac-2004-2008-mac-mis-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari 5, les RSS et le Lecteur",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-5-les-rss-et-le-lecteur/",
+      "site": "mg"
+    },
+    {
+      "title": "Skype pourrait utiliser FaceTime",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/skype-pourrait-utiliser-facetime/",
+      "site": "mg"
+    },
+    {
+      "title": "Western Digital : des My Book en alu",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/western-digital-des-my-book-en-alu/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC : le keynote en vidéo, et en moins de 5 minutes",
+      "date": "2010-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-le-keynote-en-video-et-en-moins-de-5-minutes/",
+      "site": "mg"
+    },
+    {
+      "title": "Accord de licence iOS : AdMob déchante",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/accord-de-licence-ios-admob-dechante/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Store Shanghai : un cylindre de verre ?",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-shanghai-un-cylindre-de-verre/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : gérez plus vite vos applications dans iTunes",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-gerez-plus-vite-vos-applications-dans-itunes/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : personnaliser l'apparence du Lecteur Safari",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/astuce-personnaliser-lapparence-du-lecteur-safari/",
+      "site": "mg"
+    },
+    {
+      "title": "Extensions Safari : plein écran dans YouTube, Gmail Checker, Reload Button",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/extensions-safari-plein-ecran-dans-youtube-gmail-checker-reload-button/",
+      "site": "mg"
+    },
+    {
+      "title": "Internet Explorer 9, plus rapide que Safari 5 ?",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/internet-explorer-9-plus-rapide-que-safari-5/",
+      "site": "mg"
+    },
+    {
+      "title": "Iomega : les tarifs des eGo Mac Edition",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iomega-les-tarifs-des-ego-mac-edition/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : superbe écran, typographie à revoir ?",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-superbe-ecran-typographie-a-revoir/",
+      "site": "ig"
+    },
+    {
+      "title": "Logiciels : CyberDuck, Flickery, Bodega",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/logiciels-cyberduck-flickery-bodega/",
+      "site": "mg"
+    },
+    {
+      "title": "Readability aux sources du Lecteur Safari",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/readability-aux-sources-du-lecteur-safari/",
+      "site": "mg"
+    },
+    {
+      "title": "Retina Display : Apple exagère ?",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retina-display-apple-exagere/",
+      "site": "ig"
+    },
+    {
+      "title": "Safari 5 bouche 48 failles de sécurité",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-5-bouche-48-failles-de-securite/",
+      "site": "mg"
+    },
+    {
+      "title": "SNES HD : la Super NES sur l'iPad, la manette sur l'iPhone",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/snes-hd-la-super-nes-sur-lipad-la-manette-sur-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Tweetie 2 sur Mac bientôt, sur iPad aussi",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tweetie-2-sur-mac-bientot-sur-ipad-aussi/",
+      "site": "mg"
+    },
+    {
+      "title": "Un bout de l'iPad dans le Samsung Wave ?",
+      "date": "2010-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-bout-de-lipad-dans-le-samsung-wave/",
+      "site": "ig"
+    },
+    {
+      "title": "[MàJ] Seagate GoFlex : des disques durs à interface interchangeable",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maj-seagate-goflex-des-disques-durs-a-interface-interchangeable/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe Flash 10.1 : la version finale est là [maj]",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-flash-10-1-la-version-finale-est-la-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Faille chez AT&T : 114.000 utilisateurs d'iPad exposés",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/faille-chez-at-t-114-000-utilisateurs-dipad-exposes/",
+      "site": "ig"
+    },
+    {
+      "title": "iPad : 0,3 % des visites sur le Web français",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-0-3-des-visites-sur-le-web-francais/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes Connect : une application pour les développeurs",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-connect-une-application-pour-les-developpeurs/",
+      "site": "ig"
+    },
+    {
+      "title": "La mort du Mac ? Ce n'est pas pour tout de suite…",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-mort-du-mac-ce-nest-pas-pour-tout-de-suite/",
+      "site": "mg"
+    },
+    {
+      "title": "Le C7, nouvel étage de la maison Nokia ?",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-c7-nouvel-etage-de-la-maison-nokia/",
+      "site": "ig"
+    },
+    {
+      "title": "Le verre de l'iPhone 4 cassera toujours",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-verre-de-liphone-4-cassera-toujours/",
+      "site": "ig"
+    },
+    {
+      "title": "Rachat d'ARM par Apple : nouvelles rumeurs",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/rachat-darm-par-apple-nouvelles-rumeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "S. Jobs : le Mac n'est pas mort, on en reparle bientôt",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/s-jobs-le-mac-nest-pas-mort-on-en-reparle-bientot/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari 5 : quelques extensions, et l'annulation de la fermeture d'onglets",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-5-quelques-extensions-et-lannulation-de-la-fermeture-donglets/",
+      "site": "mg"
+    },
+    {
+      "title": "Windows 7 et Mac OS X affectés par des failles très sérieuses ?",
+      "date": "2010-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/windows-7-et-mac-os-x-affectes-par-des-failles-tres-serieuses/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple : 3 millions d'iPhone 4 par mois",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-3-millions-diphone-4-par-mois/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple : une vidéo pour inspirer les développeurs iOS",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-une-video-pour-inspirer-les-developpeurs-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Chrome OS fera tourner les applications Windows dans le navigateur",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/chrome-os-fera-tourner-les-applications-windows-dans-le-navigateur/",
+      "site": "mg"
+    },
+    {
+      "title": "Extension Safari : NoMoreiTunes améliore Aperçu d'iTunes",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/extension-safari-nomoreitunes-ameliore-apercu-ditunes/",
+      "site": "mg"
+    },
+    {
+      "title": "Forfaits iPhone 4 : O2 abandonne la data illimitée",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/forfaits-iphone-4-o2-abandonne-la-data-illimitee/",
+      "site": "ig"
+    },
+    {
+      "title": "iMovie, sur iPhone 4 seulement",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/imovie-sur-iphone-4-seulement/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Time réinvente son application iPad",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-time-reinvente-son-application-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "MacBook Pro : des problèmes avec la sortie de veille",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-des-problemes-avec-la-sortie-de-veille/",
+      "site": "mg"
+    },
+    {
+      "title": "Motorola veut un smartphone Android à 2GHz",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-veut-un-smartphone-android-a-2ghz/",
+      "site": "ig"
+    },
+    {
+      "title": "Mozilla : Apple et Google font leur pub sur le dos du HTML5",
+      "date": "2010-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mozilla-apple-et-google-font-leur-pub-sur-le-dos-du-html5/",
+      "site": "mg"
+    },
+    {
+      "title": "Clause 3.3.9 : les régies pub indépendantes enchantées",
+      "date": "2010-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/clause-3-3-9-les-regies-pub-independantes-enchantees/",
+      "site": "mg"
+    },
+    {
+      "title": "HP : un Linux de plus, des cadres en moins",
+      "date": "2010-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-un-linux-de-plus-des-cadres-en-moins/",
+      "site": "ig"
+    },
+    {
+      "title": "iPad : le Flash au bout des doigts",
+      "date": "2010-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-le-flash-au-bout-des-doigts/",
+      "site": "ig"
+    },
+    {
+      "title": "Pas-à-pas : installer Mac OS X à distance",
+      "date": "2010-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-a-pas-installer-mac-os-x-a-distance/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : tous les changements de A à Z",
+      "date": "2010-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-tous-les-changements-de-a-a-z/",
+      "site": "ig"
+    },
+    {
+      "title": "Game Center : c'est ouvert !",
+      "date": "2010-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/game-center-cest-ouvert/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad est un téléphone",
+      "date": "2010-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-est-un-telephone/",
+      "site": "ig"
+    },
+    {
+      "title": "Motorola : le nouveau Droid pour le 23 juin",
+      "date": "2010-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-le-nouveau-droid-pour-le-23-juin/",
+      "site": "ig"
+    },
+    {
+      "title": "Retina Display : bientôt sur iPad ?",
+      "date": "2010-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retina-display-bientot-sur-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Un iPad volé, un iPad remplacé, et un courriel de Steve Jobs",
+      "date": "2010-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ipad-vole-un-ipad-remplace-et-un-courriel-de-steve-jobs/",
+      "site": "mg"
+    },
+    {
+      "title": "Blog : pourquoi j'ai rendu mon iPad",
+      "date": "2010-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blog-pourquoi-jai-rendu-mon-ipad/",
+      "site": "mg"
+    },
+    {
+      "title": "Echofon pour iPad est disponible",
+      "date": "2010-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/echofon-pour-ipad-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : 2 millions d'unités vendues dès le premier week-end ?",
+      "date": "2010-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-2-millions-dunites-vendues-des-le-premier-week-end/",
+      "site": "ig"
+    },
+    {
+      "title": "Le prix des accessoires Apple augmente",
+      "date": "2010-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-prix-des-accessoires-apple-augmente/",
+      "site": "mg"
+    },
+    {
+      "title": "Nouveau Mac mini : trop cher ?",
+      "date": "2010-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouveau-mac-mini-trop-cher/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple : nouvelle affaire de violation de brevets",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-nouvelle-affaire-de-violation-de-brevets/",
+      "site": "mg"
+    },
+    {
+      "title": "Et si la Magic Mouse avait des accus rechargeables ?",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/et-si-la-magic-mouse-avait-des-accus-rechargeables/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : 512 Mo de RAM",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-512-mo-de-ram/",
+      "site": "ig"
+    },
+    {
+      "title": "L'énième retour de la rumeur iPhone CDMA",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lenieme-retour-de-la-rumeur-iphone-cdma/",
+      "site": "ig"
+    },
+    {
+      "title": "L'Express.fr sur iPad",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lexpress-fr-sur-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "La reconnaissance facile pour la police, sur l'iPhone aussi",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-reconnaissance-facile-pour-la-police-sur-liphone-aussi/",
+      "site": "ig"
+    },
+    {
+      "title": "Les problèmes de Mac OS X 10.6.4",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-problemes-de-mac-os-x-10-6-4/",
+      "site": "mg"
+    },
+    {
+      "title": "Les sessions de la WWDC 2010 en vidéo",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-sessions-de-la-wwdc-2010-en-video/",
+      "site": "mg"
+    },
+    {
+      "title": "Un ampli guitare dans votre iPhone",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ampli-guitare-dans-votre-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Un clone du Dell Streak sous Android pour 88 $",
+      "date": "2010-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-clone-du-dell-streak-sous-android-pour-88/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple, la plus grande startup du monde",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-la-plus-grande-startup-du-monde/",
+      "site": "mg"
+    },
+    {
+      "title": "iBooks 1.1 : support des livrets PDF",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ibooks-1-1-support-des-livrets-pdf/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone : quand le haut de gamme devient bas de gamme",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-quand-le-haut-de-gamme-devient-bas-de-gamme/",
+      "site": "ig"
+    },
+    {
+      "title": "L'action Apple va se prendre une claque ?",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/laction-apple-va-se-prendre-une-claque/",
+      "site": "mg"
+    },
+    {
+      "title": "Les tablettes font vraiment mal aux netbooks",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-tablettes-font-vraiment-mal-aux-netbooks/",
+      "site": "ig"
+    },
+    {
+      "title": "Orange : précommandes de l'iPhone 4 mardi 22",
+      "date": "2010-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-precommandes-de-liphone-4-mardi-22/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS, Mac OS : des interfaces incohérentes",
+      "date": "2010-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-mac-os-des-interfaces-incoherentes/",
+      "site": "mg"
+    },
+    {
+      "title": "L'écran Retina Display cause de retard pour l'iPhone 4 ?",
+      "date": "2010-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lecran-retina-display-cause-de-retard-pour-liphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "La Fnac a son application iPhone",
+      "date": "2010-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-fnac-a-son-application-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Logitech Revue : la set-top-box avec Google TV cet automne",
+      "date": "2010-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/logitech-revue-la-set-top-box-avec-google-tv-cet-automne/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft aurait vendu 500 Kin seulement",
+      "date": "2010-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-aurait-vendu-500-kin-seulement/",
+      "site": "ig"
+    },
+    {
+      "title": "eBouquin : les concurrents de l'iPad",
+      "date": "2010-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ebouquin-les-concurrents-de-lipad/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS concentre 56 % des développeurs mobile",
+      "date": "2010-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-concentre-56-des-developpeurs-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPhone 4 a un DAS supérieur à celui de l'iPhone 3GS",
+      "date": "2010-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-4-a-un-das-superieur-a-celui-de-liphone-3gs/",
+      "site": "ig"
+    },
+    {
+      "title": "AbleNote : le bloc-notes pour iPad",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ablenote-le-bloc-notes-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : revenir en haut d'une application",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-revenir-en-haut-dune-application/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce iPad : passer rapidement d'un écran à l'autre",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-ipad-passer-rapidement-dun-ecran-a-lautre/",
+      "site": "ig"
+    },
+    {
+      "title": "Bouygues : l'iPhone 4 à 199 € pour les clients fidèles",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bouygues-liphone-4-a-199-pour-les-clients-fideles/",
+      "site": "ig"
+    },
+    {
+      "title": "Brevet : emojis et raccourcis gestuels",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/brevet-emojis-et-raccourcis-gestuels/",
+      "site": "ig"
+    },
+    {
+      "title": "FaceTime ne consommera pas de crédit téléphonique",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facetime-ne-consommera-pas-de-credit-telephonique/",
+      "site": "ig"
+    },
+    {
+      "title": "Faites JooJoo avec Mac OS X sur une tablette",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/faites-joojoo-avec-mac-os-x-sur-une-tablette/",
+      "site": "mg"
+    },
+    {
+      "title": "GoodreaderUSB : transférez vos fichiers du Mac à l'iPad",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/goodreaderusb-transferez-vos-fichiers-du-mac-a-lipad/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 4 : certains l'ont déjà… vous aussi bientôt",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-4-certains-lont-deja-vous-aussi-bientot/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes 9.2 et la synchronisation automatique des nouvelles applications",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-9-2-et-la-synchronisation-automatique-des-nouvelles-applications/",
+      "site": "ig"
+    },
+    {
+      "title": "Le MacBook Touch est chez Toshiba",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-macbook-touch-est-chez-toshiba/",
+      "site": "mg"
+    },
+    {
+      "title": "Les écrans multitouch, meilleurs amis des troubles musculo-squelettiques ?",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-ecrans-multitouch-meilleurs-amis-des-troubles-musculo-squelettiques/",
+      "site": "ig"
+    },
+    {
+      "title": "Les premières applications iAd sont là",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-premieres-applications-iad-sont-la/",
+      "site": "ig"
+    },
+    {
+      "title": "MacWay : un disque dur multimédia de poche en HFS+",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macway-un-disque-dur-multimedia-de-poche-en-hfs/",
+      "site": "mg"
+    },
+    {
+      "title": "Palm : de nouveaux produits dans les tuyaux, peut-être sans Flash",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/palm-de-nouveaux-produits-dans-les-tuyaux-peut-etre-sans-flash/",
+      "site": "ig"
+    },
+    {
+      "title": "Quark : l'iPad comme plan anti-Adobe",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quark-lipad-comme-plan-anti-adobe/",
+      "site": "mg"
+    },
+    {
+      "title": "Un incendie dans l'Apple Store du Louvre",
+      "date": "2010-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-incendie-dans-lapple-store-du-louvre/",
+      "site": "mg"
+    },
+    {
+      "title": "Glims s'adapte à Safari 5",
+      "date": "2010-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/glims-sadapte-a-safari-5/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari Reader dans Firefox et Chrome",
+      "date": "2010-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-reader-dans-firefox-et-chrome/",
+      "site": "mg"
+    },
+    {
+      "title": "SFR met à jour ses réglages opérateurs",
+      "date": "2010-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sfr-met-a-jour-ses-reglages-operateurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Appareil photo de l'iPhone 4 : premières impressions",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/appareil-photo-de-liphone-4-premieres-impressions/",
+      "site": "ig"
+    },
+    {
+      "title": "Internet Explorer 9 : troisième preview",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/internet-explorer-9-troisieme-preview/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : des problèmes de flash ?",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-des-problemes-de-flash/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : disponibilité, activation, et files d'attente",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-disponibilite-activation-et-files-dattente/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : premières impressions au déballage",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-premieres-impressions-au-deballage/",
+      "site": "ig"
+    },
+    {
+      "title": "La jaunisse de l'iPhone 4 serait passagère",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-jaunisse-de-liphone-4-serait-passagere/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Retina Display en images",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-retina-display-en-images/",
+      "site": "ig"
+    },
+    {
+      "title": "Vidéo sur iPhone 4 : premiers essais",
+      "date": "2010-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/video-sur-iphone-4-premiers-essais/",
+      "site": "ig"
+    },
+    {
+      "title": "77 % des acheteurs d'iPhone 4 avaient déjà un iPhone",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/77-des-acheteurs-diphone-4-avaient-deja-un-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Android : Google supprime deux applications à distance",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-google-supprime-deux-applications-a-distance/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple collecte vos infos de localisation : le Congrès US n'apprécie pas",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-collecte-vos-infos-de-localisation-le-congres-us-napprecie-pas/",
+      "site": "mg"
+    },
+    {
+      "title": "Brevet : du retour haptique pour l'iPhone",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/brevet-du-retour-haptique-pour-liphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Dropbox : le partage de fichiers pour le Web",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dropbox-le-partage-de-fichiers-pour-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Firefox 4 : onglets en haut ou en bas ?",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/firefox-4-onglets-en-haut-ou-en-bas/",
+      "site": "mg"
+    },
+    {
+      "title": "GunRange : une démonstration du gyro de l'iPhone 4",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/gunrange-une-demonstration-du-gyro-de-liphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "HP se paye un service de streaming iTunes",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/hp-se-paye-un-service-de-streaming-itunes/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 4 et Snow Leopard Server ne font toujours pas bon ménage",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-4-et-snow-leopard-server-ne-font-toujours-pas-bon-menage/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : des boutons à côté de la plaque",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-des-boutons-a-cote-de-la-plaque/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : des problèmes de réception ? Tenez-le correctement !",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-des-problemes-de-reception-tenez-le-correctement/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : des stocks… chez Orange",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-des-stocks-chez-orange/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : rupture de stocks et problèmes divers",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iphone-4-rupture-de-stocks-et-problemes-divers/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Retina Display d'Apple contre le Super AMOLED de Samsung",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-retina-display-dapple-contre-le-super-amoled-de-samsung/",
+      "site": "ig"
+    },
+    {
+      "title": "Les tablettes Archos exemptées de taxe pour la copie privée",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-tablettes-archos-exemptees-de-taxe-pour-la-copie-privee/",
+      "site": "ig"
+    },
+    {
+      "title": "Lexar : un lecteur de cartes USB 24-en-1",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lexar-un-lecteur-de-cartes-usb-24-en-1/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac OS renommé iOS Desktop ?",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-os-renomme-ios-desktop/",
+      "site": "mg"
+    },
+    {
+      "title": "Orange reconnaît avoir des problèmes d'activation de l'iPhone 4",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-reconnait-avoir-des-problemes-dactivation-de-liphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Réception iPhone 4 : mais puisqu'on vous dit que vous ne savez pas le tenir !",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/reception-iphone-4-mais-puisquon-vous-dit-que-vous-ne-savez-pas-le-tenir/",
+      "site": "ig"
+    },
+    {
+      "title": "Steve Jobs, le Léonard de Vinci de notre temps ?",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-le-leonard-de-vinci-de-notre-temps/",
+      "site": "mg"
+    },
+    {
+      "title": "Une ardoise pour Antidote et une troisième version de Twitterrific",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-ardoise-pour-antidote-et-une-troisieme-version-de-twitterrific/",
+      "site": "ig"
+    },
+    {
+      "title": "Une seule microSIM pour l'iPhone et l'iPad ? Oui mais non !",
+      "date": "2010-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-seule-microsim-pour-liphone-et-lipad-oui-mais-non/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple publie son guide de l'iOS 4",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-publie-son-guide-de-lios-4/",
+      "site": "ig"
+    },
+    {
+      "title": "iCal : des problèmes de synchronisation avec iOS 4",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ical-des-problemes-de-synchronisation-avec-ios-4/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 4 : Mail suit vos colis UPS à la trace",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-4-mail-suit-vos-colis-ups-a-la-trace/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : Leopard obligatoire",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-leopard-obligatoire/",
+      "site": "ig"
+    },
+    {
+      "title": "L'acquisition de Palm par HP est en bonne voie",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lacquisition-de-palm-par-hp-est-en-bonne-voie/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Mac reste un pilier de la stratégie Apple",
+      "date": "2010-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-mac-reste-un-pilier-de-la-strategie-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : les taches rouges de l'appareil photo",
+      "date": "2010-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-les-taches-rouges-de-lappareil-photo/",
+      "site": "ig"
+    },
+    {
+      "title": "S. Jobs : \"il n'y a pas\" de problèmes de réception sur l'iPhone 4",
+      "date": "2010-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/s-jobs-il-ny-a-pas-de-problemes-de-reception-sur-liphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Amazon Kindle : de l'audio et de la vidéo dans les livres",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/amazon-kindle-de-laudio-et-de-la-video-dans-les-livres/",
+      "site": "ig"
+    },
+    {
+      "title": "Android peut aussi installer des applications à distance",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-peut-aussi-installer-des-applications-a-distance/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Store Opéra : ouverture le 3 juillet",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-opera-ouverture-le-3-juillet/",
+      "site": "mg"
+    },
+    {
+      "title": "CrossOver 9 Professionnel gratuit le 6 juillet",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/crossover-9-professionnel-gratuit-le-6-juillet/",
+      "site": "mg"
+    },
+    {
+      "title": "DC Comics/Marvel : la bataille recommence, sur iOS cette fois",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dc-comics-marvel-la-bataille-recommence-sur-ios-cette-fois/",
+      "site": "ig"
+    },
+    {
+      "title": "FaceTime : derrière un proxy et en petite tenue",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facetime-derriere-un-proxy-et-en-petite-tenue/",
+      "site": "ig"
+    },
+    {
+      "title": "Intel veut faire tourner Android sur ses processeurs",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/intel-veut-faire-tourner-android-sur-ses-processeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : 188 $ de composants ?",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-188-de-composants/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : des problèmes de capteurs de proximité ?",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-des-problemes-de-capteurs-de-proximite/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4 : le parfait appareil photo d'appoint ?",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-le-parfait-appareil-photo-dappoint/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad, le premier \"kneetop\" ?",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lipad-le-premier-kneetop/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPhone 4 ne sera pas en retard au Canada",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-4-ne-sera-pas-en-retard-au-canada/",
+      "site": "ig"
+    },
+    {
+      "title": "Le \"premier\" court-métrage réalisé avec un iPhone 4",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-premier-court-metrage-realise-avec-un-iphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Les défis du port de Civilization IV sur Mac",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-defis-du-port-de-civilization-iv-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Navigateurs : Chrome passe devant Safari aux Etats-Unis",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/navigateurs-chrome-passe-devant-safari-aux-etats-unis/",
+      "site": "mg"
+    },
+    {
+      "title": "Une ancienne d'Apple quitte Palm",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-ancienne-dapple-quitte-palm/",
+      "site": "ig"
+    },
+    {
+      "title": "Windows 8 : quelques détails",
+      "date": "2010-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/windows-8-quelques-details/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple n'utilise pas de « matières premières de la honte »",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-nutilise-pas-de-matieres-premieres-de-la-honte/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Store Opera : un espace pros et un nouveau concept",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-opera-un-espace-pros-et-un-nouveau-concept/",
+      "site": "mg"
+    },
+    {
+      "title": "Astuce : mettre un appel en attente sur iPhone 4",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-mettre-un-appel-en-attente-sur-iphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Bientôt 3 opérateurs pour l'iPhone en Allemagne",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bientot-3-operateurs-pour-liphone-en-allemagne/",
+      "site": "ig"
+    },
+    {
+      "title": "FaceTime via la 3G ? C'est limite !",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facetime-via-la-3g-cest-limite/",
+      "site": "ig"
+    },
+    {
+      "title": "FaceTime, passoire à données personnelles ?",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/facetime-passoire-a-donnees-personnelles/",
+      "site": "ig"
+    },
+    {
+      "title": "Google tempère avec les autorités chinoises",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-tempere-avec-les-autorites-chinoises/",
+      "site": "mg"
+    },
+    {
+      "title": "Interface iPad : Apple se trompe-t-elle ?",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/interface-ipad-apple-se-trompe-t-elle/",
+      "site": "mg"
+    },
+    {
+      "title": "Jeff Bezos : l'iPad est dans une autre catégorie que le Kindle",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jeff-bezos-lipad-est-dans-une-autre-categorie-que-le-kindle/",
+      "site": "ig"
+    },
+    {
+      "title": "mSpot : le premier iTunes dans le nuage est là",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mspot-le-premier-itunes-dans-le-nuage-est-la/",
+      "site": "mg"
+    },
+    {
+      "title": "Pages pour iPad \"porté\" sur iPhone 4",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pages-pour-ipad-porte-sur-iphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Windows 8 aura-t-il un App Store ?",
+      "date": "2010-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/windows-8-aura-t-il-un-app-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple recrute des spécialistes des antennes",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-recrute-des-specialistes-des-antennes/",
+      "site": "ig"
+    },
+    {
+      "title": "Apps : NPR News, Galerie MobileMe",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apps-npr-news-galerie-mobileme/",
+      "site": "ig"
+    },
+    {
+      "title": "Blog : le workflow d'un photographe pro",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blog-le-workflow-dun-photographe-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Cisco va supporter FaceTime",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cisco-va-supporter-facetime/",
+      "site": "mg"
+    },
+    {
+      "title": "Dell : un procès contre 12 millions d'ordinateurs défectueux",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dell-un-proces-contre-12-millions-dordinateurs-defectueux/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : l'upload en HD sur YouTube pour bientôt",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-lupload-en-hd-sur-youtube-pour-bientot/",
+      "site": "ig"
+    },
+    {
+      "title": "L'Android Market sous le feu des critiques",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/landroid-market-sous-le-feu-des-critiques/",
+      "site": "ig"
+    },
+    {
+      "title": "L'iPad aura bientôt son gyro",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lipad-aura-bientot-son-gyro/",
+      "site": "ig"
+    },
+    {
+      "title": "Mise à jour des pilotes d'imprimantes HP et Epson",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-des-pilotes-dimprimantes-hp-et-epson/",
+      "site": "mg"
+    },
+    {
+      "title": "Motorola tape gentiment sur l'iPhone 4",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-tape-gentiment-sur-liphone-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Quel avenir pour le MacBook Air ?",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quel-avenir-pour-le-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l'iPhone 4",
+      "date": "2010-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-4/",
+      "site": "ig"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

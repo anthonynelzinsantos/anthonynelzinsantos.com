@@ -5,7 +5,7 @@ monthName: "octobre"
 year: 2025
 date: "2025-10-01T12:00:00.000Z"
 month: "2025-10"
-tally: {"livres":5,"albums":32,"films":2,"séries":2,"contributions":1,"villes":5}
+tally: {"livres":5,"albums":32,"films":2,"séries":2,"contributions":1,"articles":11,"villes":5}
 aliases: ["/maintenant/octobre-2025/","/now/octobre-2025/"]
 ---
 
@@ -16,6 +16,7 @@ aliases: ["/maintenant/octobre-2025/","/now/octobre-2025/"]
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Maigret et l'Affaire Saint-Fiacre_ de Jean Delannoy et _Il était une fois, une fois_ de Christian Merret-Palmair
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 2 de _Poker Face_ et la saison 5 de _Slow Horses_
 - j’ai fait une contribution sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié onze articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai parcouru 2 071 km en train pour me rendre à Paray-le-Monial, Liège, Aachen et Bruxelles
 <!-- archive:fin -->
 - j’ai visité la [basilique du Sacré-Cœur](https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Paray-le-Monial), la [chapelle de la Visitation](https://fr.wikipedia.org/wiki/Chapelle_de_la_Visitation_(Paray-le-Monial)), la [chapelle Saint-Claude-la-Colombière](https://fr.wikipedia.org/wiki/Chapelle_Saint-Claude-la-Colombi%C3%A8re) et le [musée du Hiéron](https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Hi%C3%A9ron) à Paray-le-Monial

@@ -2,7 +2,134 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Test des MacBook Pro 2021 : des Mac Pro portables",
+      "date": "2021-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-des-macbook-pro-2021-des-mac-pro-portables/",
+      "site": "mg"
+    },
+    {
+      "title": "Je remballe ma bibliothèque",
+      "date": "2021-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/manguel-bibliotheque/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mini-test du LaCie Portable SSD : un tiers plus petit, deux fois plus rapide",
+      "date": "2021-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-lacie-portable-ssd-un-tiers-plus-petit-deux-fois-plus-rapide/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la chiffonnette d'Apple : c'est du propre !",
+      "date": "2021-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-la-chiffonnette-dapple-cest-du-propre/",
+      "site": "mg"
+    },
+    {
+      "title": "Des vélos électriques qui ne sont pas des mobylettes",
+      "date": "2021-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/velos-mobylettes/",
+      "site": "mzd"
+    },
+    {
+      "title": "Géographie du roman",
+      "date": "2021-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/fuentes-geographie/",
+      "site": "mzd"
+    },
+    {
+      "title": "Désactivez le mode XDR, diminuez l’autonomie des MacBook Pro 2021 !",
+      "date": "2021-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/desactivez-le-mode-xdr-diminuez-lautonomie-des-macbook-pro-2021/",
+      "site": "mg"
+    },
+    {
+      "title": "miniStack STX : une station d’accueil Thunderbolt 4 avec stockage intégré pour le Mac mini M1",
+      "date": "2021-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ministack-stx-une-station-daccueil-thunderbolt-4-avec-stockage-integre-pour-le/",
+      "site": "mg"
+    },
+    {
+      "title": "Multipass : Ubuntu sur les Mac M1 en moins d’une minute",
+      "date": "2021-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/multipass-ubuntu-sur-les-mac-m1-en-moins-dune-minute/",
+      "site": "mg"
+    },
+    {
+      "title": "PCM : Apple encadre la publicité dans les applications",
+      "date": "2021-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pcm-apple-encadre-la-publicite-dans-les-applications/",
+      "site": "ig"
+    },
+    {
+      "title": "Boost Charge Pro : Belkin recharge rapidement l’Apple Watch Series 7, les AirPods Pro, et l’iPhone 13",
+      "date": "2021-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/boost-charge-pro-belkin-recharge-rapidement-lapple-watch-series-7-les-airpods/",
+      "site": "wg"
+    },
+    {
+      "title": "Réseaux 5G : Orange le plus rapide, Bouygues le plus fiable, Free le plus lent",
+      "date": "2021-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/reseaux-5g-orange-le-plus-rapide-bouygues-le-plus-fiable-free-le-plus-lent/",
+      "site": "ig"
+    },
+    {
+      "title": "StrongSync fait fonctionner Dropbox et Google Drive comme iCloud Drive",
+      "date": "2021-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/strongsync-fait-fonctionner-dropbox-et-google-drive-comme-icloud-drive/",
+      "site": "mg"
+    },
+    {
+      "title": "Basilique de la Sagrada Familia",
+      "date": "2021-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/dosde-sagrada/",
+      "site": "mzd"
+    },
+    {
+      "title": "Breaking Bread with the Dead",
+      "date": "2021-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jacobs-bread/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment les pénuries mondiales limitent la production de l’iPhone",
+      "date": "2021-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-les-penuries-mondiales-limitent-la-production-de-liphone/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment réinitialiser vos AirPods, AirPods Pro, et AirPods Max",
+      "date": "2021-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-reinitialiser-vos-airpods-airpods-pro-et-airpods-max/",
+      "site": "wg"
+    },
+    {
+      "title": "Test des bracelets Nuuk en cuir d’ananas",
+      "date": "2021-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-bracelets-nuuk-en-cuir-dananas/",
+      "site": "wg"
+    },
+    {
+      "title": "Militer chez les Verts",
+      "date": "2021-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jerome-verts/",
+      "site": "mzd"
+    },
+    {
+      "title": "Guide d’achat : MacBook Pro 14\" ou 16\" ? M1 Pro ou M1 Max ?",
+      "date": "2021-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/guide-dachat-macbook-pro-14-ou-16-m1-pro-ou-m1-max/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la Sonos Beam (Gen 2) : un concentré de son en barre",
+      "date": "2021-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-sonos-beam-gen-2-un-concentre-de-son-en-barre/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

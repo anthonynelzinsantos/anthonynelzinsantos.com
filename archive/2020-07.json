@@ -2,7 +2,152 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple Silicon : sans Intel, mais pas sans Thunderbolt",
+      "date": "2020-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-sans-intel-mais-pas-sans-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Silicon : à quoi pourraient ressembler les futurs Mac ?",
+      "date": "2020-07-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-a-quoi-pourraient-ressembler-les-futurs-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment tester macOS Big Sur sans abandonner macOS Catalina",
+      "date": "2020-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-tester-macos-big-sur-sans-abandonner-macos-catalina/",
+      "site": "mg"
+    },
+    {
+      "title": "Des petites erreurs et des grosses corrections (2)",
+      "date": "2020-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/erreurs-corrections-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "H.266/VVC : le standard vidéo finalisé avec le soutien d’Apple",
+      "date": "2020-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/h-266-vvc-le-standard-video-finalise-avec-le-soutien-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Silicon : ces changements qui ont maintenant du sens",
+      "date": "2020-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-ces-changements-qui-ont-maintenant-du-sens/",
+      "site": "mg"
+    },
+    {
+      "title": "Factfulness: Ten Reasons We’re Wrong About the World – and Why Things Are Better Than You Think",
+      "date": "2020-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/rosling-factfulness/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test des embouts en mousse de CharJenPro et Comply pour AirPods Pro",
+      "date": "2020-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-embouts-en-mousse-de-charjenpro-et-comply-pour-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Ulysses 20 intègre un correcteur orthographique et un « tableau de bord »",
+      "date": "2020-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ulysses-20-integre-un-correcteur-orthographique-et-un-tableau-de-bord/",
+      "site": "mg"
+    },
+    {
+      "title": "XML : commenter depuis son lecteur de flux RSS",
+      "date": "2020-07-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/commenter-rss/",
+      "site": "mzd"
+    },
+    {
+      "title": "Jane Manchun Wong sur la latence des stylos",
+      "date": "2020-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jane-manchun-wong/",
+      "site": "mzd"
+    },
+    {
+      "title": "Internet, à consommer avec modération ?",
+      "date": "2020-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/internet-moderation/",
+      "site": "mzd"
+    },
+    {
+      "title": "Lentement (13)",
+      "date": "2020-07-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-13/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’Alphasmart Neo 2",
+      "date": "2020-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/alphasmart-neo/",
+      "site": "mzd"
+    },
+    {
+      "title": "Orwell",
+      "date": "2020-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/christin-orwell/",
+      "site": "mzd"
+    },
+    {
+      "title": "La véritable histoire de l’Ouest américain",
+      "date": "2020-07-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/portes-ouest/",
+      "site": "mzd"
+    },
+    {
+      "title": "Wi-Fi 6 : test de trois routeurs pour bien commencer",
+      "date": "2020-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wi-fi-6-test-de-trois-routeurs-pour-bien-commencer/",
+      "site": "mg"
+    },
+    {
+      "title": "Décarboner pour mieux dénucléariser",
+      "date": "2020-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ecolo-nucleaire/",
+      "site": "mzd"
+    },
+    {
+      "title": "Nellie Bly : première journaliste d’investigation",
+      "date": "2020-07-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/cimino-bly/",
+      "site": "mzd"
+    },
+    {
+      "title": "Des efforts de Google pour détruire le web ouvert (2)",
+      "date": "2020-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/web-by-google-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Pourquoi Cafeyn a repris SFR Presse",
+      "date": "2020-07-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-cafeyn-a-repris-sfr-presse/",
+      "site": "ig"
+    },
+    {
+      "title": "Prophétesse numérique",
+      "date": "2020-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/prophetesse-numerique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Why I Am Not Going to Buy a Computer",
+      "date": "2020-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/berry-computer/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple Silicon : « les Mac resteront les Mac que vous connaissez et que vous aimez »",
+      "date": "2020-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-silicon-les-mac-resteront-les-mac-que-vous-connaissez-et-que-vous-aimez/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

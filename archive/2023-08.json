@@ -456,7 +456,122 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Sauvegardez : sauvegarder avec Time Machine",
+      "date": "2023-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-sauvegarder-avec-time-machine/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez : restaurer une sauvegarde Time Machine",
+      "date": "2023-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-restaurer-une-sauvegarde-time-machine/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez : quel support de sauvegarde Time Machine choisir ?",
+      "date": "2023-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-quel-support-de-sauvegarde-time-machine-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez : dépanner une sauvegarde Time Machine",
+      "date": "2023-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-depanner-une-sauvegarde-time-machine/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegarder : cloner votre disque… ou pas",
+      "date": "2023-08-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegarder-cloner-votre-disque-ou-pas/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez : sauvegarder dans le nuage",
+      "date": "2023-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-sauvegarder-dans-le-nuage/",
+      "site": "mg"
+    },
+    {
+      "title": "Adobe : la Commission européenne ouvre « une enquête approfondie » sur l’acquisition de Figma",
+      "date": "2023-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-la-commission-europeenne-ouvre-une-enquete-approfondie-sur-lacquisition/",
+      "site": "mg"
+    },
+    {
+      "title": "Epic : la Cour suprême refuse de forcer Apple à changer les règles de l’App Store",
+      "date": "2023-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/epic-la-cour-supreme-refuse-de-forcer-apple-a-changer-les-regles-de-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Sauvegardez : ne perdez plus jamais de fichiers sur Mac grâce à nos conseils",
+      "date": "2023-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-ne-perdez-plus-jamais-de-fichiers-sur-mac-grace-a-nos-conseils/",
+      "site": "mg"
+    },
+    {
+      "title": "Beats : le casque Studio Pro disponible en Suisse et en Belgique",
+      "date": "2023-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/beats-le-casque-studio-pro-disponible-en-suisse-et-en-belgique/",
+      "site": "wg"
+    },
+    {
+      "title": "Rétro MacG : l’iMac fête son 25e anniversaire",
+      "date": "2023-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/retro-macg-limac-fete-son-25e-anniversaire/",
+      "site": "mg"
+    },
+    {
+      "title": "VO₂max : une mesure qui peut sauver… quand elle n’est pas détraquée",
+      "date": "2023-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/vo2max-une-mesure-qui-peut-sauver-quand-elle-nest-pas-detraquee/",
+      "site": "wg"
+    },
+    {
+      "title": "Un dernier gouter pour la route",
+      "date": "2023-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ogawa-gouter/",
+      "site": "mzd"
+    },
+    {
+      "title": "Un iPod en 2023 : l’increvable iPod « classique »",
+      "date": "2023-08-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ipod-en-2023-lincrevable-ipod-classique/",
+      "site": "ig"
+    },
+    {
+      "title": "KféT — Inde Malabar Moussonné",
+      "date": "2023-08-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/kfet-malabar/",
+      "site": "mk"
+    },
+    {
+      "title": "Si votre clavier tape des @ à la place des >",
+      "date": "2023-08-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/si-votre-clavier-tape-des-a-la-place-des/",
+      "site": "mg"
+    },
+    {
+      "title": "Un livre en latin et des œufs en poudre",
+      "date": "2023-08-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hanff-charing/",
+      "site": "mzd"
+    },
+    {
+      "title": "Une pub et un chèque signés Steve Jobs vendus pour plus d’argent que vous n’en avez",
+      "date": "2023-08-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-pub-et-un-cheque-signes-steve-jobs-vendus-pour-plus-dargent-que-vous-nen/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de la Devialet Mania : une enceinte portable AirPlay à 800 €, est-ce bien raisonnable ?",
+      "date": "2023-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-devialet-mania-une-enceinte-portable-airplay-a-800-est-ce-bien/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

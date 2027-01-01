@@ -2,7 +2,104 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "My Year of Rest and Relaxation",
+      "date": "2020-08-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/moshfegh-relaxation/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du casque Microsoft Surface Headphones 2",
+      "date": "2020-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-casque-microsoft-surface-headphones-2/",
+      "site": "wg"
+    },
+    {
+      "title": "Test de l’iMac 27\" Retina 5K 2020 (Core i5 à 3,1 GHz)",
+      "date": "2020-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-limac-27-retina-5k-2020-core-i5-a-3-1-ghz/",
+      "site": "mg"
+    },
+    {
+      "title": "La 5G prépare le futur de la voiture connectée et de l’internet des objets",
+      "date": "2020-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-5g-prepare-le-futur-de-la-voiture-connectee-et-de-linternet-des-objets/",
+      "site": "ig"
+    },
+    {
+      "title": "La Chine fait ses emplettes chez TSMC, fabricant des processeurs Apple",
+      "date": "2020-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-chine-fait-ses-emplettes-chez-tsmc-fabricant-des-processeurs-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "Si c’est un homme",
+      "date": "2020-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/levi-homme/",
+      "site": "mzd"
+    },
+    {
+      "title": "Fontstand permet de louer des polices sur iPad",
+      "date": "2020-08-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fontstand-permet-de-louer-des-polices-sur-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft montre les possibilités de la Surface Duo",
+      "date": "2020-08-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/microsoft-montre-les-possibilites-de-la-surface-duo/",
+      "site": "mg"
+    },
+    {
+      "title": "Lentement (14)",
+      "date": "2020-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-14/",
+      "site": "mzd"
+    },
+    {
+      "title": "Esther",
+      "date": "2020-08-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bruneau-esther/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’onanisme capitaliste et autres divagations",
+      "date": "2020-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/onanisme-capitaliste/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test des écouteurs Sennheiser Momentum True Wireless 2",
+      "date": "2020-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-ecouteurs-sennheiser-momentum-true-wireless-2/",
+      "site": "wg"
+    },
+    {
+      "title": "En attendant les robots",
+      "date": "2020-08-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/casilli-robots/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de l’iMac 27\" Retina 5K 2020 (Core i7 à 3,8 GHz) avec écran à verre nano‑texturé",
+      "date": "2020-08-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-limac-27-retina-5k-2020-core-i7-a-3-8-ghz-avec-ecran-a-verre-nano/",
+      "site": "mg"
+    },
+    {
+      "title": "Final Cut Pro X : le transcodage de clips RED RAW 8K trois fois plus rapide",
+      "date": "2020-08-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/final-cut-pro-x-le-transcodage-de-clips-red-raw-8k-trois-fois-plus-rapide/",
+      "site": "mg"
+    },
+    {
+      "title": "Fairphone 3+ : un meilleur appareil photo… aussi pour le Fairphone 3",
+      "date": "2020-08-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fairphone-3-un-meilleur-appareil-photo-aussi-pour-le-fairphone-3/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

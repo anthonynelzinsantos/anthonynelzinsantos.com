@@ -2,7 +2,212 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Test de la Withings Steel HR Sport",
+      "date": "2018-12-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-de-la-withings-steel-hr-sport/",
+      "site": "wg"
+    },
+    {
+      "title": "Des critiques à l’encontre de Medium",
+      "date": "2018-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/critiques-medium/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sous le capot du Club iGen",
+      "date": "2018-12-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sous-le-capot-du-club-igen/",
+      "site": "mg"
+    },
+    {
+      "title": "Freebox Delta : du gros son signé Devialet pour trôner au milieu du salon",
+      "date": "2018-12-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/freebox-delta-du-gros-son-signe-devialet-pour-troner-au-milieu-du-salon/",
+      "site": "mg"
+    },
+    {
+      "title": "Small Fry: A Memoir",
+      "date": "2018-12-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/brennanjobs-fry/",
+      "site": "mzd"
+    },
+    {
+      "title": "Freebox One/Freebox Delta : laquelle choisir ?",
+      "date": "2018-12-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/freebox-one-freebox-delta-laquelle-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "Mac mini 2018 + eGPU : des dysfonctionnements avec FileVault",
+      "date": "2018-12-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mac-mini-2018-egpu-des-dysfonctionnements-avec-filevault/",
+      "site": "mg"
+    },
+    {
+      "title": "Quel ordinateur Apple offre le meilleur rapport performances/prix ?",
+      "date": "2018-12-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quel-ordinateur-apple-offre-le-meilleur-rapport-performances-prix/",
+      "site": "mg"
+    },
+    {
+      "title": "Centrales nucléaires et prisons : Google pixellise, Apple floute",
+      "date": "2018-12-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/centrales-nucleaires-et-prisons-google-pixellise-apple-floute/",
+      "site": "ig"
+    },
+    {
+      "title": "Things : un mode sombre (aussi) sur iOS",
+      "date": "2018-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/things-un-mode-sombre-aussi-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Trois coques transparentes pour iPhone XR",
+      "date": "2018-12-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/trois-coques-transparentes-pour-iphone-xr/",
+      "site": "ig"
+    },
+    {
+      "title": "Guide d’achat : quel iPhone acheter en 2018/2019 ?",
+      "date": "2018-12-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/guide-dachat-quel-iphone-acheter-en-2018-2019/",
+      "site": "ig"
+    },
+    {
+      "title": "Revolut obtient une licence bancaire, Apple Pay toujours « prochainement »",
+      "date": "2018-12-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/revolut-obtient-une-licence-bancaire-apple-pay-toujours-prochainement/",
+      "site": "ig"
+    },
+    {
+      "title": "Une (petite) sélection de coques pour iPad Pro 2018",
+      "date": "2018-12-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-petite-selection-de-coques-pour-ipad-pro-2018/",
+      "site": "ig"
+    },
+    {
+      "title": "Black Pixel, développeur de Kaleidoscope et Versions, acheté par Hypergiant, spécialiste de l’IA",
+      "date": "2018-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/black-pixel-developpeur-de-kaleidoscope-et-versions-achete-par-hypergiant/",
+      "site": "mg"
+    },
+    {
+      "title": "De Lyon à Cupertino, l’essor des navettes autonomes",
+      "date": "2018-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/de-lyon-a-cupertino-lessor-des-navettes-autonomes/",
+      "site": "mg"
+    },
+    {
+      "title": "Sous le soleil de Satan",
+      "date": "2018-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bernanos-satan/",
+      "site": "mzd"
+    },
+    {
+      "title": "Twitter ajoute une option pour revenir à la timeline chronologique",
+      "date": "2018-12-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/twitter-ajoute-une-option-pour-revenir-a-la-timeline-chronologique/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la Bitdefender Box 2 : un routeur qui intègre un antivirus",
+      "date": "2018-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-de-la-bitdefender-box-2-un-routeur-qui-integre-un-antivirus/",
+      "site": "mg"
+    },
+    {
+      "title": "Trois minutes, cent kilomètres : des chargeurs ultrarapides de voitures",
+      "date": "2018-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/chargeur-porsche/",
+      "site": "mzd"
+    },
+    {
+      "title": "VirtualBox 6 soigne son interface et son intégration à macOS",
+      "date": "2018-12-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/virtualbox-6-soigne-son-interface-et-son-integration-a-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Du livre explosé",
+      "date": "2018-12-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/livre-explose/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mini-test du système RAID G-Speed Shuttle Thunderbolt 3",
+      "date": "2018-12-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-systeme-raid-g-speed-shuttle-thunderbolt-3/",
+      "site": "mg"
+    },
+    {
+      "title": "Barbe bleue",
+      "date": "2018-12-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/nothomb-bleue/",
+      "site": "mzd"
+    },
+    {
+      "title": "Déballez votre Apple Watch avec WatchGeneration",
+      "date": "2018-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/deballez-votre-apple-watch-avec-watchgeneration/",
+      "site": "wg"
+    },
+    {
+      "title": "Déballez votre iPhone et votre iPad avec iGeneration",
+      "date": "2018-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/deballez-votre-iphone-et-votre-ipad-avec-igeneration/",
+      "site": "ig"
+    },
+    {
+      "title": "Déballez votre nouveau Mac avec MacGeneration",
+      "date": "2018-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/deballez-votre-nouveau-mac-avec-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "Découvrez vos AirPods avec WatchGeneration",
+      "date": "2018-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/decouvrez-vos-airpods-avec-watchgeneration/",
+      "site": "wg"
+    },
+    {
+      "title": "Découvrez votre HomePod avec iGeneration",
+      "date": "2018-12-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/decouvrez-votre-homepod-avec-igeneration/",
+      "site": "ig"
+    },
+    {
+      "title": "Repenser l’Apple Watch (3)",
+      "date": "2018-12-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch-3/",
+      "site": "mzd"
+    },
+    {
+      "title": "Histoire de l’Espagne",
+      "date": "2018-12-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/vilar-espagne/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’année 2018 en livres",
+      "date": "2018-12-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/livres-2018/",
+      "site": "mzd"
+    },
+    {
+      "title": "L’année 2018 en mots",
+      "date": "2018-12-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mots-2018/",
+      "site": "mzd"
+    },
+    {
+      "title": "Tambour Horizon : Louis Vuitton adopte les nouvelles puces de Qualcomm",
+      "date": "2018-12-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/tambour-horizon-louis-vuitton-adopte-les-nouvelles-puces-de-qualcomm/",
+      "site": "wg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

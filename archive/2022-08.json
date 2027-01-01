@@ -12,7 +12,116 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lentement (22)",
+      "date": "2022-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-22/",
+      "site": "mzd"
+    },
+    {
+      "title": "Une soupe de statistiques",
+      "date": "2022-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bourdain-confidential/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’égoïsme cataclysmique des gloutons du solaire",
+      "date": "2022-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/egoisme-gloutons/",
+      "site": "mzd"
+    },
+    {
+      "title": "Python : obtenir l’heure avec le décalage horaire",
+      "date": "2022-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/python-datetime/",
+      "site": "mzd"
+    },
+    {
+      "title": "Python : comment vérifier la validité d’un ISBN",
+      "date": "2022-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/python-isbn/",
+      "site": "mzd"
+    },
+    {
+      "title": "C’est même à ça qu’on les reconnait",
+      "date": "2022-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/phillips-conspiracy/",
+      "site": "mzd"
+    },
+    {
+      "title": "La technologie du levain",
+      "date": "2022-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/sloan-sourdough/",
+      "site": "mzd"
+    },
+    {
+      "title": "Quand l’homophobie se déguise en féminisme",
+      "date": "2022-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/adichie-feminists/",
+      "site": "mzd"
+    },
+    {
+      "title": "La brûlerie verte — Guatemala Acatenango",
+      "date": "2022-08-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/brulerie-verte-acatenango/",
+      "site": "mk"
+    },
+    {
+      "title": "De la levure plutôt que du levain",
+      "date": "2022-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/sloan-penumbra/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le point de bascule",
+      "date": "2022-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/sloan-suitcase/",
+      "site": "mzd"
+    },
+    {
+      "title": "Android devrait abandonner les architectures 32 bits en 2023",
+      "date": "2022-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-devrait-abandonner-les-architectures-32-bits-en-2023/",
+      "site": "ig"
+    },
+    {
+      "title": "Une tech plus verte : comment Infomaniak veut chauffer Genève avec un data center",
+      "date": "2022-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-tech-plus-verte-comment-infomaniak-veut-chauffer-geneve-avec-un-data-center/",
+      "site": "mg"
+    },
+    {
+      "title": "Appel à témoins : comment utilisez-vous votre Mac Studio ?",
+      "date": "2022-08-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/appel-a-temoins-comment-utilisez-vous-votre-mac-studio/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’attaque de la culture par déni de service",
+      "date": "2022-08-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/attaque-culture/",
+      "site": "mzd"
+    },
+    {
+      "title": "Lab22 : Moment lance une gamme d’accessoires en collaboration avec la youtubeuse Sara Dietschy",
+      "date": "2022-08-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lab22-moment-lance-une-gamme-daccessoires-en-collaboration-avec-la-youtubeuse/",
+      "site": "ig"
+    },
+    {
+      "title": "Quand Tim Cook croit être le patron de Microsoft",
+      "date": "2022-08-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quand-tim-cook-croit-etre-le-patron-de-microsoft/",
+      "site": "mg"
+    },
+    {
+      "title": "Un SSD de 30 To pour 30 €, c’est trop beau pour être vrai",
+      "date": "2022-08-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ssd-de-30-to-pour-30-cest-trop-beau-pour-etre-vrai/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

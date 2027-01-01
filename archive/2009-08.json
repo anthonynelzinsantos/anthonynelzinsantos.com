@@ -1,0 +1,29 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Apple : après l'iPhone, un téléviseur d'ici 2011 ?",
+      "date": "2009-08-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-apres-liphone-un-televiseur-dici-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "L'Apple Store de Regent St. : plus profitable qu'Harrods",
+      "date": "2009-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lapple-store-de-regent-st-plus-profitable-quharrods/",
+      "site": "mg"
+    },
+    {
+      "title": "Snow Leopard : de petits ajustements pratiques",
+      "date": "2009-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/snow-leopard-de-petits-ajustements-pratiques/",
+      "site": "mg"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

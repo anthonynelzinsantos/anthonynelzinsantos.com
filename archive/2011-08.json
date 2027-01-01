@@ -1,0 +1,803 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Apple bloque la route à la Samsung Galaxy Tab 10.1 en Australie",
+      "date": "2011-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-bloque-la-route-a-la-samsung-galaxy-tab-10-1-en-australie/",
+      "site": "mg"
+    },
+    {
+      "title": "Des cartes graphiques PC fonctionnant nativement sous OS X Lion ?",
+      "date": "2011-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-cartes-graphiques-pc-fonctionnant-nativement-sous-os-x-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Forbes : à la rencontre de Comex",
+      "date": "2011-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/forbes-a-la-rencontre-de-comex/",
+      "site": "ig"
+    },
+    {
+      "title": "Géolocalisation : une class-action à 18 millions d'euros se profile en Corée du Sud",
+      "date": "2011-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/geolocalisation-une-class-action-a-18-millions-deuros-se-profile-en-coree-du-sud/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 4.3 : l'Apple TV intègre un iCloud pour les séries TV [MàJ]",
+      "date": "2011-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-4-3-lapple-tv-integre-un-icloud-pour-les-series-tv-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "Journler 2.6 sera compatible Lion et libre",
+      "date": "2011-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/journler-2-6-sera-compatible-lion-et-libre/",
+      "site": "mg"
+    },
+    {
+      "title": "Labo : test du MacBook Air 11\" 64 Go 2011",
+      "date": "2011-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/labo-test-du-macbook-air-11-64-go-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "Les Allemands ne peuvent plus soumettre d'apps sur l'Amazon Appstore",
+      "date": "2011-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-allemands-ne-peuvent-plus-soumettre-dapps-sur-lamazon-appstore/",
+      "site": "ig"
+    },
+    {
+      "title": "Skype pour iPad est (enfin) disponible",
+      "date": "2011-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/skype-pour-ipad-est-enfin-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du MacBook Air 11\" mi-2011 Core i5 bicœur 1,6 GHz",
+      "date": "2011-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-macbook-air-11-mi-2011-core-i5-bicoeur-1-6-ghz/",
+      "site": "mg"
+    },
+    {
+      "title": "Editions : le Flipboard d'AOL est disponible",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/editions-le-flipboard-daol-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Géolocalisation : Apple condamnée à 2 000 € d'amende en Corée du Sud",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/geolocalisation-apple-condamnee-a-2-000-damende-en-coree-du-sud/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Voice pour Gmail est disponible hors des États-Unis",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-voice-pour-gmail-est-disponible-hors-des-etats-unis/",
+      "site": "mg"
+    },
+    {
+      "title": "HTC attaque Apple en Grande-Bretagne",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/htc-attaque-apple-en-grande-bretagne/",
+      "site": "mg"
+    },
+    {
+      "title": "InterDigital : Samsung compterait barrer la route à Apple",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/interdigital-samsung-compterait-barrer-la-route-a-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Kodak met en vente ses brevets pour ne pas se faire acheter",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kodak-met-en-vente-ses-brevets-pour-ne-pas-se-faire-acheter/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour pilotes d'imprimante HP, Samsung et Brother",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-pilotes-dimprimante-hp-samsung-et-brother/",
+      "site": "mg"
+    },
+    {
+      "title": "Pas-à-pas : changer les fonds de Dashboard et Mission Control",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-a-pas-changer-les-fonds-de-dashboard-et-mission-control/",
+      "site": "mg"
+    },
+    {
+      "title": "Torch 9860 : un BlackBerry tout tactile pour 2011",
+      "date": "2011-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/torch-9860-un-blackberry-tout-tactile-pour-2011/",
+      "site": "ig"
+    },
+    {
+      "title": "Android et les brevets : une lettre ouverte de Google en forme d'écran de fumée",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/android-et-les-brevets-une-lettre-ouverte-de-google-en-forme-decran-de-fumee/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple ne réparera plus les Mac PowerPC",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-ne-reparera-plus-les-mac-powerpc/",
+      "site": "mg"
+    },
+    {
+      "title": "iCloud : nouvelle interface pour Localiser mon iPhone",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/icloud-nouvelle-interface-pour-localiser-mon-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Journal sur Mac : Memoir 2.0 est sur le Mac App Store",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/journal-sur-mac-memoir-2-0-est-sur-le-mac-app-store/",
+      "site": "mg"
+    },
+    {
+      "title": "L'iPhone et l'iPad, chouchous des TPE et PME",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/liphone-et-lipad-chouchous-des-tpe-et-pme/",
+      "site": "ig"
+    },
+    {
+      "title": "Lion et FCP X : le programme de certifications Apple se met à jour",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lion-et-fcp-x-le-programme-de-certifications-apple-se-met-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour de sécurité QuickTime 7",
+      "date": "2011-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-de-securite-quicktime-7/",
+      "site": "mg"
+    },
+    {
+      "title": "« Tous contre Android » : Google revient à la charge… Microsoft aussi",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tous-contre-android-google-revient-a-la-charge-microsoft-aussi/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple, no. 1 mondial du smartphone",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-no-1-mondial-du-smartphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Développer pour Android : des hauts et des bas",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/developper-pour-android-des-hauts-et-des-bas/",
+      "site": "mg"
+    },
+    {
+      "title": "Développeurs : d'iOS à Android",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/developpeurs-dios-a-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Jailbreak : un indicateur de vitesse dans Plans",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jailbreak-un-indicateur-de-vitesse-dans-plans/",
+      "site": "ig"
+    },
+    {
+      "title": "Mais non, la souris n'est pas morte !",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mais-non-la-souris-nest-pas-morte/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft gagne trois fois plus d'argent avec Android qu'avec Windows Phone 7",
+      "date": "2011-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-gagne-trois-fois-plus-dargent-avec-android-quavec-windows-phone-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple a enregistré le nom de domaine ApplePico.com",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-a-enregistre-le-nom-de-domaine-applepico-com/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple cinquième entreprise la plus innovante",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-cinquieme-entreprise-la-plus-innovante/",
+      "site": "mg"
+    },
+    {
+      "title": "Assistance téléphonique : Apple mène toujours, mais…",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/assistance-telephonique-apple-mene-toujours-mais/",
+      "site": "mg"
+    },
+    {
+      "title": "Google Chrome Canary supporte le plein écran de Lion",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-chrome-canary-supporte-le-plein-ecran-de-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Google règle les retards de paiement sur l'Android Market",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-regle-les-retards-de-paiement-sur-landroid-market/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 5 : Apple fait la chasse aux resquilleurs",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-5-apple-fait-la-chasse-aux-resquilleurs/",
+      "site": "ig"
+    },
+    {
+      "title": "La Tribune : que vont faire les géants de la high-tech de leurs montagnes de cash ?",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-tribune-que-vont-faire-les-geants-de-la-high-tech-de-leurs-montagnes-de-cash/",
+      "site": "mg"
+    },
+    {
+      "title": "Mode modem : les opérateurs américains serrent la vis",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mode-modem-les-operateurs-americains-serrent-la-vis/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Lion : le marathon Siracusa en français",
+      "date": "2011-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-le-marathon-siracusa-en-francais/",
+      "site": "mg"
+    },
+    {
+      "title": "Retour sur la semaine d'actualité d'iGeneration",
+      "date": "2011-08-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retour-sur-la-semaine-dactualite-digeneration-81245/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple lance un nouvel iMac éducation",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-lance-un-nouvel-imac-education/",
+      "site": "mg"
+    },
+    {
+      "title": "Colt : le premier BlackBerry sous QNX au premier trimestre 2012",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/colt-le-premier-blackberry-sous-qnx-au-premier-trimestre-2012/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Web fête ses 20 ans",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-web-fete-ses-20-ans/",
+      "site": "mg"
+    },
+    {
+      "title": "Macchiato : encore un éditeur Markdown pour Mac",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macchiato-encore-un-editeur-markdown-pour-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Mises à jour Logic",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mises-a-jour-logic/",
+      "site": "mg"
+    },
+    {
+      "title": "Quand l'Apple TV devient une console de jeu… HTML5",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quand-lapple-tv-devient-une-console-de-jeu-html5/",
+      "site": "ig"
+    },
+    {
+      "title": "Tegra 3 et Ice Cream Sandwich : la recette du succès pour les tablettes Android ?",
+      "date": "2011-08-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tegra-3-et-ice-cream-sandwich-la-recette-du-succes-pour-les-tablettes-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Bluelounge Minidock : un dock iPhone dans la prise",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/bluelounge-minidock-un-dock-iphone-dans-la-prise/",
+      "site": "ig"
+    },
+    {
+      "title": "Boxee a son application iPad",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/boxee-a-son-application-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Compatibilité Lion : Pulp, Tinderbox",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/compatibilite-lion-pulp-tinderbox/",
+      "site": "mg"
+    },
+    {
+      "title": "Fifth Avenue Store : plus de verre, moins de métal",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fifth-avenue-store-plus-de-verre-moins-de-metal/",
+      "site": "mg"
+    },
+    {
+      "title": "G. Gete : Lion Recovery Disk Assistant contre Lion DiskMaker",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/g-gete-lion-recovery-disk-assistant-contre-lion-diskmaker/",
+      "site": "mg"
+    },
+    {
+      "title": "HTC ouvre son portail développeurs et libère ses téléphones",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/htc-ouvre-son-portail-developpeurs-et-libere-ses-telephones/",
+      "site": "ig"
+    },
+    {
+      "title": "HTC v Apple : l'ITC examine la deuxième requête d'Apple",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/htc-v-apple-litc-examine-la-deuxieme-requete-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "L'Apple Store La Défense-Quatre Temps confirmé",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lapple-store-la-defense-quatre-temps-confirme/",
+      "site": "mg"
+    },
+    {
+      "title": "Le M-Disc, un DVD indestructible",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-m-disc-un-dvd-indestructible/",
+      "site": "mg"
+    },
+    {
+      "title": "Le refurb fait le plein d'iMac et de MacBook Air",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-refurb-fait-le-plein-dimac-et-de-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "Logic Express : en cas de problèmes avec les AU sous Lion",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/logic-express-en-cas-de-problemes-avec-les-au-sous-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour de Localiser mon iPhone",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mise-a-jour-de-localiser-mon-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Lion : Apple offre un « Assistant disque de récupération »",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-apple-offre-un-assistant-disque-de-recuperation/",
+      "site": "mg"
+    },
+    {
+      "title": "Tablettes, smartphones : les vases communicants",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tablettes-smartphones-les-vases-communicants/",
+      "site": "ig"
+    },
+    {
+      "title": "Un fonds d'investissement achète Quark",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-fonds-dinvestissement-achete-quark/",
+      "site": "mg"
+    },
+    {
+      "title": "Zotac : un adaptateur mini-Displayport vers dual HDMI",
+      "date": "2011-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/zotac-un-adaptateur-mini-displayport-vers-dual-hdmi/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple réduit ses commandes d'écran pour iPad auprès de LG",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-reduit-ses-commandes-decran-pour-ipad-aupres-de-lg/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Store : quand la demande d'Apple pousse les fabricants à se dépasser",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-quand-la-demande-dapple-pousse-les-fabricants-a-se-depasser/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4 : l'« affaire Gizmodo » est classée",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4-l-affaire-gizmodo-est-classee/",
+      "site": "ig"
+    },
+    {
+      "title": "Les avertisseurs de radars n'ont pas à s'en faire",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-avertisseurs-de-radars-nont-pas-a-sen-faire/",
+      "site": "ig"
+    },
+    {
+      "title": "MacG Mobile 2.5.1 est disponible",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macg-mobile-2-5-1-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour Assistant de migration Mac OS X Leopard",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-assistant-de-migration-mac-os-x-leopard/",
+      "site": "mg"
+    },
+    {
+      "title": "Motorola pense à passer à Windows Phone 7",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-pense-a-passer-a-windows-phone-7/",
+      "site": "ig"
+    },
+    {
+      "title": "Nokia devrait totalement abandonner Symbian en Amérique du Nord",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-devrait-totalement-abandonner-symbian-en-amerique-du-nord/",
+      "site": "ig"
+    },
+    {
+      "title": "Une tablette Android pour la presse ?",
+      "date": "2011-08-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-tablette-android-pour-la-presse/",
+      "site": "ig"
+    },
+    {
+      "title": "7digital propose de la musique en FLAC",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/7digital-propose-de-la-musique-en-flac/",
+      "site": "ig"
+    },
+    {
+      "title": "AAPL sur le toit du monde",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/aapl-sur-le-toit-du-monde/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple v Samsung : le juge néerlandais vaguement amusé",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-v-samsung-le-juge-neerlandais-vaguement-amuse/",
+      "site": "mg"
+    },
+    {
+      "title": "Brevet : du partage de documents entre deux pico-projecteurs",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brevet-du-partage-de-documents-entre-deux-pico-projecteurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Elements : l'éditeur Markdown et Dropbox publie sur Tumblr et Facebook",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/elements-lediteur-markdown-et-dropbox-publie-sur-tumblr-et-facebook/",
+      "site": "ig"
+    },
+    {
+      "title": "HP : ça bouge du côté de la TouchPad",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-ca-bouge-du-cote-de-la-touchpad/",
+      "site": "ig"
+    },
+    {
+      "title": "L'interruption automatique des apps dans OS X Lion",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/linterruption-automatique-des-apps-dans-os-x-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "L'USB 3.0 plus puissant que le Thunderbolt",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lusb-3-0-plus-puissant-que-le-thunderbolt/",
+      "site": "mg"
+    },
+    {
+      "title": "Telestream présente Screenflow 3.0",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/telestream-presente-screenflow-3-0/",
+      "site": "mg"
+    },
+    {
+      "title": "Un SATA débridé pour des SSD toujours plus rapides",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-sata-debride-pour-des-ssd-toujours-plus-rapides/",
+      "site": "mg"
+    },
+    {
+      "title": "Vous avez aimé VVVVVV ? Vous devriez aimer The Last Rocket",
+      "date": "2011-08-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/vous-avez-aime-vvvvvv-vous-devriez-aimer-the-last-rocket/",
+      "site": "ig"
+    },
+    {
+      "title": "10.7.2 et iCloud : nouvelles versions pour les développeurs",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/10-7-2-et-icloud-nouvelles-versions-pour-les-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Pas de processeurs adaptés, pas de nouveaux Mac Pro",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-de-processeurs-adaptes-pas-de-nouveaux-mac-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Pas de special event le 7 septembre… mais un iPhone 4S en octobre ?",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pas-de-special-event-le-7-septembre-mais-un-iphone-4s-en-octobre/",
+      "site": "ig"
+    },
+    {
+      "title": "Photo Stats : des infographies avec vos photos",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/photo-stats-des-infographies-avec-vos-photos/",
+      "site": "ig"
+    },
+    {
+      "title": "Repose en paix, chère Streak 5",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/repose-en-paix-chere-streak-5/",
+      "site": "ig"
+    },
+    {
+      "title": "This is my next : le système des brevets US n'est pas en panne",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/this-is-my-next-le-systeme-des-brevets-us-nest-pas-en-panne/",
+      "site": "mg"
+    },
+    {
+      "title": "TSMC : le processeur Apple A6 en 3D, mais pas avant 2012",
+      "date": "2011-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tsmc-le-processeur-apple-a6-en-3d-mais-pas-avant-2012/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Newton, bon pied bon œil",
+      "date": "2011-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-newton-bon-pied-bon-oeil/",
+      "site": "ig"
+    },
+    {
+      "title": "Un nouveau kit pour monter deux disques dans un Mac mini 2011",
+      "date": "2011-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-nouveau-kit-pour-monter-deux-disques-dans-un-mac-mini-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "Une mise à jour d'XProtect éradique le malware BASH/QHost.WB",
+      "date": "2011-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-mise-a-jour-dxprotect-eradique-le-malware-bash-qhost-wb/",
+      "site": "mg"
+    },
+    {
+      "title": "Une offre de stage pour l'iPhone 5 chez Orange [MàJ]",
+      "date": "2011-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-offre-de-stage-pour-liphone-5-chez-orange-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "Retour sur la semaine d'actualité d'iGeneration",
+      "date": "2011-08-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/retour-sur-la-semaine-dactualite-digeneration-81244/",
+      "site": "ig"
+    },
+    {
+      "title": "Steve Jobs : la biographie prévue pour le 21 novembre 2011",
+      "date": "2011-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-la-biographie-prevue-pour-le-21-novembre-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "Un iPhone 4G LTE serait en test chez les opérateurs",
+      "date": "2011-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-iphone-4g-lte-serait-en-test-chez-les-operateurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Android : Motorola Defy+ et bootloader HTC",
+      "date": "2011-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-motorola-defy-et-bootloader-htc/",
+      "site": "ig"
+    },
+    {
+      "title": "Google-Motorola : analyse d'une acquisition risquée",
+      "date": "2011-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-motorola-analyse-dune-acquisition-risquee/",
+      "site": "ig"
+    },
+    {
+      "title": "Google-Motorola : une acquisition à double tranchant",
+      "date": "2011-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-motorola-une-acquisition-a-double-tranchant/",
+      "site": "mg"
+    },
+    {
+      "title": "Grid 4 et Grid 10 : le retour de Fusion Garage",
+      "date": "2011-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/grid-4-et-grid-10-le-retour-de-fusion-garage/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Lion 10.7.1 est disponible",
+      "date": "2011-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-10-7-1-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Android : Samsung embauche le leader de Cyanogen",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/android-samsung-embauche-le-leader-de-cyanogen/",
+      "site": "ig"
+    },
+    {
+      "title": "AutoCAD 2012 pour Mac conçu pour OS X Lion",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/autocad-2012-pour-mac-concu-pour-os-x-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "De la 4G LTE dans les Apple Store",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-la-4g-lte-dans-les-apple-store/",
+      "site": "ig"
+    },
+    {
+      "title": "HP commercialise le Pre 3 en Europe",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-commercialise-le-pre-3-en-europe/",
+      "site": "ig"
+    },
+    {
+      "title": "HP TouchPad : peut mieux faire",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-touchpad-peut-mieux-faire/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 5 : précommande le 30 septembre, lancement le 7 octobre ?",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-5-precommande-le-30-septembre-lancement-le-7-octobre/",
+      "site": "ig"
+    },
+    {
+      "title": "Kagi : controverse autour d'une mise à jour de VisualHub",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kagi-controverse-autour-dune-mise-a-jour-de-visualhub/",
+      "site": "mg"
+    },
+    {
+      "title": "Labo : aperçu de deux coques iPad 2 compatibles Smart Cover",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/labo-apercu-de-deux-coques-ipad-2-compatibles-smart-cover/",
+      "site": "ig"
+    },
+    {
+      "title": "Nintendo : une Wii plus petite et moins chère pour Noël",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nintendo-une-wii-plus-petite-et-moins-chere-pour-noel/",
+      "site": "ig"
+    },
+    {
+      "title": "Orange annonce la distribution de l'iPad 2 3G en Belgique et en Suisse",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-annonce-la-distribution-de-lipad-2-3g-en-belgique-et-en-suisse/",
+      "site": "ig"
+    },
+    {
+      "title": "PSP E-1000 : Sony présente une nouvelle PSP",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/psp-e-1000-sony-presente-une-nouvelle-psp/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de deux coques compatibles Smart Cover pour iPad 2",
+      "date": "2011-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-deux-coques-compatibles-smart-cover-pour-ipad-2/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Mac mini mi-2011 Core i5 bicœur 2,3 GHz",
+      "date": "2011-08-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-mini-mi-2011-core-i5-bicoeur-2-3-ghz/",
+      "site": "mg"
+    },
+    {
+      "title": "Commotion : un projet d'Internet décentralisé",
+      "date": "2011-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/commotion-un-projet-dinternet-decentralise/",
+      "site": "mg"
+    },
+    {
+      "title": "Le Financial Times bouté hors de l'App Store",
+      "date": "2011-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-financial-times-boute-hors-de-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Lodsys s'épuise",
+      "date": "2011-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lodsys-sepuise/",
+      "site": "ig"
+    },
+    {
+      "title": "Presse en ligne : la CNN achète Zite",
+      "date": "2011-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/presse-en-ligne-la-cnn-achete-zite/",
+      "site": "ig"
+    },
+    {
+      "title": "USB 3 et eSATA pour le Storeva SilverDrive U3 Plus",
+      "date": "2011-08-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/usb-3-et-esata-pour-le-storeva-silverdrive-u3-plus/",
+      "site": "mg"
+    },
+    {
+      "title": "Apps : Tweetbot, Tweetings, Camera+",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apps-tweetbot-tweetings-camera/",
+      "site": "ig"
+    },
+    {
+      "title": "Beatles : les no. 1 en précommande",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/beatles-les-no-1-en-precommande/",
+      "site": "ig"
+    },
+    {
+      "title": "Des Apple Store plus symétriques",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-apple-store-plus-symetriques/",
+      "site": "mg"
+    },
+    {
+      "title": "HP Touchpad : le poulet sans tête [MàJ]",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hp-touchpad-le-poulet-sans-tete-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "iTunes Match : le faux débat du streaming",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-match-le-faux-debat-du-streaming/",
+      "site": "ig"
+    },
+    {
+      "title": "James Gosling : le père de Java quitte Google",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/james-gosling-le-pere-de-java-quitte-google/",
+      "site": "mg"
+    },
+    {
+      "title": "Nisus Writer est compatible Lion",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nisus-writer-est-compatible-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "SA-NS500 : un système sonore AirPlay chez Sony",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sa-ns500-un-systeme-sonore-airplay-chez-sony/",
+      "site": "ig"
+    },
+    {
+      "title": "Tablettes Android : Sony S, Sony P, HTC Jetstream",
+      "date": "2011-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tablettes-android-sony-s-sony-p-htc-jetstream/",
+      "site": "ig"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

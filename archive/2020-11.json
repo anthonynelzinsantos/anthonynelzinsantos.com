@@ -2,7 +2,104 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Keylifornia Sunset",
+      "date": "2020-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/keylifornia-sunset/",
+      "site": "mzd"
+    },
+    {
+      "title": "Seth Etter sur l’écriture sans distractions",
+      "date": "2020-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/seth-etter/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le guide de macOS Big Sur",
+      "date": "2020-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/guide-big-sur/",
+      "site": "mzd"
+    },
+    {
+      "title": "M1 : le MacBook Air, le MacBook Pro 13\" et le Mac mini adoptent les processeurs Apple Silicon",
+      "date": "2020-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/m1-le-macbook-air-le-macbook-pro-13-et-le-mac-mini-adoptent-les-processeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (11)",
+      "date": "2020-11-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-11/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple reconnait officiellement les services de location et d’hébergement de Mac",
+      "date": "2020-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-reconnait-officiellement-les-services-de-location-et-dhebergement-de-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Coup d’œil sur le petit iPhone 12 mini et l’énorme iPhone 12 Pro Max",
+      "date": "2020-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/coup-doeil-sur-le-petit-iphone-12-mini-et-lenorme-iphone-12-pro-max/",
+      "site": "mg"
+    },
+    {
+      "title": "Lentement (15)",
+      "date": "2020-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-15/",
+      "site": "mzd"
+    },
+    {
+      "title": "Antidote+ : un abonnement (optionnel) pour définir et corriger sur tous les appareils",
+      "date": "2020-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-un-abonnement-optionnel-pour-definir-et-corriger-sur-tous-les-appareils/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple M1 : une transition (presque) invisible mais (très) sensible",
+      "date": "2020-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-m1-une-transition-presque-invisible-mais-tres-sensible/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook M1 : jusqu’à cinq écrans externes avec un adaptateur DisplayLink",
+      "date": "2020-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-m1-jusqua-cinq-ecrans-externes-avec-un-adaptateur-displaylink/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l’iPhone 12 Pro Max : l’iPhone des photographes",
+      "date": "2020-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-liphone-12-pro-max-liphone-des-photographes/",
+      "site": "ig"
+    },
+    {
+      "title": "Wacom : un pilote pour macOS Big Sur, mais pas encore pour les Mac M1",
+      "date": "2020-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wacom-un-pilote-pour-macos-big-sur-mais-pas-encore-pour-les-mac-m1/",
+      "site": "mg"
+    },
+    {
+      "title": "La Part-Dieu : le succès d’un échec",
+      "date": "2020-11-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/delfante-part/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sécurité partout, liberté nulle part",
+      "date": "2020-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/securite-partout/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Gigabyte Aero 17 HDR : l’anti MacBook Pro",
+      "date": "2020-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-gigabyte-aero-17-hdr-lanti-macbook-pro/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

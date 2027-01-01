@@ -395,7 +395,194 @@
     }
   ],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Résultats financiers d'Apple au T2 2024 : Noël au balcon, Pâques au tison",
+      "date": "2024-05-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-financiers-dapple-au-t2-2024-noel-au-balcon-paques-au-tison/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone : le casse-tête chinois d’Apple",
+      "date": "2024-05-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-le-casse-tete-chinois-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 16 : Apple affine l’anneau MagSafe",
+      "date": "2024-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-16-apple-affine-lanneau-magsafe/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple présente le plus grand des iPad Air et le plus fin des iPad Pro",
+      "date": "2024-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-presente-le-plus-grand-des-ipad-air-et-le-plus-fin-des-ipad-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "Logic Pro 2 met un bassiste et un pianiste robotiques dans votre iPad",
+      "date": "2024-05-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/logic-pro-2-met-un-bassiste-et-un-pianiste-robotiques-dans-votre-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Beats Solo 4 : un excellent casque… pour 2019",
+      "date": "2024-05-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-beats-solo-4-un-excellent-casque-pour-2019/",
+      "site": "wg"
+    },
+    {
+      "title": "Les tiktokeurs entrent dans le dictionnaire",
+      "date": "2024-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-tiktokeurs-entrent-dans-le-dictionnaire/",
+      "site": "ig"
+    },
+    {
+      "title": "Test du Nabu Casa Home Assistant Green : la domotique (presque) pour les nuls",
+      "date": "2024-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-nabu-casa-home-assistant-green-la-domotique-presque-pour-les-nuls/",
+      "site": "ig"
+    },
+    {
+      "title": "Aux États-Unis, Apple TV+ et Netflix dans un même bundle avec Peacock",
+      "date": "2024-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/aux-etats-unis-apple-tv-et-netflix-dans-un-meme-bundle-avec-peacock/",
+      "site": "ig"
+    },
+    {
+      "title": "IA : Claude parle français pour mieux concurrencer ChatGPT",
+      "date": "2024-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ia-claude-parle-francais-pour-mieux-concurrencer-chatgpt/",
+      "site": "mg"
+    },
+    {
+      "title": "Les enceintes Denon HEOS gagnent la fonctionnalité « Dis Siri » embarquée",
+      "date": "2024-05-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-enceintes-denon-heos-gagnent-la-fonctionnalite-dis-siri-embarquee/",
+      "site": "ig"
+    },
+    {
+      "title": "Les nouveaux iPad Air et iPad Pro peuvent arrêter leur charge à 80 %",
+      "date": "2024-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-nouveaux-ipad-air-et-ipad-pro-peuvent-arreter-leur-charge-a-80/",
+      "site": "ig"
+    },
+    {
+      "title": "Tado adopte Matter et Thread avec une gamme domotique classée X",
+      "date": "2024-05-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tado-adopte-matter-et-thread-avec-une-gamme-domotique-classee-x/",
+      "site": "ig"
+    },
+    {
+      "title": "/e/OS passe la deuxième pour mieux dégoogliser Android",
+      "date": "2024-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/e-os-passe-la-deuxieme-pour-mieux-degoogliser-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Cartes IGN veut vous faire découvrir la France « autrement »",
+      "date": "2024-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/cartes-ign-veut-vous-faire-decouvrir-la-france-autrement/",
+      "site": "ig"
+    },
+    {
+      "title": "Pourquoi mettre macOS sur un iPad, alors que les Mac-users utilisent tous iPadOS ?",
+      "date": "2024-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pourquoi-mettre-macos-sur-un-ipad-alors-que-les-mac-users-utilisent-tous-ipados/",
+      "site": "ig"
+    },
+    {
+      "title": "Thunderbolt Share : les PC s’enfilent avec un câble",
+      "date": "2024-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/thunderbolt-share-les-pc-senfilent-avec-un-cable/",
+      "site": "mg"
+    },
+    {
+      "title": "5G : Orange perd son procès pour pratiques commerciales trompeuses contre Free",
+      "date": "2024-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/5g-orange-perd-son-proces-pour-pratiques-commerciales-trompeuses-contre-free/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple abandonne son programme de développement gratuit pour les étudiants",
+      "date": "2024-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-abandonne-son-programme-de-developpement-gratuit-pour-les-etudiants/",
+      "site": "ig"
+    },
+    {
+      "title": "LG remballe sa télé enroulable",
+      "date": "2024-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lg-remballe-sa-tele-enroulable/",
+      "site": "ig"
+    },
+    {
+      "title": "Winamp passe en open source… avant de trépasser ?",
+      "date": "2024-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/winamp-passe-en-open-source-avant-de-trepasser/",
+      "site": "mg"
+    },
+    {
+      "title": "AirTags : un nouveau modèle plus précis en 2025",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/airtags-un-nouveau-modele-plus-precis-en-2025/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple restreint le développement des navigateurs tiers à l’Union européenne",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-restreint-le-developpement-des-navigateurs-tiers-a-lunion-europeenne/",
+      "site": "ig"
+    },
+    {
+      "title": "Chine : Apple multiplie les rabais pour mieux concurrencer Huawei",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/chine-apple-multiplie-les-rabais-pour-mieux-concurrencer-huawei/",
+      "site": "ig"
+    },
+    {
+      "title": "Du titane rose pour l’iPhone 16 Pro",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/du-titane-rose-pour-liphone-16-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "L’iPad Pro M4 passe sous le bistouri d’iFixit",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lipad-pro-m4-passe-sous-le-bistouri-difixit/",
+      "site": "mg"
+    },
+    {
+      "title": "M4 : le Mac Studio et le Mac Pro attendront",
+      "date": "2024-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/m4-le-mac-studio-et-le-mac-pro-attendront/",
+      "site": "mg"
+    },
+    {
+      "title": "Avec la DC-1, Daylight veut « désinventer » lʼordinateur",
+      "date": "2024-05-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/avec-la-dc-1-daylight-veut-desinventer-l-ordinateur/",
+      "site": "ig"
+    },
+    {
+      "title": "The Pearl Myuki : Cabasse vient chasser sur les terres de Devialet",
+      "date": "2024-05-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/the-pearl-myuki-cabasse-vient-chasser-sur-les-terres-de-devialet/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l’iPad Pro 11” M4 : qu’est-ce qu’un iPad ?",
+      "date": "2024-05-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lipad-pro-11-m4-quest-ce-quun-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "« What If…? » : une expérience immersive place l’univers de Marvel dans le Vision Pro",
+      "date": "2024-05-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/what-if-une-experience-immersive-place-lunivers-de-marvel-dans-le-vision-pro/",
+      "site": "wg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -2,7 +2,152 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "De l’idée de Linux",
+      "date": "2018-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/idee-linux/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le web, source d’obsolescence trop souvent ignorée",
+      "date": "2018-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-web-source-dobsolescence-trop-souvent-ignoree/",
+      "site": "mg"
+    },
+    {
+      "title": "Mondly : une application d’apprentissage des langues entre Duolingo et Babbel",
+      "date": "2018-07-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mondly-une-application-dapprentissage-des-langues-entre-duolingo-et-babbel/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple lâche la nouvelle application Shortcuts dans la nature",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-lache-la-nouvelle-application-shortcuts-dans-la-nature/",
+      "site": "ig"
+    },
+    {
+      "title": "Après avoir vendu plus de 19 millions d’enceintes, Sonos veut entrer en bourse",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apres-avoir-vendu-plus-de-19-millions-denceintes-sonos-veut-entrer-en-bourse/",
+      "site": "ig"
+    },
+    {
+      "title": "Des AirPods aux couleurs de l’Apple IIe… à 399 $",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-airpods-aux-couleurs-de-lapple-iie-a-399/",
+      "site": "mg"
+    },
+    {
+      "title": "Des progrès de la recherche sur la charge rapide des batteries",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/progres-batteries/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du transhumanisme comme millénarisme libertarien",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/transhumanisme-millenarisme/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Mojave : la deuxième bêta publique est disponible",
+      "date": "2018-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-mojave-la-deuxieme-beta-publique-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "Pourquoi encore acheter un MacBook Air en 2018",
+      "date": "2018-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pourquoi-encore-acheter-un-macbook-air-en-2018/",
+      "site": "mg"
+    },
+    {
+      "title": "The Pencil Perfect: The Untold Story of a Cultural Icon",
+      "date": "2018-07-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/weaver-pencil/",
+      "site": "mzd"
+    },
+    {
+      "title": "Faire la loi",
+      "date": "2018-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bekmezian-loi/",
+      "site": "mzd"
+    },
+    {
+      "title": "eGPU : Apple et Blackmagic collaborent sur une carte graphique externe",
+      "date": "2018-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/egpu-apple-et-blackmagic-collaborent-sur-une-carte-graphique-externe/",
+      "site": "mg"
+    },
+    {
+      "title": "L’APR belge Switch ferme l’une de ses boutiques",
+      "date": "2018-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lapr-belge-switch-ferme-lune-de-ses-boutiques/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro 2018 : « Dis Siri » arrive sur Mac",
+      "date": "2018-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2018-dis-siri-arrive-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple soutient le fonds Malala au Brésil",
+      "date": "2018-07-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-soutient-le-fonds-malala-au-bresil/",
+      "site": "mg"
+    },
+    {
+      "title": "Test des objectifs photo Rhinoshield",
+      "date": "2018-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-des-objectifs-photo-rhinoshield/",
+      "site": "ig"
+    },
+    {
+      "title": "MacBook Pro 2018 : un clavier plus agréable et moins bruyant",
+      "date": "2018-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2018-un-clavier-plus-agreable-et-moins-bruyant/",
+      "site": "mg"
+    },
+    {
+      "title": "MacBook Pro : les 13 pouces de 2018 aussi puissants que les 15 pouces de 2017",
+      "date": "2018-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-les-13-pouces-de-2018-aussi-puissants-que-les-15-pouces-de-2017/",
+      "site": "mg"
+    },
+    {
+      "title": "Trois solutions pour remplacer la Time Capsule",
+      "date": "2018-07-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/trois-solutions-pour-remplacer-la-time-capsule/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’oubli comme condition du souvenir",
+      "date": "2018-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/oubli-memoire/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du Moyen-Âge du web",
+      "date": "2018-07-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/web-moyen-age/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la (future) pénurie (présumée) de cobalt",
+      "date": "2018-07-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/penurie-cobalt/",
+      "site": "mzd"
+    },
+    {
+      "title": "Résultats financiers T3 2018 : nouveau record grâce aux ventes d’iPhone X",
+      "date": "2018-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-financiers-t3-2018-nouveau-record-grace-aux-ventes-diphone-x/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

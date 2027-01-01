@@ -33,7 +33,7 @@ One JSON file per month, `archive/<YYYY-MM>.json`, with one shelf per source:
 | `films`                                | Letterboxd            | `harvest-letterboxd.mjs` |
 | `shows`                                | Serializd             | `harvest-serializd.mjs`  |
 | `contributions`                        | GitHub                | `harvest-github.mjs`     |
-| `dispatches`, `architypes`, `episodes` | RSS feeds             | `harvest-feeds.mjs`      |
+| `articles`, `architypes`, `episodes`   | RSS feeds             | `harvest-feeds.mjs`      |
 
 The shelf order is set once, in `SHELVES` in `scripts/lib.mjs`, and mirrored in `layouts/_partials/tally-order.html`. If i reorder one, i reorder both.
 
@@ -45,7 +45,7 @@ Harvesters can be re-run safely: the same item on the same day is never counted 
 LASTFM_API_KEY=… LASTFM_USER=…  node scripts/harvest-lastfm.mjs
 LETTERBOXD_USER=…               node scripts/harvest-letterboxd.mjs
 node scripts/harvest-serializd.mjs
-node scripts/harvest-feeds.mjs                       # or: dispatches | architypes | episodes
+node scripts/harvest-feeds.mjs                       # or: articles | architypes | episodes
 node scripts/harvest-github.mjs                      # or: 2011 2012 … (one year at a time)
 node scripts/harvest-storygraph.mjs ~/Downloads/export.csv
 node scripts/harvest-viaduct.mjs ~/Downloads/viaduct-trips.csv
@@ -56,6 +56,7 @@ Last.fm and Letterboxd also take a full export (a CSV, a folder) as an argument,
 
 Things to know:
 
+- **Only Z1NZ0L1N articles are harvested.** Those from métro[zen]dodo, Cartel Mère, Moka Moka, MacGeneration, iGeneration and WatchGeneration were imported once, from [4RCH1V3](https://github.com/anthonynelzinsantos/4rch1v3.z1nz0l1n.com).
 - **StoryGraph has no API.** Books only arrive from a CSV i pass by hand.
 - **Viaduct has no API either.** Trains arrive from a full CSV export i pass by hand. Lyon (Puschendorf and Langenzenn in 2003) and stops under two hours don't count as visits, and planned or undated trips are left out. To change a month's train line, i copy it below the generated block and edit it: mine then replaces the generated one. `villes` is filled in from the trips, and a higher number i typed stays.
 - **Serializd has no official API.** The harvester uses the one its own apps use, so it can break without notice. It logs seasons: a month says "j’ai vu la saison 2 de _Severance_", a season marked as a rewatch says "j’ai revu", and the counter counts shows, not seasons.

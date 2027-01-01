@@ -710,7 +710,170 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Deux cordes à mon arc",
+      "date": "2023-05-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-31/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les réparateurs WeFix du groupe Fnac Darty ne sont plus agréés Apple",
+      "date": "2023-05-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-reparateurs-wefix-du-groupe-fnac-darty-ne-sont-plus-agrees-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "The Browser Company se met au défi de porter Arc sur Windows avec Swift et Visual Studio Code",
+      "date": "2023-05-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/the-browser-company-se-met-au-defi-de-porter-arc-sur-windows-avec-swift-et/",
+      "site": "mg"
+    },
+    {
+      "title": "Qobuz : « nous voulons être vraiment internationaux »",
+      "date": "2023-05-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qobuz-nous-voulons-etre-vraiment-internationaux/",
+      "site": "ig"
+    },
+    {
+      "title": "HomeKit : ces problèmes que la nouvelle architecture ne résout pas",
+      "date": "2023-05-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/homekit-ces-problemes-que-la-nouvelle-architecture-ne-resout-pas/",
+      "site": "ig"
+    },
+    {
+      "title": "Kono : un minuteur connecté pour la méthode Pomodoro",
+      "date": "2023-05-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kono-un-minuteur-connecte-pour-la-methode-pomodoro/",
+      "site": "mg"
+    },
+    {
+      "title": "BBEdit fête son trentième anniversaire avec une promo",
+      "date": "2023-05-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bbedit-fete-son-trentieme-anniversaire-avec-une-promo/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment la machine Apple pourrait se gripper",
+      "date": "2023-05-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-la-machine-apple-pourrait-se-gripper/",
+      "site": "mg"
+    },
+    {
+      "title": "Je veux le.top : quelles sont les meilleures enceintes AirPlay ?",
+      "date": "2023-05-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/je-veux-le-top-quelles-sont-les-meilleures-enceintes-airplay/",
+      "site": "ig"
+    },
+    {
+      "title": "Nik Collection : DxO passe la sixième pour accélérer les retouches photographiques",
+      "date": "2023-05-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nik-collection-dxo-passe-la-sixieme-pour-accelerer-les-retouches-photographiques/",
+      "site": "mg"
+    },
+    {
+      "title": "Drobo disparait, StorCentric poursuit le développement de Nexsan et Retrospect 🆕",
+      "date": "2023-05-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/drobo-disparait-storcentric-poursuit-le-developpement-de-nexsan-et-retrospect/",
+      "site": "mg"
+    },
+    {
+      "title": "Une histoire toujours pas mûre",
+      "date": "2023-05-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mcnish-signal/",
+      "site": "mzd"
+    },
+    {
+      "title": "Un iPod en 2023 : commander un « nouvel » iPod entièrement customisé",
+      "date": "2023-05-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ipod-en-2023-commander-un-nouvel-ipod-entierement-customise/",
+      "site": "ig"
+    },
+    {
+      "title": "Un iPod en 2023 : l’étonnant iPod mini",
+      "date": "2023-05-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ipod-en-2023-letonnant-ipod-mini/",
+      "site": "ig"
+    },
+    {
+      "title": "Cafés Tchanqué — L’aventurier",
+      "date": "2023-05-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/cafes-tchanque-aventure/",
+      "site": "mk"
+    },
+    {
+      "title": "Aperçu de Final Cut Pro pour iPad",
+      "date": "2023-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-de-final-cut-pro-pour-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Un iPod en 2023 : l’épineuse gestion de la discothèque",
+      "date": "2023-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ipod-en-2023-lepineuse-gestion-de-la-discotheque/",
+      "site": "ig"
+    },
+    {
+      "title": "Un iPod en 2023 : notre série au complet pour les membres du Club iGen",
+      "date": "2023-05-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-ipod-en-2023-notre-serie-au-complet-pour-les-membres-du-club-igen/",
+      "site": "ig"
+    },
+    {
+      "title": "Netflix lance déjà la chasse aux comptes partagés",
+      "date": "2023-05-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/netflix-lance-deja-la-chasse-aux-comptes-partages/",
+      "site": "ig"
+    },
+    {
+      "title": "Un site en transition",
+      "date": "2023-05-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/site-transition/",
+      "site": "mzd"
+    },
+    {
+      "title": "Achats en ligne : la Commission européenne veut simplifier les procédures douanières pour éviter les surprises à la livraison",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/achats-en-ligne-la-commission-europeenne-veut-simplifier-les-procedures/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple avait-elle prévu des chargeurs MagSafe colorés ?",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-avait-elle-prevu-des-chargeurs-magsafe-colores/",
+      "site": "ig"
+    },
+    {
+      "title": "Astropad Darkboard : le support pour les dessinateurs transforme maintenant l’iPad en iMac",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astropad-darkboard-le-support-pour-les-dessinateurs-transforme-maintenant-lipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Le ver est dans la noix",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/redondo-tempete/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test de la Sonos Era 300 : la première enceinte tierce compatible avec l’audio spatial sur Apple Music",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-sonos-era-300-la-premiere-enceinte-tierce-compatible-avec-laudio/",
+      "site": "ig"
+    },
+    {
+      "title": "WordPress fête son vingtième anniversaire",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wordpress-fete-son-vingtieme-anniversaire/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2023 : comme de par hasard, Apple lancera la reprise des Mac M2 le 5 juin",
+      "date": "2023-05-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2023-comme-de-par-hasard-apple-lancera-la-reprise-des-mac-m2-le-5-juin/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

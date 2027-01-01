@@ -2,7 +2,284 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "De la smartphonification du monde",
+      "date": "2018-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/smartphonification/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Mojave, dernière version compatible avec les apps 32 bits",
+      "date": "2018-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-mojave-derniere-version-compatible-avec-les-apps-32-bits/",
+      "site": "mg"
+    },
+    {
+      "title": "Mode sombre : des outils (et du travail) pour les développeurs",
+      "date": "2018-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mode-sombre-des-outils-et-du-travail-pour-les-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Sécurité : dans macOS Mojave, un notaire pour arrêter les frais",
+      "date": "2018-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/securite-dans-macos-mojave-un-notaire-pour-arreter-les-frais/",
+      "site": "mg"
+    },
+    {
+      "title": "Siri : « bientôt » une voix française « améliorée »",
+      "date": "2018-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/siri-bientot-une-voix-francaise-amelioree/",
+      "site": "ig"
+    },
+    {
+      "title": "Vie privée : Apple veut renforcer les mots de passe et clarifier les messages d’alerte",
+      "date": "2018-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vie-privee-apple-veut-renforcer-les-mots-de-passe-et-clarifier-les-messages/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment prononcer macOS Mojave ?",
+      "date": "2018-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-prononcer-macos-mojave/",
+      "site": "mg"
+    },
+    {
+      "title": "USDZ : un format d'archive pour partager les ressources 3D et AR",
+      "date": "2018-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/usdz-un-format-darchive-pour-partager-les-ressources-3d-et-ar/",
+      "site": "wg"
+    },
+    {
+      "title": "WWDC 2018 : surfer sur l’Apple Watch, et autres nouveautés pour les développeurs web",
+      "date": "2018-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2018-surfer-sur-lapple-watch-et-autres-nouveautes-pour-les-developpeurs-web/",
+      "site": "mg"
+    },
+    {
+      "title": "« Marzipan » : Apple veut-elle fusionner iOS et macOS ?",
+      "date": "2018-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/marzipan-apple-veut-elle-fusionner-ios-et-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Today at Apple : de mini-sessions WWDC dans les boutiques Apple",
+      "date": "2018-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/today-at-apple-de-mini-sessions-wwdc-dans-les-boutiques-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2018 : le récap’ des nouveautés d’iOS 12",
+      "date": "2018-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/wwdc-2018-le-recap-des-nouveautes-dios-12/",
+      "site": "ig"
+    },
+    {
+      "title": "WWDC 2018 : le récap’ des nouveautés de macOS Mojave",
+      "date": "2018-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2018-le-recap-des-nouveautes-de-macos-mojave/",
+      "site": "mg"
+    },
+    {
+      "title": "WWDC 2018 : le récap’ des nouveautés de watchOS 5",
+      "date": "2018-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/wwdc-2018-le-recap-des-nouveautes-de-watchos-5/",
+      "site": "wg"
+    },
+    {
+      "title": "Du travail au XXIe siècle",
+      "date": "2018-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/role-travail/",
+      "site": "mzd"
+    },
+    {
+      "title": "Un script pour passer de Pelican à Hugo",
+      "date": "2018-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/migration-pelican-hugo/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple veut faire d’Apple Pay la solution de paiement par défaut des apps et des sites",
+      "date": "2018-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-veut-faire-dapple-pay-la-solution-de-paiement-par-defaut-des-apps-et-des/",
+      "site": "ig"
+    },
+    {
+      "title": "Non, Apple n’a pas ouvert la NFC de l’iPhone avec iOS 12",
+      "date": "2018-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/non-apple-na-pas-ouvert-la-nfc-de-liphone-avec-ios-12/",
+      "site": "ig"
+    },
+    {
+      "title": "Qu’est-ce qui est mieux qu’un HomePod ? Deux HomePod !",
+      "date": "2018-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quest-ce-qui-est-mieux-quun-homepod-deux-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment configurer le HomePod",
+      "date": "2018-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-configurer-le-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment configurer une paire stéréo de HomePod",
+      "date": "2018-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-configurer-une-paire-stereo-de-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment contrôler votre HomePod depuis votre iPhone",
+      "date": "2018-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-controler-votre-homepod-depuis-votre-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’effet des AirPods sur les normes sociales",
+      "date": "2018-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/airpods-normes/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment améliorer le placement (et la qualité sonore) du HomePod",
+      "date": "2018-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-ameliorer-le-placement-et-la-qualite-sonore-du-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Des limites de la paléoclimatologie",
+      "date": "2018-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/climat-miocene/",
+      "site": "mzd"
+    },
+    {
+      "title": "Comment (dés)activer les « requêtes personnelles » sur le HomePod",
+      "date": "2018-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-des-activer-les-requetes-personnelles-sur-le-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment mettre à jour votre HomePod",
+      "date": "2018-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-mettre-a-jour-votre-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment se réveiller avec le HomePod",
+      "date": "2018-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-se-reveiller-avec-le-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "De l’outil informatique",
+      "date": "2018-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/outil-informatique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple lance un programme de réparation du clavier des MacBook et MacBook Pro",
+      "date": "2018-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-lance-un-programme-de-reparation-du-clavier-des-macbook-et-macbook-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment contrôler votre HomePod depuis votre Mac et iTunes",
+      "date": "2018-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-controler-votre-homepod-depuis-votre-mac-et-itunes/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment remettre le HomePod à zéro",
+      "date": "2018-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-remettre-le-homepod-a-zero/",
+      "site": "ig"
+    },
+    {
+      "title": "Figma, l’outil collaboratif de conception d’interfaces, passe la troisième",
+      "date": "2018-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/figma-loutil-collaboratif-de-conception-dinterfaces-passe-la-troisieme/",
+      "site": "mg"
+    },
+    {
+      "title": "Minima : un smartphone (vraiment) de poche",
+      "date": "2018-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/minima-un-smartphone-vraiment-de-poche/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment partager le HomePod avec votre famille et vos amis (ou pas)",
+      "date": "2018-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-partager-le-homepod-avec-votre-famille-et-vos-amis-ou-pas/",
+      "site": "ig"
+    },
+    {
+      "title": "Recharge sans fil de l'iPhone : le piège des chargeurs à 7,5 W",
+      "date": "2018-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/recharge-sans-fil-de-liphone-le-piege-des-chargeurs-a-7-5-w/",
+      "site": "ig"
+    },
+    {
+      "title": "Ce qui (ne) manque (pas) à iCloud Drive",
+      "date": "2018-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ce-qui-ne-manque-pas-a-icloud-drive/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment (dés)activer l’historique d’écoute sur le HomePod",
+      "date": "2018-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-des-activer-lhistorique-decoute-sur-le-homepod/",
+      "site": "ig"
+    },
+    {
+      "title": "L’homme nu",
+      "date": "2018-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/dugain-homme/",
+      "site": "mzd"
+    },
+    {
+      "title": "MacBook Pro 2018 : pas de nouvelles, bonne nouvelle ?",
+      "date": "2018-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macbook-pro-2018-pas-de-nouvelles-bonne-nouvelle/",
+      "site": "mg"
+    },
+    {
+      "title": "Des « nouvelles » technologies",
+      "date": "2018-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/nouvelles-technologies/",
+      "site": "mzd"
+    },
+    {
+      "title": "San Francisco : Apple révise sa police système",
+      "date": "2018-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/san-francisco-apple-revise-sa-police-systeme/",
+      "site": "mg"
+    },
+    {
+      "title": "UIKit sur Mac : l’avis des développeurs sur le projet Marzipan",
+      "date": "2018-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/uikit-sur-mac-lavis-des-developpeurs-sur-le-projet-marzipan/",
+      "site": "mg"
+    },
+    {
+      "title": "Andromeda : la rumeur dessine la tablette pliable de Microsoft",
+      "date": "2018-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/andromeda-la-rumeur-dessine-la-tablette-pliable-de-microsoft/",
+      "site": "ig"
+    },
+    {
+      "title": "Des forêts urbaines",
+      "date": "2018-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/foret-urbaine/",
+      "site": "mzd"
+    },
+    {
+      "title": "Yeti : Google planche sur un service de jeux vidéo en streaming",
+      "date": "2018-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/yeti-google-planche-sur-un-service-de-jeux-video-en-streaming/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

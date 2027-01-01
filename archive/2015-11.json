@@ -325,7 +325,170 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "À vot’ bon cœur",
+      "date": "2015-11-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/twitter-coeur/",
+      "site": "mzd"
+    },
+    {
+      "title": "La librairie est le plus long fleuve du monde",
+      "date": "2015-11-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/amazon-librairie/",
+      "site": "mzd"
+    },
+    {
+      "title": "Manuscripts : un nouvel éditeur de texte pour les universitaires",
+      "date": "2015-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/manuscripts-un-nouvel-editeur-de-texte-pour-les-universitaires/",
+      "site": "mg"
+    },
+    {
+      "title": "Écrire vite",
+      "date": "2015-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ecrire-vite/",
+      "site": "mzd"
+    },
+    {
+      "title": "A9X : l'iPad Pro aussi puissant qu'un MacBook Pro Retina",
+      "date": "2015-11-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/a9x-lipad-pro-aussi-puissant-quun-macbook-pro-retina/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple Pay : des paiements d'utilisateur à utilisateur en 2016",
+      "date": "2015-11-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-pay-des-paiements-dutilisateur-a-utilisateur-en-2016/",
+      "site": "ig"
+    },
+    {
+      "title": "Pages, Keynote, et Numbers améliorent leur compatibilité Microsoft Office",
+      "date": "2015-11-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pages-keynote-et-numbers-ameliorent-leur-compatibilite-microsoft-office/",
+      "site": "mg"
+    },
+    {
+      "title": "Moxiware commercialise une station d'accueil… pour l'Apple Pencil",
+      "date": "2015-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/moxiware-commercialise-une-station-daccueil-pour-lapple-pencil/",
+      "site": "ig"
+    },
+    {
+      "title": "Prise en main de l'Apple Pencil pour iPad Pro",
+      "date": "2015-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/prise-en-main-de-lapple-pencil-pour-ipad-pro/",
+      "site": "ig"
+    },
+    {
+      "title": "Antidote 9 : Mysoft met à jour son glossaire médical",
+      "date": "2015-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/antidote-9-mysoft-met-a-jour-son-glossaire-medical/",
+      "site": "mg"
+    },
+    {
+      "title": "Philips Hue : comment passer au pont HomeKit",
+      "date": "2015-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/philips-hue-comment-passer-au-pont-homekit/",
+      "site": "ig"
+    },
+    {
+      "title": "Vive la République, vive la France",
+      "date": "2015-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/vive-la-republique-vive-la-france/",
+      "site": "mzd"
+    },
+    {
+      "title": "Withings officialise la nouvelle Activité Steel",
+      "date": "2015-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/withings-officialise-la-nouvelle-activite-steel/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l’Apple Pencil",
+      "date": "2015-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lapple-pencil/",
+      "site": "ig"
+    },
+    {
+      "title": "25 : Apple Music et Spotify privés du nouvel album d’Adele",
+      "date": "2015-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/25-apple-music-et-spotify-prives-du-nouvel-album-dadele/",
+      "site": "ig"
+    },
+    {
+      "title": "Aurora HDR : Macphun et Trey Ratcliff font de la HDR sur Mac",
+      "date": "2015-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/aurora-hdr-macphun-et-trey-ratcliff-font-de-la-hdr-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Google s’attaque au marché du cloud professionnel",
+      "date": "2015-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/google-sattaque-au-marche-du-cloud-professionnel/",
+      "site": "mg"
+    },
+    {
+      "title": "iPad Pro ne répondant plus : Apple « enquête »",
+      "date": "2015-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-pro-ne-repondant-plus-apple-enquete/",
+      "site": "ig"
+    },
+    {
+      "title": "25 : Apple Music ne diffusera pas le nouvel album d’Adele",
+      "date": "2015-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/25-apple-music-ne-diffusera-pas-le-nouvel-album-dadele/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X El Capitan : comment SIP parachève la politique sécuritaire d’Apple",
+      "date": "2015-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-el-capitan-comment-sip-paracheve-la-politique-securitaire-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Perfect : du Swift « côté serveur »",
+      "date": "2015-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/perfect-du-swift-cote-serveur/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Zeppelin Wireless de Bowers & Wilkins",
+      "date": "2015-11-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-zeppelin-wireless-de-bowers-wilkins/",
+      "site": "ig"
+    },
+    {
+      "title": "iBooks Author Conference : une conférence rien que pour iBooks Author",
+      "date": "2015-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ibooks-author-conference-une-conference-rien-que-pour-ibooks-author/",
+      "site": "mg"
+    },
+    {
+      "title": "Phil Schiller pavoise",
+      "date": "2015-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/phil-schiller-pavoise/",
+      "site": "mg"
+    },
+    {
+      "title": "Test d’Antidote 9, a brand new correcteur orthographique",
+      "date": "2015-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-dantidote-9-a-brand-new-correcteur-orthographique/",
+      "site": "mg"
+    },
+    {
+      "title": "Apps iOS : les promotions du Black Friday",
+      "date": "2015-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apps-ios-les-promotions-du-black-friday/",
+      "site": "ig"
+    },
+    {
+      "title": "Apps OS X : les promotions du Black Friday",
+      "date": "2015-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apps-os-x-les-promotions-du-black-friday/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

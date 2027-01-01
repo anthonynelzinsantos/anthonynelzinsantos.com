@@ -2,7 +2,128 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Comment régler la réduction de bruit des AirPods Pro",
+      "date": "2019-11-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-regler-la-reduction-de-bruit-des-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Comment configurer les AirPods Pro sous macOS Catalina",
+      "date": "2019-11-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-configurer-les-airpods-pro-sous-macos-catalina/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment configurer les « boutons » des AirPods Pro",
+      "date": "2019-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-configurer-les-boutons-des-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Le câble audio Lightning vers minijack fonctionne dans les deux sens",
+      "date": "2019-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/le-cable-audio-lightning-vers-minijack-fonctionne-dans-les-deux-sens/",
+      "site": "wg"
+    },
+    {
+      "title": "Comment réaliser un test d’ajustement des embouts des AirPods Pro",
+      "date": "2019-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-realiser-un-test-dajustement-des-embouts-des-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "iPhone 11 : la navigation jusqu’à 50 % plus rapide grâce au Wi-Fi 6",
+      "date": "2019-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-11-la-navigation-jusqua-50-plus-rapide-grace-au-wi-fi-6/",
+      "site": "ig"
+    },
+    {
+      "title": "Répondre aux appels (et les refuser) avec les AirPods Pro",
+      "date": "2019-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/repondre-aux-appels-et-les-refuser-avec-les-airpods-pro/",
+      "site": "wg"
+    },
+    {
+      "title": "Small Fry : le livre de Lisa Brennan-Jobs traduit en français",
+      "date": "2019-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/small-fry-le-livre-de-lisa-brennan-jobs-traduit-en-francais/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment utiliser les AirPods Pro pour améliorer votre ouïe",
+      "date": "2019-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-utiliser-les-airpods-pro-pour-ameliorer-votre-ouie/",
+      "site": "wg"
+    },
+    {
+      "title": "Comment savoir qui vous appelle avec vos AirPods",
+      "date": "2019-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/comment-savoir-qui-vous-appelle-avec-vos-airpods/",
+      "site": "wg"
+    },
+    {
+      "title": "Des efforts de Google pour détruire le web ouvert",
+      "date": "2019-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/web-by-google/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Solo Pro : le casque supra-auriculaire le plus abouti de Beats",
+      "date": "2019-11-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-solo-pro-le-casque-supra-auriculaire-le-plus-abouti-de-beats/",
+      "site": "wg"
+    },
+    {
+      "title": "Ce que le MacBook Pro 16\" est… et n’est pas",
+      "date": "2019-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ce-que-le-macbook-pro-16-est-et-nest-pas/",
+      "site": "mg"
+    },
+    {
+      "title": "De l’incroyable hypocrisie d’OpenAI",
+      "date": "2019-11-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hypocrisie-openai/",
+      "site": "mzd"
+    },
+    {
+      "title": "Aperçu et premiers tests du MacBook Pro 16\" 2019",
+      "date": "2019-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-et-premiers-tests-du-macbook-pro-16-2019/",
+      "site": "mg"
+    },
+    {
+      "title": "Du choix de Firefox",
+      "date": "2019-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/choix-firefox/",
+      "site": "mzd"
+    },
+    {
+      "title": "Onze chiffres pour faire planter la recherche de macOS Catalina",
+      "date": "2019-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/onze-chiffres-pour-faire-planter-la-recherche-de-macos-catalina/",
+      "site": "mg"
+    },
+    {
+      "title": "Du découplage du progrès matériel et du progrès logiciel",
+      "date": "2019-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/decouplage-informatique/",
+      "site": "mzd"
+    },
+    {
+      "title": "Du problème Tim Berners-Lee",
+      "date": "2019-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/probleme-tbl/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les revendeurs Apple font aussi le Black Friday",
+      "date": "2019-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-revendeurs-apple-font-aussi-le-black-friday/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

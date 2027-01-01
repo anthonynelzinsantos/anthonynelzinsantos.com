@@ -5,7 +5,7 @@ monthName: "octobre"
 year: 2026
 date: "2026-10-01T12:00:00.000Z"
 month: "2026-10"
-tally: {"albums":44,"films":1,"séries":2,"contributions":63,"dispatches":1,"architypes":10,"villes":3}
+tally: {"albums":44,"films":1,"séries":2,"contributions":63,"articles":1,"architypes":10,"villes":3}
 photos:
   "2610-1.jpg": "Un tirage de Mateusz Urbanowicz."
   "2610-2.jpg": "Cela devrait nous tenir quelques… semaines ?"
@@ -31,7 +31,7 @@ photos:
 - [j’ai vu](https://letterboxd.com/z1nz0l1n/) _Splitsville_ de Michael Angelo Covino
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) les saisons 2 et 3 de _Ghosts_ et les saisons 1 à 4 de _Rick and Morty_
 - j’ai fait soixante-trois contributions sur [GitHub](https://github.com/anthonynelzinsantos)
-- j’ai publié un _dispatch_ sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
+- j’ai publié un article sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai publié dix architypes sur [_Architypes_](https://archityp.es/)
 - j’ai parcouru 1 188 km en train pour me rendre à Paris et Annecy
 <!-- archive:fin -->

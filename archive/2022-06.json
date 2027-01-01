@@ -30,7 +30,194 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Diabète : l’Apple Watch comme moniteur de glycémie en continu",
+      "date": "2022-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/diabete-lapple-watch-comme-moniteur-de-glycemie-en-continu/",
+      "site": "wg"
+    },
+    {
+      "title": "WWDC 2022 : l’iPhone devient une Apple Watch, l’iPad devient un Mac",
+      "date": "2022-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2022-liphone-devient-une-apple-watch-lipad-devient-un-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple décline le câble USB-C vers MagSafe 3 dans les coloris du MacBook Air",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-decline-le-cable-usb-c-vers-magsafe-3-dans-les-coloris-du-macbook-air/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 16 : Apple impose le « mode développeur » aux concepteurs d’applications",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-16-apple-impose-le-mode-developpeur-aux-concepteurs-dapplications/",
+      "site": "ig"
+    },
+    {
+      "title": "Keynote SOTU : Apple donne des devoirs d’été aux développeurs",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/keynote-sotu-apple-donne-des-devoirs-dete-aux-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (17)",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-17/",
+      "site": "mzd"
+    },
+    {
+      "title": "macOS Ventura virtualise les binaires x86 dans les machines virtuelles Apple Silicon",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-ventura-virtualise-les-binaires-x86-dans-les-machines-virtuelles-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "San Francisco : Apple étire et compresse ses polices",
+      "date": "2022-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/san-francisco-apple-etire-et-compresse-ses-polices/",
+      "site": "mg"
+    },
+    {
+      "title": "Push-to-talk : et si l’iPhone était un talkie-walkie ?",
+      "date": "2022-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/push-to-talk-et-si-liphone-etait-un-talkie-walkie/",
+      "site": "ig"
+    },
+    {
+      "title": "watchOS 9 : l’Apple Watch devient un pilulier numérique",
+      "date": "2022-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/watchos-9-lapple-watch-devient-un-pilulier-numerique/",
+      "site": "wg"
+    },
+    {
+      "title": "NFC : l’iPhone pourra lire la carte d’identité française… mais pas les cartes de paiement",
+      "date": "2022-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nfc-liphone-pourra-lire-la-carte-didentite-francaise-mais-pas-les-cartes-de/",
+      "site": "ig"
+    },
+    {
+      "title": "Passkeys : le futur sans mots de passe se conjugue au présent",
+      "date": "2022-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/passkeys-le-futur-sans-mots-de-passe-se-conjugue-au-present/",
+      "site": "mg"
+    },
+    {
+      "title": "Cafés Gonéo — Honduras Montecillos",
+      "date": "2022-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/goneo-honduras-montecillos/",
+      "site": "mk"
+    },
+    {
+      "title": "KEF présente de nouvelles enceintes LSX compatibles AirPlay 2",
+      "date": "2022-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kef-presente-de-nouvelles-enceintes-lsx-compatibles-airplay-2/",
+      "site": "ig"
+    },
+    {
+      "title": "App Intents : les applications sont pavées de bonnes intentions",
+      "date": "2022-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/app-intents-les-applications-sont-pavees-de-bonnes-intentions/",
+      "site": "ig"
+    },
+    {
+      "title": "Adobe veut inventer le futur de la création collaborative et immersive",
+      "date": "2022-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/adobe-veut-inventer-le-futur-de-la-creation-collaborative-et-immersive/",
+      "site": "mg"
+    },
+    {
+      "title": "After Steve: How Apple became a Trillion-Dollar Company and Lost Its Soul",
+      "date": "2022-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mickle-steve/",
+      "site": "mzd"
+    },
+    {
+      "title": "Fairphone Easy : plus vous gardez, moins vous payez",
+      "date": "2022-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fairphone-easy-plus-vous-gardez-moins-vous-payez/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 16 : un bon Plans pour les piétons",
+      "date": "2022-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-16-un-bon-plans-pour-les-pietons/",
+      "site": "ig"
+    },
+    {
+      "title": "Privacy Pass : Apple veut aussi la peau des CAPTCHAs",
+      "date": "2022-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/privacy-pass-apple-veut-aussi-la-peau-des-captchas/",
+      "site": "mg"
+    },
+    {
+      "title": "Ulysses passe aux tables",
+      "date": "2022-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ulysses-passe-aux-tables/",
+      "site": "mg"
+    },
+    {
+      "title": "Mini-test de l’adaptateur secteur 35 W d’Apple à double port USB-C",
+      "date": "2022-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-de-ladaptateur-secteur-35-w-dapple-a-double-port-usb-c/",
+      "site": "mg"
+    },
+    {
+      "title": "Moment présente un adaptateur anamorphique… pas pour iPhone",
+      "date": "2022-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/moment-presente-un-adaptateur-anamorphique-pas-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Café sans filtre",
+      "date": "2022-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/blondel-cafe/",
+      "site": "mzd"
+    },
+    {
+      "title": "Cafés Lugat — Mountains of the Moon",
+      "date": "2022-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/lugat-mountains-moon/",
+      "site": "mk"
+    },
+    {
+      "title": "Comment Spotlight et Safari court-circuitent Google",
+      "date": "2022-06-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-spotlight-et-safari-court-circuitent-google/",
+      "site": "mg"
+    },
+    {
+      "title": "Capture One maintenant disponible sur iPad",
+      "date": "2022-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/capture-one-maintenant-disponible-sur-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Les Cervantiades",
+      "date": "2022-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/goytisolo-cervantiades/",
+      "site": "mzd"
+    },
+    {
+      "title": "Setapp : un quart des développeurs est passé aux systèmes d’abonnement",
+      "date": "2022-06-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/setapp-un-quart-des-developpeurs-est-passe-aux-systemes-dabonnement/",
+      "site": "mg"
+    },
+    {
+      "title": "W3C : les standards du web bientôt pilotés par une « entreprise d’intérêt public à but non lucratif »",
+      "date": "2022-06-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/w3c-les-standards-du-web-bientot-pilotes-par-une-entreprise-dinteret-public-a/",
+      "site": "mg"
+    },
+    {
+      "title": "Demeter, une application de suivi des factures développée… sur Twitch",
+      "date": "2022-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/demeter-une-application-de-suivi-des-factures-developpee-sur-twitch/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

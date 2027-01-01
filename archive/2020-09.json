@@ -2,7 +2,56 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Les bobos n’existent pas",
+      "date": "2020-09-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/collectif-bobos/",
+      "site": "mzd"
+    },
+    {
+      "title": "Des batteries aux diamants radioactifs",
+      "date": "2020-09-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batterie-diamant/",
+      "site": "mzd"
+    },
+    {
+      "title": "Withings : la ScanWatch détectera bientôt l’apnée du sommeil",
+      "date": "2020-09-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/withings-la-scanwatch-detectera-bientot-lapnee-du-sommeil/",
+      "site": "wg"
+    },
+    {
+      "title": "How to Do Nothing: Resisting the Attention Economy",
+      "date": "2020-09-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/odell-nothing/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple présente l’iPad Air 4 et l’Apple Watch Series 6",
+      "date": "2020-09-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-presente-lipad-air-4-et-lapple-watch-series-6/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple dévoile des prototypes d’iPhone (ou presque)",
+      "date": "2020-09-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-devoile-des-prototypes-diphone-ou-presque/",
+      "site": "mg"
+    },
+    {
+      "title": "Le jour d’après (9)",
+      "date": "2020-09-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-9/",
+      "site": "mzd"
+    },
+    {
+      "title": "The Memory Police",
+      "date": "2020-09-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ogawa-memory/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

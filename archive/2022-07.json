@@ -30,7 +30,128 @@
       "originalTitle": null
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Pollution de l’air : pourquoi l’application Météo est-elle dans le brouillard ?",
+      "date": "2022-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pollution-de-lair-pourquoi-lapplication-meteo-est-elle-dans-le-brouillard/",
+      "site": "ig"
+    },
+    {
+      "title": "Tentative d’épuisement d’un lieu parisien",
+      "date": "2022-07-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/perec-epuisement/",
+      "site": "mzd"
+    },
+    {
+      "title": "Ultramarins",
+      "date": "2022-07-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/navarro-ultramarins/",
+      "site": "mzd"
+    },
+    {
+      "title": "Non, le MacBook Pro 13\" n’est pas victime de « sévères » contraintes thermiques",
+      "date": "2022-07-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/non-le-macbook-pro-13-nest-pas-victime-de-severes-contraintes-thermiques/",
+      "site": "mg"
+    },
+    {
+      "title": "Une tech plus verte : comment Qarnot veut faire calculer des chaudières",
+      "date": "2022-07-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-tech-plus-verte-comment-qarnot-veut-faire-calculer-des-chaudieres/",
+      "site": "mg"
+    },
+    {
+      "title": "La famille Martin",
+      "date": "2022-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/foenkinos-martin/",
+      "site": "mzd"
+    },
+    {
+      "title": "Une tech plus verte : comment Bouygues Telecom et Orange veulent limiter l’« effet rebond » de la 5G",
+      "date": "2022-07-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-tech-plus-verte-comment-bouygues-telecom-et-orange-veulent-limiter-l-effet/",
+      "site": "ig"
+    },
+    {
+      "title": "La Bohème Café — Bohème",
+      "date": "2022-07-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/boheme-boheme/",
+      "site": "mk"
+    },
+    {
+      "title": "Une tech plus verte : comment Commown et Telecoop veulent (ne pas) vous faire changer de téléphone et de forfait",
+      "date": "2022-07-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-tech-plus-verte-comment-commown-et-telecoop-veulent-ne-pas-vous-faire/",
+      "site": "ig"
+    },
+    {
+      "title": "Kensington rend ses webcams compatibles avec macOS",
+      "date": "2022-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kensington-rend-ses-webcams-compatibles-avec-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Qualicert certifie les « activités de reconditionnement »",
+      "date": "2022-07-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/qualicert-certifie-les-activites-de-reconditionnement/",
+      "site": "ig"
+    },
+    {
+      "title": "Une tech plus verte : comment Green_e veut fabriquer des câbles made for iPhone et made in France",
+      "date": "2022-07-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-tech-plus-verte-comment-green-e-veut-fabriquer-des-cables-made-for-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Peut-on encore vivre sans iCloud ?",
+      "date": "2022-07-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/peut-on-encore-vivre-sans-icloud/",
+      "site": "mg"
+    },
+    {
+      "title": "Chez Save, le démarrage poussif mais prometteur du programme de réparation d’Apple",
+      "date": "2022-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/chez-save-le-demarrage-poussif-mais-prometteur-du-programme-de-reparation-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment justifier le prix de ma bibliothèque",
+      "date": "2022-07-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/benjamin-bibliotheque/",
+      "site": "mzd"
+    },
+    {
+      "title": "Une tech plus verte : comment les développeurs veulent alléger les sites web, les applications, et les services de streaming",
+      "date": "2022-07-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-tech-plus-verte-comment-les-developpeurs-veulent-alleger-les-sites-web-les/",
+      "site": "mg"
+    },
+    {
+      "title": "Une tech plus verte : notre série au complet sur le Club iGen",
+      "date": "2022-07-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-tech-plus-verte-notre-serie-au-complet-sur-le-club-igen/",
+      "site": "mg"
+    },
+    {
+      "title": "À Lyon, Dijon, et Paris, l’iPhone et l’Apple Watch prennent les transports en commun",
+      "date": "2022-07-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/a-lyon-dijon-et-paris-liphone-et-lapple-watch-prennent-les-transports-en-commun/",
+      "site": "mg"
+    },
+    {
+      "title": "La longue fiction de l’égalité",
+      "date": "2022-07-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/piketty-egalite/",
+      "site": "mzd"
+    },
+    {
+      "title": "La brûlerie verte — Indonésie Sumatra",
+      "date": "2022-07-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/brulerie-verte-sumatra/",
+      "site": "mk"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

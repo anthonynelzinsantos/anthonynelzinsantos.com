@@ -136,7 +136,494 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "iOS 8, OS X 10.10 : des ruptures dans la Continuité",
+      "date": "2014-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ios-8-os-x-10-10-des-ruptures-dans-la-continuite/",
+      "site": "mg"
+    },
+    {
+      "title": "Luca Maestri formellement nommé directeur financier d’Apple",
+      "date": "2014-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/luca-maestri-formellement-nomme-directeur-financier-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez ! avec le nouveau livre de MacGeneration",
+      "date": "2014-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-avec-le-nouveau-livre-de-macgeneration/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 8 grandit et s’éveille au monde",
+      "date": "2014-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-8-grandit-et-seveille-au-monde/",
+      "site": "ig"
+    },
+    {
+      "title": "Swift, un langage conçu par Apple pour Apple",
+      "date": "2014-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/swift-un-langage-concu-par-apple-pour-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Tuto : créer une machine virtuelle OS X Yosemite",
+      "date": "2014-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tuto-creer-une-machine-virtuelle-os-x-yosemite/",
+      "site": "mg"
+    },
+    {
+      "title": "iCloud Drive : et Apple créa le Finder d’iOS",
+      "date": "2014-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/icloud-drive-et-apple-crea-le-finder-dios/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Yosemite : le Dashboard en sursis",
+      "date": "2014-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-le-dashboard-en-sursis/",
+      "site": "mg"
+    },
+    {
+      "title": "Metal, le DirectX d’Apple ?",
+      "date": "2014-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/metal-le-directx-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Yosemite : quelques changements mineurs sous le capot",
+      "date": "2014-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-quelques-changements-mineurs-sous-le-capot/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple, la tête dans le nuage",
+      "date": "2014-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-la-tete-dans-le-nuage/",
+      "site": "mg"
+    },
+    {
+      "title": "Beyond the Sound Barrier",
+      "date": "2014-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/wayne-shorter/",
+      "site": "mzd"
+    },
+    {
+      "title": "iOS 8 : des apps adaptées à un iPhone plus grand",
+      "date": "2014-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-8-des-apps-adaptees-a-un-iphone-plus-grand/",
+      "site": "ig"
+    },
+    {
+      "title": "Les apps s’emparent des clefs du Trousseau iCloud",
+      "date": "2014-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-apps-semparent-des-clefs-du-trousseau-icloud/",
+      "site": "ig"
+    },
+    {
+      "title": "Des casques Lightning ? Oui, mais…",
+      "date": "2014-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-casques-lightning-oui-mais/",
+      "site": "ig"
+    },
+    {
+      "title": "Handoff : un peu de Bluetooth LE et beaucoup de nuage",
+      "date": "2014-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/handoff-un-peu-de-bluetooth-le-et-beaucoup-de-nuage/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du LaCie Little Big Disk Thunderbolt 2 1 To SSD",
+      "date": "2014-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-lacie-little-big-disk-thunderbolt-2-1-to-ssd/",
+      "site": "mg"
+    },
+    {
+      "title": "Angela Ahrendts veut « faire évoluer le parcours du client en ligne et dans les Apple Store »",
+      "date": "2014-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/angela-ahrendts-veut-faire-evoluer-le-parcours-du-client-en-ligne-et-dans-les/",
+      "site": "mg"
+    },
+    {
+      "title": "IP Store déménage au Champ-de-Mars (d’Angoulême)",
+      "date": "2014-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ip-store-demenage-au-champ-de-mars-dangouleme/",
+      "site": "mg"
+    },
+    {
+      "title": "L’iTunes Store et l’App Store en panne [MàJ]",
+      "date": "2014-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/litunes-store-et-lapp-store-en-panne-maj/",
+      "site": "ig"
+    },
+    {
+      "title": "Lire un livre acheté sur l’iBooks Store sur Kindle ou Kobo",
+      "date": "2014-06-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lire-un-livre-achete-sur-libooks-store-sur-kindle-ou-kobo/",
+      "site": "mg"
+    },
+    {
+      "title": "La Regent Street de Londres balisée par iBeacon",
+      "date": "2014-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-regent-street-de-londres-balisee-par-ibeacon/",
+      "site": "ig"
+    },
+    {
+      "title": "Maison connectée : Microsoft avait vu juste",
+      "date": "2014-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/maison-connectee-microsoft-avait-vu-juste/",
+      "site": "mg"
+    },
+    {
+      "title": "SubEthaEdit entre (enfin !) dans le Mac App Store",
+      "date": "2014-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/subethaedit-entre-enfin-dans-le-mac-app-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Suivez la Coupe du Monde sur votre iPhone",
+      "date": "2014-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/suivez-la-coupe-du-monde-sur-votre-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "VNC : Screens se synchronise avec Dropbox",
+      "date": "2014-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vnc-screens-se-synchronise-avec-dropbox/",
+      "site": "mg"
+    },
+    {
+      "title": "SanDisk achète le Fusion-io de Steve Wozniak",
+      "date": "2014-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sandisk-achete-le-fusion-io-de-steve-wozniak/",
+      "site": "mg"
+    },
+    {
+      "title": "Cinq nouvelles batteries pour MacBook Pro/Air chez NewerTech",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cinq-nouvelles-batteries-pour-macbook-pro-air-chez-newertech/",
+      "site": "mg"
+    },
+    {
+      "title": "Contre Snapchat, Facebook arme son Slingshot",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/contre-snapchat-facebook-arme-son-slingshot/",
+      "site": "ig"
+    },
+    {
+      "title": "Ember évolue en gestionnaire de ressources web/design",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ember-evolue-en-gestionnaire-de-ressources-web-design/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 8 : Apple bloque enfin les redirections publicitaires dans Safari",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-8-apple-bloque-enfin-les-redirections-publicitaires-dans-safari/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 8 met la pression au stylet Pencil de FiftyThree",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-8-met-la-pression-au-stylet-pencil-de-fiftythree/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 8 ß2 abandonne l'Apple TV 2G et embarque Podcasts",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-8-b2-abandonne-lapple-tv-2g-et-embarque-podcasts/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Yosemite DP2 fait le ménage dans l’interface des apps",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-dp2-fait-le-menage-dans-linterface-des-apps/",
+      "site": "mg"
+    },
+    {
+      "title": "OS X Yosemite passe à SMB 3 et Server 4.0",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-yosemite-passe-a-smb-3-et-server-4-0/",
+      "site": "mg"
+    },
+    {
+      "title": "Une introduction à Hypercard",
+      "date": "2014-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-introduction-a-hypercard/",
+      "site": "mg"
+    },
+    {
+      "title": "ASCIIwwdc : les sessions de la WWDC au format texte",
+      "date": "2014-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/asciiwwdc-les-sessions-de-la-wwdc-au-format-texte/",
+      "site": "mg"
+    },
+    {
+      "title": "Dix jours de formation estivale à Ableton Live 9",
+      "date": "2014-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dix-jours-de-formation-estivale-a-ableton-live-9/",
+      "site": "mg"
+    },
+    {
+      "title": "Hachette : Apple vend les livres qu’Amazon ne veut pas vendre",
+      "date": "2014-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/hachette-apple-vend-les-livres-quamazon-ne-veut-pas-vendre/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Mac mini très compétitif face au « nouvel » iMac « entrée de gamme »",
+      "date": "2014-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-mac-mini-tres-competitif-face-au-nouvel-imac-entree-de-gamme/",
+      "site": "mg"
+    },
+    {
+      "title": "Un SSD, ça dure, ça dure…",
+      "date": "2014-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-ssd-ca-dure-ca-dure/",
+      "site": "mg"
+    },
+    {
+      "title": "FM Conférence : et de dix !",
+      "date": "2014-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fm-conference-et-de-dix/",
+      "site": "mg"
+    },
+    {
+      "title": "Folio+Vidéo : les grands classiques, « enrichis » par des vidéos",
+      "date": "2014-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/folio-video-les-grands-classiques-enrichis-par-des-videos/",
+      "site": "ig"
+    },
+    {
+      "title": "Client Git : Tower 2 en préparation",
+      "date": "2014-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/client-git-tower-2-en-preparation/",
+      "site": "mg"
+    },
+    {
+      "title": "DropVox enregistre des mémos vocaux sur Dropbox",
+      "date": "2014-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/dropvox-enregistre-des-memos-vocaux-sur-dropbox/",
+      "site": "ig"
+    },
+    {
+      "title": "HomeKit : et si l’Apple TV jouait le rôle de hub universel ?",
+      "date": "2014-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/homekit-et-si-lapple-tv-jouait-le-role-de-hub-universel/",
+      "site": "ig"
+    },
+    {
+      "title": "MacTeX au régime pour son édition 2014",
+      "date": "2014-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mactex-au-regime-pour-son-edition-2014/",
+      "site": "mg"
+    },
+    {
+      "title": "Tuck : cachez cette fenêtre que je ne saurais voir",
+      "date": "2014-06-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tuck-cachez-cette-fenetre-que-je-ne-saurais-voir/",
+      "site": "mg"
+    },
+    {
+      "title": "Et Path, une app de messagerie de plus !",
+      "date": "2014-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/et-path-une-app-de-messagerie-de-plus/",
+      "site": "ig"
+    },
+    {
+      "title": "Nest achète Dropcam pour surveiller votre domicile",
+      "date": "2014-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nest-achete-dropcam-pour-surveiller-votre-domicile/",
+      "site": "ig"
+    },
+    {
+      "title": "Sketchtool : un outil pour automatiser Sketch",
+      "date": "2014-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sketchtool-un-outil-pour-automatiser-sketch/",
+      "site": "mg"
+    },
+    {
+      "title": "Sauvegardez ! aussi sur Kindle",
+      "date": "2014-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sauvegardez-aussi-sur-kindle/",
+      "site": "mg"
+    },
+    {
+      "title": "UtiliserSonMac, un nouveau site de tutoriels",
+      "date": "2014-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/utilisersonmac-un-nouveau-site-de-tutoriels/",
+      "site": "mg"
+    },
+    {
+      "title": "20 % de réduction sur les offres CrashPlan Central",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/20-de-reduction-sur-les-offres-crashplan-central/",
+      "site": "mg"
+    },
+    {
+      "title": "Casque : test du Focal Spirit One S",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/casque-test-du-focal-spirit-one-s/",
+      "site": "ig"
+    },
+    {
+      "title": "Des apps Android plus rapides ? C’est de l’ART !",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-apps-android-plus-rapides-cest-de-lart/",
+      "site": "ig"
+    },
+    {
+      "title": "Nimbus : comme CloudApp, mais sur votre serveur",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nimbus-comme-cloudapp-mais-sur-votre-serveur/",
+      "site": "mg"
+    },
+    {
+      "title": "Oui, vous pouvez gérer votre friterie en ligne depuis votre Mac",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/oui-vous-pouvez-gerer-votre-friterie-en-ligne-depuis-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Tableau Desktop visualise enfin des données sur Mac",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tableau-desktop-visualise-enfin-des-donnees-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Une semaine de livres gratuits sur l’iBooks Store",
+      "date": "2014-06-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-semaine-de-livres-gratuits-sur-libooks-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Terminal : convertir une heure UNIX",
+      "date": "2014-06-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/terminal-convertir-une-heure-unix/",
+      "site": "mg"
+    },
+    {
+      "title": "Même Tim Cook ne sait pas écrire « OS X »",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/meme-tim-cook-ne-sait-pas-ecrire-os-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Philips simplifie l’application Hue",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/philips-simplifie-lapplication-hue/",
+      "site": "ig"
+    },
+    {
+      "title": "Promo : le Fitbit Flex à moins de 70 €",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/promo-le-fitbit-flex-a-moins-de-70/",
+      "site": "ig"
+    },
+    {
+      "title": "Snatch Magazine revient sur le braquage de l’Apple Store Opéra",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/snatch-magazine-revient-sur-le-braquage-de-lapple-store-opera/",
+      "site": "mg"
+    },
+    {
+      "title": "Sortie par la porte, la « TVA DRM » rentre par la fenêtre",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sortie-par-la-porte-la-tva-drm-rentre-par-la-fenetre/",
+      "site": "ig"
+    },
+    {
+      "title": "Typinator : une mise à jour pour mieux concurrencer TextExpander",
+      "date": "2014-06-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/typinator-une-mise-a-jour-pour-mieux-concurrencer-textexpander/",
+      "site": "mg"
+    },
+    {
+      "title": "Atom : 850 modules pour l’éditeur de code de GitHub",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/atom-850-modules-pour-lediteur-de-code-de-github/",
+      "site": "mg"
+    },
+    {
+      "title": "Des Google Glass pour voler le code de verrouillage d'un iPad",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-google-glass-pour-voler-le-code-de-verrouillage-dun-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Généalogie : MacFamilyTree en promo et à jour",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/genealogie-macfamilytree-en-promo-et-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Gmail : moins d’IMAP, plus d’API",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gmail-moins-dimap-plus-dapi/",
+      "site": "mg"
+    },
+    {
+      "title": "La loi « anti-Amazon » définitivement adoptée",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-loi-anti-amazon-definitivement-adoptee/",
+      "site": "ig"
+    },
+    {
+      "title": "Les premières « montres » Android Wear sont disponibles",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-premieres-montres-android-wear-sont-disponibles/",
+      "site": "ig"
+    },
+    {
+      "title": "Periscope Pro 2 (ne) surveille (pas) mieux votre domicile",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/periscope-pro-2-ne-surveille-pas-mieux-votre-domicile/",
+      "site": "mg"
+    },
+    {
+      "title": "Philips AEA7000 : un karaoké pour iPad à moins de 60 €",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/philips-aea7000-un-karaoke-pour-ipad-a-moins-de-60/",
+      "site": "ig"
+    },
+    {
+      "title": "PocketScan : balayez, c’est scanné",
+      "date": "2014-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pocketscan-balayez-cest-scanne/",
+      "site": "mg"
+    },
+    {
+      "title": "AK100II et 120II : des baladeurs très haut de gamme chez Astell&Kern",
+      "date": "2014-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ak100ii-et-120ii-des-baladeurs-tres-haut-de-gamme-chez-astell-kern/",
+      "site": "ig"
+    },
+    {
+      "title": "De la fibre à 34,99 € par mois chez Sosh",
+      "date": "2014-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/de-la-fibre-a-34-99-par-mois-chez-sosh/",
+      "site": "mg"
+    },
+    {
+      "title": "Des bancs « intelligents » pour recharger votre smartphone",
+      "date": "2014-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/des-bancs-intelligents-pour-recharger-votre-smartphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Extensions et Touch ID sur iOS 8 : 1Password montre l’exemple",
+      "date": "2014-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/extensions-et-touch-id-sur-ios-8-1password-montre-lexemple/",
+      "site": "ig"
+    },
+    {
+      "title": "Livre numérique : la « TVA DRM » une nouvelle fois rejetée",
+      "date": "2014-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/livre-numerique-la-tva-drm-une-nouvelle-fois-rejetee/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

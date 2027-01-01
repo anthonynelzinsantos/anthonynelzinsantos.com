@@ -5,7 +5,7 @@ monthName: "décembre"
 year: 2025
 date: "2025-12-01T12:00:00.000Z"
 month: "2025-12"
-tally: {"livres":4,"albums":20,"films":2,"séries":5,"contributions":20,"épisodes":1,"concerts":2,"villes":1}
+tally: {"livres":4,"albums":20,"films":2,"séries":5,"contributions":20,"articles":6,"épisodes":1,"concerts":2,"villes":1}
 aliases: ["/maintenant/decembre-2025/","/now/decembre-2025/"]
 ---
 
@@ -17,6 +17,7 @@ aliases: ["/maintenant/decembre-2025/","/now/decembre-2025/"]
 - [j’ai vu](https://serializd.com/user/z1nz0l1n/diary) la saison 1 de _Side Quest_, la saison 1 de _Man vs Baby_, les saisons 1 et 2 de _Solar Opposites_ et la saison 1 de _Pluribus_
 - [j’ai revu](https://serializd.com/user/z1nz0l1n/diary) les saisons 1 à 4 de _The Good Place_
 - j’ai fait vingt contributions sur [GitHub](https://github.com/anthonynelzinsantos)
+- j’ai publié six articles sur [_Z1NZ0L1N_](https://z1nz0l1n.com/)
 - j’ai enregistré un épisode de mon podcast [_À bâtons rompus_](https://abatonsrompus.fr/)
 - j’ai parcouru 866 km en train pour me rendre à Paris
 <!-- archive:fin -->

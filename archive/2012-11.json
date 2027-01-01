@@ -1,0 +1,617 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "10-K : quand Apple raconte ses difficultés et ses craintes",
+      "date": "2012-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/10-k-quand-apple-raconte-ses-difficultes-et-ses-craintes/",
+      "site": "mg"
+    },
+    {
+      "title": "Le projet OLPC offre une seconde vie aux Motorola Xoom",
+      "date": "2012-11-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-projet-olpc-offre-une-seconde-vie-aux-motorola-xoom/",
+      "site": "ig"
+    },
+    {
+      "title": "Brevet : du vent ionique pour supprimer les ventilateurs des Mac",
+      "date": "2012-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/brevet-du-vent-ionique-pour-supprimer-les-ventilateurs-des-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Imagination Technologies et ARM se partagent MIPS",
+      "date": "2012-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/imagination-technologies-et-arm-se-partagent-mips/",
+      "site": "ig"
+    },
+    {
+      "title": "Springer achète le gestionnaire de références Papers",
+      "date": "2012-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/springer-achete-le-gestionnaire-de-references-papers/",
+      "site": "mg"
+    },
+    {
+      "title": "Surface Pro et Xbox Surface : deux nouvelles tablettes chez Microsoft",
+      "date": "2012-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/surface-pro-et-xbox-surface-deux-nouvelles-tablettes-chez-microsoft/",
+      "site": "ig"
+    },
+    {
+      "title": "Urbanbike : iPad mini versus iPad",
+      "date": "2012-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/urbanbike-ipad-mini-versus-ipad/",
+      "site": "mg"
+    },
+    {
+      "title": "Notre test de l'iPad 4",
+      "date": "2012-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/notre-test-de-lipad-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de l'iPad 4",
+      "date": "2012-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lipad-4/",
+      "site": "ig"
+    },
+    {
+      "title": "Xbox SmartGlass accessible sur iOS",
+      "date": "2012-11-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/xbox-smartglass-accessible-sur-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "Configurations multi-écran : avantage Windows 8",
+      "date": "2012-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/configurations-multi-ecran-avantage-windows-8/",
+      "site": "mg"
+    },
+    {
+      "title": "Foxconn pourrait installer des usines aux États-Unis",
+      "date": "2012-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/foxconn-pourrait-installer-des-usines-aux-etats-unis/",
+      "site": "mg"
+    },
+    {
+      "title": "Summly : une fausse bonne idée pour s'informer sur mobile",
+      "date": "2012-11-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/summly-une-fausse-bonne-idee-pour-sinformer-sur-mobile/",
+      "site": "ig"
+    },
+    {
+      "title": "Fast Company : Le secret derrière la palette de Paper",
+      "date": "2012-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/fast-company-le-secret-derriere-la-palette-de-paper/",
+      "site": "mg"
+    },
+    {
+      "title": "Fayve, l'app de découverte de films d'un ancien de Microsoft",
+      "date": "2012-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fayve-lapp-de-decouverte-de-films-dun-ancien-de-microsoft/",
+      "site": "ig"
+    },
+    {
+      "title": "Free Mobile cartographie sa couverture réseau",
+      "date": "2012-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/free-mobile-cartographie-sa-couverture-reseau/",
+      "site": "ig"
+    },
+    {
+      "title": "Made for iPhone : Apple impose son code de conduite",
+      "date": "2012-11-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/made-for-iphone-apple-impose-son-code-de-conduite/",
+      "site": "ig"
+    },
+    {
+      "title": "2Do gère aussi des tâches sur OS X",
+      "date": "2012-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/2do-gere-aussi-des-taches-sur-os-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Forums iGen : les sujets de la semaine",
+      "date": "2012-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/forums-igen-les-sujets-de-la-semaine/",
+      "site": "ig"
+    },
+    {
+      "title": "Forums MacG : les sujets de la semaine",
+      "date": "2012-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/forums-macg-les-sujets-de-la-semaine/",
+      "site": "mg"
+    },
+    {
+      "title": "Freshdesk : et les développeurs peuvent répondre aux utilisateurs",
+      "date": "2012-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/freshdesk-et-les-developpeurs-peuvent-repondre-aux-utilisateurs/",
+      "site": "ig"
+    },
+    {
+      "title": "Jury partial : la requête de Samsung sera étudiée",
+      "date": "2012-11-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/jury-partial-la-requete-de-samsung-sera-etudiee/",
+      "site": "mg"
+    },
+    {
+      "title": "Correcteurs orthogrâphique : Antidote 8 et Cordial 2013",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/correcteurs-orthographique-antidote-8-et-cordial-2013/",
+      "site": "mg"
+    },
+    {
+      "title": "Fotopedia pose ses valises en Italie",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fotopedia-pose-ses-valises-en-italie/",
+      "site": "ig"
+    },
+    {
+      "title": "Free Mobile : j’ai vu, j’en suis revenue",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/free-mobile-jai-vu-jen-suis-revenue/",
+      "site": "mg"
+    },
+    {
+      "title": "Nouvelle version de notre livre consacré à Mountain Lion",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouvelle-version-de-notre-livre-consacre-a-mountain-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "Test de l'Amazon Kindle Fire HD",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-lamazon-kindle-fire-hd/",
+      "site": "ig"
+    },
+    {
+      "title": "Test de la Kindle Fire HD",
+      "date": "2012-11-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-de-la-kindle-fire-hd/",
+      "site": "ig"
+    },
+    {
+      "title": "Face à iMessage ou WhatsApp, le SMS recule",
+      "date": "2012-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/face-a-imessage-ou-whatsapp-le-sms-recule/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Up de Jawbone renaît de ses cendres",
+      "date": "2012-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-up-de-jawbone-renait-de-ses-cendres/",
+      "site": "ig"
+    },
+    {
+      "title": "Les gouvernements à l'assaut de l'optimisation fiscale",
+      "date": "2012-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/les-gouvernements-a-lassaut-de-loptimisation-fiscale/",
+      "site": "mg"
+    },
+    {
+      "title": "Nexus 4 et Nexus 10 sont disponibles à la vente",
+      "date": "2012-11-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nexus-4-et-nexus-10-sont-disponibles-a-la-vente/",
+      "site": "ig"
+    },
+    {
+      "title": "Extensis : un guide de gestion des polices sous OS X",
+      "date": "2012-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/extensis-un-guide-de-gestion-des-polices-sous-os-x/",
+      "site": "mg"
+    },
+    {
+      "title": "Mysoft adapte son glossaire médical à Antidote 8",
+      "date": "2012-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mysoft-adapte-son-glossaire-medical-a-antidote-8/",
+      "site": "mg"
+    },
+    {
+      "title": "Panne générale des services en ligne d'Apple [MàJ]",
+      "date": "2012-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/panne-generale-des-services-en-ligne-dapple-maj/",
+      "site": "mg"
+    },
+    {
+      "title": "Tado°, le Nest européen",
+      "date": "2012-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tado-le-nest-europeen/",
+      "site": "ig"
+    },
+    {
+      "title": "Une app pour transformer votre table en clavier pour iPhone",
+      "date": "2012-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-app-pour-transformer-votre-table-en-clavier-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple travaille toujours à améliorer Plans",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-travaille-toujours-a-ameliorer-plans/",
+      "site": "ig"
+    },
+    {
+      "title": "Day One intègre (enfin) des tags",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/day-one-integre-enfin-des-tags/",
+      "site": "ig"
+    },
+    {
+      "title": "Google Maps pour iOS prendra bientôt la route",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-maps-pour-ios-prendra-bientot-la-route/",
+      "site": "ig"
+    },
+    {
+      "title": "Le vœu pieux de Jefferies d’un téléviseur Apple",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-voeu-pieux-de-jefferies-dun-televiseur-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "Les apps de Facebook et Google+ mises à jour",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-apps-de-facebook-et-google-mises-a-jour/",
+      "site": "ig"
+    },
+    {
+      "title": "Lytro vous fait changer de point de vue sur vos photos",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lytro-vous-fait-changer-de-point-de-vue-sur-vos-photos/",
+      "site": "mg"
+    },
+    {
+      "title": "Productive Macs : le bundle pour travailler est de retour",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/productive-macs-le-bundle-pour-travailler-est-de-retour/",
+      "site": "mg"
+    },
+    {
+      "title": "Steve Jobs par Aaron Sorkin : trois fois 30 minutes dans les coulisses des keynotes",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-par-aaron-sorkin-trois-fois-30-minutes-dans-les-coulisses-des/",
+      "site": "mg"
+    },
+    {
+      "title": "Testez Firefox OS dans Firefox",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/testez-firefox-os-dans-firefox/",
+      "site": "ig"
+    },
+    {
+      "title": "VLC change de licence et se rapproche de l’App Store",
+      "date": "2012-11-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vlc-change-de-licence-et-se-rapproche-de-lapp-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple n’a pas breveté la page tournée",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-na-pas-brevete-la-page-tournee/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple vend une division d'AuthenTec",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-vend-une-division-dauthentec/",
+      "site": "mg"
+    },
+    {
+      "title": "Dan Riccio vend 10 millions de dollars d'une action Apple en forte baisse",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/dan-riccio-vend-10-millions-de-dollars-dune-action-apple-en-forte-baisse/",
+      "site": "mg"
+    },
+    {
+      "title": "Google obtient la première licence musicale paneuropéenne",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-obtient-la-premiere-licence-musicale-paneuropeenne/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 5 : plus besoin de réservation en Apple Store",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-5-plus-besoin-de-reservation-en-apple-store/",
+      "site": "ig"
+    },
+    {
+      "title": "La Kobo Arc en précommande à la Fnac",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-kobo-arc-en-precommande-a-la-fnac/",
+      "site": "ig"
+    },
+    {
+      "title": "Pascal Cagni : éviter la décadence et la chute de l’empire Apple",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pascal-cagni-eviter-la-decadence-et-la-chute-de-lempire-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Un million d’apps ont été soumises à l’App Store",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-million-dapps-ont-ete-soumises-a-lapp-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Un million d’apps sont passées par l’App Store",
+      "date": "2012-11-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-million-dapps-sont-passees-par-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Le quitte ou double de Tim Cook",
+      "date": "2012-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-quitte-ou-double-de-tim-cook/",
+      "site": "mg"
+    },
+    {
+      "title": "Les chiffres clefs de l’iBookstore français",
+      "date": "2012-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-chiffres-clefs-de-libookstore-francais/",
+      "site": "ig"
+    },
+    {
+      "title": "YurPlan, pour organiser vos événements",
+      "date": "2012-11-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/yurplan-pour-organiser-vos-evenements/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple glisse à la 6e place du classement Greenpeace",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-glisse-a-la-6e-place-du-classement-greenpeace/",
+      "site": "mg"
+    },
+    {
+      "title": "Du luxe pour le premier Apple Store sud-américain",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/du-luxe-pour-le-premier-apple-store-sud-americain/",
+      "site": "mg"
+    },
+    {
+      "title": "Jolla présente Sailfish, son OS mobile basé sur MeeGo",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jolla-presente-sailfish-son-os-mobile-base-sur-meego/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Point : pourquoi j'ai désinstallé Windows 8",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-point-pourquoi-jai-desinstalle-windows-8/",
+      "site": "mg"
+    },
+    {
+      "title": "Microsoft préparerait une Xbox TV pour 2013",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-preparerait-une-xbox-tv-pour-2013/",
+      "site": "ig"
+    },
+    {
+      "title": "Quickertek booste l'AirPort Express",
+      "date": "2012-11-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quickertek-booste-lairport-express/",
+      "site": "mg"
+    },
+    {
+      "title": "AgileBits lève le voile sur 1Password 4 pour iOS",
+      "date": "2012-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/agilebits-leve-le-voile-sur-1password-4-pour-ios/",
+      "site": "ig"
+    },
+    {
+      "title": "AmpKit pose ses amplis sur Mac",
+      "date": "2012-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/ampkit-pose-ses-amplis-sur-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "Pass Wallet : Passbook sur Windows Phone 8",
+      "date": "2012-11-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/pass-wallet-passbook-sur-windows-phone-8/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple domine le classement fiabilité de Consumer Reports",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-domine-le-classement-fiabilite-de-consumer-reports/",
+      "site": "mg"
+    },
+    {
+      "title": "AT Internet : Windows 8 encore discret sur le web",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/at-internet-windows-8-encore-discret-sur-le-web/",
+      "site": "mg"
+    },
+    {
+      "title": "Godus : Peter Molyneux veut financer un jeu avant de le lancer",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/godus-peter-molyneux-veut-financer-un-jeu-avant-de-le-lancer/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhonographie : le Glif pour iPhone 5 est disponible",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphonographie-le-glif-pour-iphone-5-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "La puce 4G LTE du Nexus 4 activée",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-puce-4g-lte-du-nexus-4-activee/",
+      "site": "ig"
+    },
+    {
+      "title": "Nokia Lumia 920, enfin un succès pour Windows Phone ?",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-lumia-920-enfin-un-succes-pour-windows-phone/",
+      "site": "ig"
+    },
+    {
+      "title": "Nokia perd le patron de sa division imagerie",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-perd-le-patron-de-sa-division-imagerie/",
+      "site": "ig"
+    },
+    {
+      "title": "Un (faux) nouvel iMac 21,5\" sous Windows 8 à 450 €",
+      "date": "2012-11-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-faux-nouvel-imac-21-5-sous-windows-8-a-450/",
+      "site": "mg"
+    },
+    {
+      "title": "Cuk : comment j’ai transformé mon iPhone en caméra vidéo",
+      "date": "2012-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cuk-comment-jai-transforme-mon-iphone-en-camera-video/",
+      "site": "mg"
+    },
+    {
+      "title": "Station AirPlay ou borne AirPort Express et enceintes ?",
+      "date": "2012-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/station-airplay-ou-borne-airport-express-et-enceintes/",
+      "site": "ig"
+    },
+    {
+      "title": "Une webcam, un moniteur et Minecraft pour le Raspberry Pi",
+      "date": "2012-11-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-webcam-un-moniteur-et-minecraft-pour-le-raspberry-pi/",
+      "site": "mg"
+    },
+    {
+      "title": "Concept : un rêve de téléviseur Apple",
+      "date": "2012-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/concept-un-reve-de-televiseur-apple/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X 10.8.3 prend en charge les cartes AMD Radeon HD 7xxx",
+      "date": "2012-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-10-8-3-prend-en-charge-les-cartes-amd-radeon-hd-7xxx/",
+      "site": "mg"
+    },
+    {
+      "title": "Snap, le magazine d’Hipstamatic, arrive sur iPhone",
+      "date": "2012-11-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/snap-le-magazine-dhipstamatic-arrive-sur-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "Pas-à-pas : changer la RAM d'un Mac mini",
+      "date": "2012-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pas-a-pas-changer-la-ram-dun-mac-mini/",
+      "site": "mg"
+    },
+    {
+      "title": "Quel Mac mini 2012 choisir ?",
+      "date": "2012-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/quel-mac-mini-2012-choisir/",
+      "site": "mg"
+    },
+    {
+      "title": "Test des écouteurs Ultrasone Tio",
+      "date": "2012-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-des-ecouteurs-ultrasone-tio-53579/",
+      "site": "ig"
+    },
+    {
+      "title": "Test des écouteurs Ultrasone Tio",
+      "date": "2012-11-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-des-ecouteurs-ultrasone-tio/",
+      "site": "ig"
+    },
+    {
+      "title": "Aperçu d’iTunes 11",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apercu-ditunes-11/",
+      "site": "ig"
+    },
+    {
+      "title": "Blog : le MacBook Air comme machine principale ?",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/blog-le-macbook-air-comme-machine-principale/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes 11 est disponible",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/itunes-11-est-disponible/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes 11 est disponible",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-11-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Mathematica 9 prédit ce que vous voulez faire",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mathematica-9-predit-ce-que-vous-voulez-faire/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour 5.1.1 pour l'Apple TV",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mise-a-jour-5-1-1-pour-lapple-tv/",
+      "site": "ig"
+    },
+    {
+      "title": "Promo : -10 % sur la RAM chez Crucial",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/promo-10-sur-la-ram-chez-crucial/",
+      "site": "mg"
+    },
+    {
+      "title": "Remote mis à jour pour iTunes 11",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/remote-mis-a-jour-pour-itunes-11/",
+      "site": "ig"
+    },
+    {
+      "title": "Un nouvel inspecteur web dans les nightly de WebKit",
+      "date": "2012-11-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-nouvel-inspecteur-web-dans-les-nightly-de-webkit/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple ouvre les ventes de l’iPhone 5 débloqué aux États-Unis",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-ouvre-les-ventes-de-liphone-5-debloque-aux-etats-unis/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : ajouter rapidement des « morceaux suivants » dans iTunes 11",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-ajouter-rapidement-des-morceaux-suivants-dans-itunes-11/",
+      "site": "ig"
+    },
+    {
+      "title": "Atari célèbre les 40 ans de Pong",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/atari-celebre-les-40-ans-de-pong/",
+      "site": "ig"
+    },
+    {
+      "title": "Doug Adams met à jour ses AppleScripts pour iTunes 11",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/doug-adams-met-a-jour-ses-applescripts-pour-itunes-11/",
+      "site": "ig"
+    },
+    {
+      "title": "KitCam : un couteau suisse de la photo pour iPhone",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/kitcam-un-couteau-suisse-de-la-photo-pour-iphone/",
+      "site": "ig"
+    },
+    {
+      "title": "OWC : un kit pour doubler la RAM de l’iMac 21,5\"",
+      "date": "2012-11-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/owc-un-kit-pour-doubler-la-ram-de-limac-21-5/",
+      "site": "mg"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

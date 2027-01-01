@@ -2,7 +2,98 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Stopping the Noise in Your Head: The New Way to Overcome Anxiety and Worry",
+      "date": "2019-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/wilson-stopping/",
+      "site": "mzd"
+    },
+    {
+      "title": "Repenser l’Apple Watch (4)",
+      "date": "2019-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/repenser-watch-4/",
+      "site": "mzd"
+    },
+    {
+      "title": "Transparence",
+      "date": "2019-08-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/dugain-transparence/",
+      "site": "mzd"
+    },
+    {
+      "title": "Fresco : Adobe veut faire « renaitre » la peinture numérique",
+      "date": "2019-08-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/fresco-adobe-veut-faire-renaitre-la-peinture-numerique/",
+      "site": "ig"
+    },
+    {
+      "title": "De la « mort du design » des smartphones",
+      "date": "2019-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/mort-design/",
+      "site": "mzd"
+    },
+    {
+      "title": "Tout savoir sur Contacts avec notre nouveau livre",
+      "date": "2019-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/tout-savoir-sur-contacts-avec-notre-nouveau-livre/",
+      "site": "ig"
+    },
+    {
+      "title": "Du prétendu succès des « recharges pour stylo »",
+      "date": "2019-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/recharges-stylo/",
+      "site": "mzd"
+    },
+    {
+      "title": "Le français est à nous !",
+      "date": "2019-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/candea-francais/",
+      "site": "mzd"
+    },
+    {
+      "title": "Dix",
+      "date": "2019-08-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/dix/",
+      "site": "mzd"
+    },
+    {
+      "title": "Ces cons de journalistes",
+      "date": "2019-08-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/goujon-cons/",
+      "site": "mzd"
+    },
+    {
+      "title": "De l’éthique des intelligences artificielles",
+      "date": "2019-08-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/ethique-ia/",
+      "site": "mzd"
+    },
+    {
+      "title": "De la consommation créatrice",
+      "date": "2019-08-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/consommer-creer/",
+      "site": "mzd"
+    },
+    {
+      "title": "Tout savoir sur Contacts disponible sur Apple Books",
+      "date": "2019-08-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tout-savoir-sur-contacts-disponible-sur-apple-books/",
+      "site": "mg"
+    },
+    {
+      "title": "L’homme à la clef d’or",
+      "date": "2019-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/chesterton-clef/",
+      "site": "mzd"
+    },
+    {
+      "title": "Test du Netgear Nighthawk M1, un modem mobile qui fait aussi batterie et serveur",
+      "date": "2019-08-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/test-du-netgear-nighthawk-m1-un-modem-mobile-qui-fait-aussi-batterie-et-serveur/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

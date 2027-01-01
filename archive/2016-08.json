@@ -220,7 +220,86 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Apple lève 7 milliards pour financer son rachat d'actions",
+      "date": "2016-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-leve-7-milliards-pour-financer-son-rachat-dactions/",
+      "site": "mg"
+    },
+    {
+      "title": "iMovie se lance et partage plus rapidement",
+      "date": "2016-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/imovie-se-lance-et-partage-plus-rapidement/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple a gagné 21,4 milliards de dollars avec l’App Store",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-a-gagne-21-4-milliards-de-dollars-avec-lapp-store/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple veut réinventer le programme TV",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-veut-reinventer-le-programme-tv/",
+      "site": "ig"
+    },
+    {
+      "title": "La nouvelle app Apple Store vous recommande des produits",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-nouvelle-app-apple-store-vous-recommande-des-produits/",
+      "site": "ig"
+    },
+    {
+      "title": "Le nouvel album de Britney Spears en exclusivité sur Apple Music",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-nouvel-album-de-britney-spears-en-exclusivite-sur-apple-music/",
+      "site": "ig"
+    },
+    {
+      "title": "Reconnaissance vocale : test de Dragon pour Mac 5",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/reconnaissance-vocale-test-de-dragon-pour-mac-5/",
+      "site": "mg"
+    },
+    {
+      "title": "Safari Technology Preview : et de dix !",
+      "date": "2016-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-technology-preview-et-de-dix/",
+      "site": "mg"
+    },
+    {
+      "title": "Citymapper coupe la poire en trois",
+      "date": "2016-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/citymapper-coupe-la-poire-en-trois/",
+      "site": "ig"
+    },
+    {
+      "title": "Firefox et l’Internet Archive luttent contre les « liens rompus »",
+      "date": "2016-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/firefox-et-linternet-archive-luttent-contre-les-liens-rompus/",
+      "site": "mg"
+    },
+    {
+      "title": "Open YOLO : un mot de passe pour gouverner toutes les apps Android",
+      "date": "2016-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/open-yolo-un-mot-de-passe-pour-gouverner-toutes-les-apps-android/",
+      "site": "ig"
+    },
+    {
+      "title": "Aurora HDR : nouvelle interface et traitement par lot en septembre",
+      "date": "2016-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/aurora-hdr-nouvelle-interface-et-traitement-par-lot-en-septembre/",
+      "site": "mg"
+    },
+    {
+      "title": "Vous partez en vacances ? Emportez quelques bouquins !",
+      "date": "2016-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/vous-partez-en-vacances-emportez-quelques-bouquins/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [],
   "episodes": [],

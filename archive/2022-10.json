@@ -48,7 +48,56 @@
       "originalTitle": "Maison de retraite"
     }
   ],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lentement (24)",
+      "date": "2022-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-24/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple Watch Ultra : aperçu du bracelet Océan pour les plongeurs du dimanche",
+      "date": "2022-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/apple-watch-ultra-apercu-du-bracelet-ocean-pour-les-plongeurs-du-dimanche/",
+      "site": "wg"
+    },
+    {
+      "title": "Freewrite Alpha : quand l’innovation n’est pas un progrès",
+      "date": "2022-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/freewrite-progres/",
+      "site": "mzd"
+    },
+    {
+      "title": "Une histoire à tiroirs (2)",
+      "date": "2022-10-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/histoire-tiroirs-2/",
+      "site": "mzd"
+    },
+    {
+      "title": "Infomaniak présente kSuite, son « alternative souveraine » à Google Workplace et Microsoft 365",
+      "date": "2022-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/infomaniak-presente-ksuite-son-alternative-souveraine-a-google-workplace-et/",
+      "site": "mg"
+    },
+    {
+      "title": "iPad 10 : Apple invente l’adaptateur de charge pour Pencil",
+      "date": "2022-10-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-10-apple-invente-ladaptateur-de-charge-pour-pencil/",
+      "site": "ig"
+    },
+    {
+      "title": "Le jour d’après (19)",
+      "date": "2022-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-19/",
+      "site": "mzd"
+    },
+    {
+      "title": "La valeur du choc",
+      "date": "2022-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/carver-love/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -406,7 +406,80 @@
     }
   ],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "The Tortured Poets Department : Taylor Swift joue avec ses fans sur Apple Music",
+      "date": "2024-04-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/the-tortured-poets-department-taylor-swift-joue-avec-ses-fans-sur-apple-music/",
+      "site": "ig"
+    },
+    {
+      "title": "Test des Fairphone Fairbuds : enfin des écouteurs réparables !",
+      "date": "2024-04-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-des-fairphone-fairbuds-enfin-des-ecouteurs-reparables/",
+      "site": "wg"
+    },
+    {
+      "title": "C’est LaCie qui a la plus grosse (capacité de disque dur)",
+      "date": "2024-04-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/cest-lacie-qui-a-la-plus-grosse-capacite-de-disque-dur/",
+      "site": "mg"
+    },
+    {
+      "title": "Le problème de l’auteur",
+      "date": "2024-04-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/liu-trois/",
+      "site": "mzd"
+    },
+    {
+      "title": "Ninja Phone : Atomos transforme l’iPhone 15 Pro en moniteur/enregistreur HDMI",
+      "date": "2024-04-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ninja-phone-atomos-transforme-liphone-15-pro-en-moniteur-enregistreur-hdmi/",
+      "site": "ig"
+    },
+    {
+      "title": "Environnement : Apple réduit ses émissions de moitié, et après ?",
+      "date": "2024-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/environnement-apple-reduit-ses-emissions-de-moitie-et-apres/",
+      "site": "mg"
+    },
+    {
+      "title": "Mini-test du IKEA Badring, le détecteur de fuites d’eau à 9,99 €",
+      "date": "2024-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/mini-test-du-ikea-badring-le-detecteur-de-fuites-deau-a-9-99/",
+      "site": "ig"
+    },
+    {
+      "title": "Neo : Elgato lance une gamme pour les streamers du quotidien",
+      "date": "2024-04-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/neo-elgato-lance-une-gamme-pour-les-streamers-du-quotidien/",
+      "site": "mg"
+    },
+    {
+      "title": "Google combine les équipes Android et Pixel pour mieux aborder l’intelligence artificielle",
+      "date": "2024-04-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/google-combine-les-equipes-android-et-pixel-pour-mieux-aborder-lintelligence/",
+      "site": "ig"
+    },
+    {
+      "title": "La créatrice de Dickinson accuse Apple de « gaslighting »",
+      "date": "2024-04-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-creatrice-de-dickinson-accuse-apple-de-gaslighting/",
+      "site": "ig"
+    },
+    {
+      "title": "NFC : la Commission européenne devrait accepter le plan d’ouverture proposé par Apple",
+      "date": "2024-04-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nfc-la-commission-europeenne-devrait-accepter-le-plan-douverture-propose-par/",
+      "site": "ig"
+    },
+    {
+      "title": "Native Union habille sa batterie ultra-fine de cuir de champignon",
+      "date": "2024-04-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/native-union-habille-sa-batterie-ultra-fine-de-cuir-de-champignon/",
+      "site": "ig"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

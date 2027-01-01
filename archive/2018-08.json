@@ -2,7 +2,98 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Pourquoi les ventes de Mac baissent-elles ?",
+      "date": "2018-08-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/pourquoi-les-ventes-de-mac-baissent-elles/",
+      "site": "mg"
+    },
+    {
+      "title": "De la fin du programme d’affiliation de l’App Store",
+      "date": "2018-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/apple-affiliation/",
+      "site": "mzd"
+    },
+    {
+      "title": "La capitalisation boursière d’Apple passe les 1 000 milliards de dollars",
+      "date": "2018-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-capitalisation-boursiere-dapple-passe-les-1-000-milliards-de-dollars/",
+      "site": "mg"
+    },
+    {
+      "title": "eGPU : comment utiliser une carte graphique externe avec macOS",
+      "date": "2018-08-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/egpu-comment-utiliser-une-carte-graphique-externe-avec-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "eGPU : quelles performances attendre du Blackmagic eGPU ?",
+      "date": "2018-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/egpu-quelles-performances-attendre-du-blackmagic-egpu/",
+      "site": "mg"
+    },
+    {
+      "title": "Le futur de la médecine, de la mobilité… et des smartphones",
+      "date": "2018-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/futur-smartphone/",
+      "site": "mzd"
+    },
+    {
+      "title": "Off",
+      "date": "2018-08-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/off/",
+      "site": "mzd"
+    },
+    {
+      "title": "La tapisserie de Bayeux : une découverte pas à pas",
+      "date": "2018-08-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lemagnen-bayeux/",
+      "site": "mzd"
+    },
+    {
+      "title": "Les leçons du pouvoir",
+      "date": "2018-08-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/hollande-pouvoir/",
+      "site": "mzd"
+    },
+    {
+      "title": "Des longs (et chauds) étés",
+      "date": "2018-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/climat-ete/",
+      "site": "mzd"
+    },
+    {
+      "title": "Prizm enterre sa pyramide musicale",
+      "date": "2018-08-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/prizm-enterre-sa-pyramide-musicale/",
+      "site": "ig"
+    },
+    {
+      "title": "Des batteries avec un électrolyte solide à la céramique",
+      "date": "2018-08-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/batteries-solides/",
+      "site": "mzd"
+    },
+    {
+      "title": "Drobo fusionne avec Nexsan pour former StorCentric",
+      "date": "2018-08-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/drobo-fusionne-avec-nexsan-pour-former-storcentric/",
+      "site": "mg"
+    },
+    {
+      "title": "LTPO : la clef pour des écrans d’iPhone plus économes",
+      "date": "2018-08-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ltpo-la-clef-pour-des-ecrans-diphone-plus-economes/",
+      "site": "ig"
+    },
+    {
+      "title": "Gold Edition : des Drobo en or pour les utilisateurs européens",
+      "date": "2018-08-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/gold-edition-des-drobo-en-or-pour-les-utilisateurs-europeens/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

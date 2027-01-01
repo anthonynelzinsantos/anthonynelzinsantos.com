@@ -451,7 +451,206 @@
   ],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Avid à vendre",
+      "date": "2023-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/avid-a-vendre/",
+      "site": "mg"
+    },
+    {
+      "title": "Comment ouvrir les projets Final Cut Pro pour iPad sur Mac (et vice-versa)",
+      "date": "2023-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/comment-ouvrir-les-projets-final-cut-pro-pour-ipad-sur-mac-et-vice-versa/",
+      "site": "ig"
+    },
+    {
+      "title": "Oticon : les prothèses auditives « Made for iPhone » maintenant compatibles avec le Mac",
+      "date": "2023-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/oticon-les-protheses-auditives-made-for-iphone-maintenant-compatibles-avec-le/",
+      "site": "wg"
+    },
+    {
+      "title": "Tout est faux jusqu’à preuve du contraire",
+      "date": "2023-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-32/",
+      "site": "mzd"
+    },
+    {
+      "title": "CrossOver 23 prendra (difficilement) en charge DirectX 12 sur macOS",
+      "date": "2023-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/crossover-23-prendra-difficilement-en-charge-directx-12-sur-macos/",
+      "site": "mg"
+    },
+    {
+      "title": "Plug-ins ProRes RAW : Apple veut imposer un « format vidéo RAW universel »",
+      "date": "2023-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/plug-ins-prores-raw-apple-veut-imposer-un-format-video-raw-universel/",
+      "site": "mg"
+    },
+    {
+      "title": "Café Lugat — Don Chalo",
+      "date": "2023-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mk/lugat-don-chalo/",
+      "site": "mk"
+    },
+    {
+      "title": "Test du Fairphone Fairbuds XL : un casque sans fil entièrement réparable",
+      "date": "2023-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/test-du-fairphone-fairbuds-xl-un-casque-sans-fil-entierement-reparable/",
+      "site": "wg"
+    },
+    {
+      "title": "Amazon voudrait relancer Prime… avec un forfait téléphonique (presque) gratuit 🆕",
+      "date": "2023-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/amazon-voudrait-relancer-prime-avec-un-forfait-telephonique-presque-gratuit/",
+      "site": "ig"
+    },
+    {
+      "title": "WWDC 2023 : Apple va vous faire casquer pour sa nouvelle Vision (Pro)",
+      "date": "2023-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2023-apple-va-vous-faire-casquer-pour-sa-nouvelle-vision-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 17 : AirDrop capable de filtrer les photos indésirables",
+      "date": "2023-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-airdrop-capable-de-filtrer-les-photos-indesirables/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 17 : pourquoi votre iPhone va vous sembler plus rapide",
+      "date": "2023-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-pourquoi-votre-iphone-va-vous-sembler-plus-rapide/",
+      "site": "ig"
+    },
+    {
+      "title": "Le jour d’après (20)",
+      "date": "2023-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/jour-apres-20/",
+      "site": "mzd"
+    },
+    {
+      "title": "Swift jongle avec les données et réduit votre code",
+      "date": "2023-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/swift-jongle-avec-les-donnees-et-reduit-votre-code/",
+      "site": "mg"
+    },
+    {
+      "title": "Vision Pro : comment les applications visionOS fonctionnent-elles ?",
+      "date": "2023-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/vision-pro-comment-les-applications-visionos-fonctionnent-elles/",
+      "site": "wg"
+    },
+    {
+      "title": "iOS 17 : Spotlight est plein de bonnes intentions",
+      "date": "2023-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-spotlight-est-plein-de-bonnes-intentions/",
+      "site": "ig"
+    },
+    {
+      "title": "Reality Pro : Apple a changé le nom de son casque au dernier moment",
+      "date": "2023-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/reality-pro-apple-a-change-le-nom-de-son-casque-au-dernier-moment/",
+      "site": "wg"
+    },
+    {
+      "title": "Vision Pro : la réalité mixte peut-elle être rendue accessible ?",
+      "date": "2023-06-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/vision-pro-la-realite-mixte-peut-elle-etre-rendue-accessible/",
+      "site": "wg"
+    },
+    {
+      "title": "Safari 17 veut bouter les applications Electron hors du Dock",
+      "date": "2023-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-17-veut-bouter-les-applications-electron-hors-du-dock/",
+      "site": "mg"
+    },
+    {
+      "title": "visionOS : Apple veut un « web immersif »",
+      "date": "2023-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/wg/visionos-apple-veut-un-web-immersif/",
+      "site": "wg"
+    },
+    {
+      "title": "WWDC 2023 : plus Apple fait de l’intelligence artificielle, moins elle en parle",
+      "date": "2023-06-09",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/wwdc-2023-plus-apple-fait-de-lintelligence-artificielle-moins-elle-en-parle/",
+      "site": "mg"
+    },
+    {
+      "title": "Une Clarisse de pacotille",
+      "date": "2023-06-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/redondo-chair/",
+      "site": "mzd"
+    },
+    {
+      "title": "Apple transforme le clavier dans iOS 17 et macOS Sonoma",
+      "date": "2023-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/apple-transforme-le-clavier-dans-ios-17-et-macos-sonoma/",
+      "site": "ig"
+    },
+    {
+      "title": "macOS Sonoma accélère le partage d’écran",
+      "date": "2023-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/macos-sonoma-accelere-le-partage-decran/",
+      "site": "mg"
+    },
+    {
+      "title": "Sessions sur iPadOS : macOS Sonoma montre la voie",
+      "date": "2023-06-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sessions-sur-ipados-macos-sonoma-montre-la-voie/",
+      "site": "mg"
+    },
+    {
+      "title": "OpenCore Legacy Patcher veut apporter macOS Sonoma aux vieilles machines",
+      "date": "2023-06-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/opencore-legacy-patcher-veut-apporter-macos-sonoma-aux-vieilles-machines/",
+      "site": "mg"
+    },
+    {
+      "title": "Aperçu du Mac Pro 2023",
+      "date": "2023-06-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apercu-du-mac-pro-2023/",
+      "site": "mg"
+    },
+    {
+      "title": "Test du Mac Pro 2023 : la machine ne fait pas le pro",
+      "date": "2023-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/test-du-mac-pro-2023-la-machine-ne-fait-pas-le-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "iOS 17 : Apple publie des ressources graphiques pour Figma",
+      "date": "2023-06-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-17-apple-publie-des-ressources-graphiques-pour-figma/",
+      "site": "ig"
+    },
+    {
+      "title": "C’est quoi AirPlay ?",
+      "date": "2023-06-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/cest-quoi-airplay/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 15 et iPhone 15 Pro : faut-il avoir la frite pour des images de moules ?",
+      "date": "2023-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-15-et-iphone-15-pro-faut-il-avoir-la-frite-pour-des-images-de-moules/",
+      "site": "ig"
+    },
+    {
+      "title": "Mais que fait la police ?",
+      "date": "2023-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/munsch-ecriture/",
+      "site": "mzd"
+    },
+    {
+      "title": "Sonnet met un SSD dans son dock Thunderbolt 4, Satechi met le sien à la verticale",
+      "date": "2023-06-30",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sonnet-met-un-ssd-dans-son-dock-thunderbolt-4-satechi-met-le-sien-a-la-verticale/",
+      "site": "mg"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

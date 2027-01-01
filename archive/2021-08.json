@@ -2,7 +2,68 @@
   "albums": [],
   "books": [],
   "films": [],
-  "dispatches": [],
+  "articles": [
+    {
+      "title": "Lentement (19)",
+      "date": "2021-08-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/lentement-19/",
+      "site": "mzd"
+    },
+    {
+      "title": "Mini-test du Magic Keyboard à capteur Touch ID",
+      "date": "2021-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mini-test-du-magic-keyboard-a-capteur-touch-id/",
+      "site": "mg"
+    },
+    {
+      "title": "Unix à jamais #2 : MkLinux, le système franco-américain soutenu par Apple",
+      "date": "2021-08-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unix-a-jamais-2-mklinux-le-systeme-franco-americain-soutenu-par-apple/",
+      "site": "mg"
+    },
+    {
+      "title": "Unix à jamais #3 : Yellow Dog Linux, du Power Mac G3 à la PlayStation 3",
+      "date": "2021-08-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unix-a-jamais-3-yellow-dog-linux-du-power-mac-g3-a-la-playstation-3/",
+      "site": "mg"
+    },
+    {
+      "title": "Unix à jamais #4 : macOS et le mythe de la compatibilité Unix",
+      "date": "2021-08-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unix-a-jamais-4-macos-et-le-mythe-de-la-compatibilite-unix/",
+      "site": "mg"
+    },
+    {
+      "title": "Unix à jamais : la série au complet sur le Club iGen",
+      "date": "2021-08-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unix-a-jamais-la-serie-au-complet-sur-le-club-igen/",
+      "site": "mg"
+    },
+    {
+      "title": "Unix à jamais #1 : A/UX, Mac OS X avant l’heure",
+      "date": "2021-08-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/unix-a-jamais-1-a-ux-mac-os-x-avant-lheure/",
+      "site": "mg"
+    },
+    {
+      "title": "Déjà-vu : le design dans notre quotidien",
+      "date": "2021-08-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/collectif-dejavu/",
+      "site": "mzd"
+    },
+    {
+      "title": "Curbing Traffic: The Human Case for Fewer Cars in Our Lives",
+      "date": "2021-08-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/bruntlett-traffic/",
+      "site": "mzd"
+    },
+    {
+      "title": "Dieter Rams: The Complete Works",
+      "date": "2021-08-29",
+      "source": "https://4rch1v3.z1nz0l1n.com/mzd/klemp-rams/",
+      "site": "mzd"
+    }
+  ],
   "architypes": [],
   "contributions": [
     {

@@ -1,0 +1,539 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Apple envoie un mail de bienvenue à iCloud… par erreur",
+      "date": "2011-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-envoie-un-mail-de-bienvenue-a-icloud-par-erreur/",
+      "site": "mg"
+    },
+    {
+      "title": "Assistant iOS 5 : une vidéo-concept",
+      "date": "2011-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/assistant-ios-5-une-video-concept/",
+      "site": "ig"
+    },
+    {
+      "title": "Microsoft Photosynth compatible iOS 5",
+      "date": "2011-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/microsoft-photosynth-compatible-ios-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Une nouvelle build de 10.7.2 distribuée aux développeurs",
+      "date": "2011-10-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/une-nouvelle-build-de-10-7-2-distribuee-aux-developpeurs/",
+      "site": "mg"
+    },
+    {
+      "title": "Assistant iOS 5 : « un événement qui change tout »",
+      "date": "2011-10-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/assistant-ios-5-un-evenement-qui-change-tout/",
+      "site": "ig"
+    },
+    {
+      "title": "AppleCare+ : une garantie iPhone pour les maladroits",
+      "date": "2011-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/applecare-une-garantie-iphone-pour-les-maladroits/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 5 : la GM est disponible",
+      "date": "2011-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-5-la-gm-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4S : première vidéo de démonstration",
+      "date": "2011-10-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4s-premiere-video-de-demonstration/",
+      "site": "ig"
+    },
+    {
+      "title": "Développeurs : soumettez vos apps iOS 5",
+      "date": "2011-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/developpeurs-soumettez-vos-apps-ios-5/",
+      "site": "ig"
+    },
+    {
+      "title": "iOS 5 : le bouton d'accueil… réparé ?",
+      "date": "2011-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ios-5-le-bouton-daccueil-repare/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4S : les détails techniques",
+      "date": "2011-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iphone-4s-les-details-techniques/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4S : les détails techniques",
+      "date": "2011-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4s-les-details-techniques/",
+      "site": "ig"
+    },
+    {
+      "title": "Let's talk iPhone : le keynote est disponible dans iTunes",
+      "date": "2011-10-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lets-talk-iphone-le-keynote-est-disponible-dans-itunes/",
+      "site": "mg"
+    },
+    {
+      "title": "Steve Jobs",
+      "date": "2011-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs/",
+      "site": "mg"
+    },
+    {
+      "title": "Steve Jobs : réactions et hommages (1ère partie)",
+      "date": "2011-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-reactions-et-hommages-1ere-partie/",
+      "site": "mg"
+    },
+    {
+      "title": "Steve Jobs : réactions et hommages (3ème partie)",
+      "date": "2011-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-reactions-et-hommages-3eme-partie/",
+      "site": "mg"
+    },
+    {
+      "title": "Steve Jobs, 1955-2011",
+      "date": "2011-10-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/steve-jobs-1955-2011/",
+      "site": "mg"
+    },
+    {
+      "title": "JailbreakMe : un risque de sécurité",
+      "date": "2011-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jailbreakme-un-risque-de-securite/",
+      "site": "ig"
+    },
+    {
+      "title": "La Commission européenne valide l'acquisition de Skype par Microsoft",
+      "date": "2011-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/la-commission-europeenne-valide-lacquisition-de-skype-par-microsoft/",
+      "site": "mg"
+    },
+    {
+      "title": "Netgear prépare sa Time Capsule",
+      "date": "2011-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/netgear-prepare-sa-time-capsule/",
+      "site": "mg"
+    },
+    {
+      "title": "Time : un numéro spécial Steve Jobs",
+      "date": "2011-10-07",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/time-un-numero-special-steve-jobs/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4S : DAS en (légère) hausse",
+      "date": "2011-10-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4s-das-en-legere-hausse/",
+      "site": "ig"
+    },
+    {
+      "title": "Apple : un dernier hommage à Jobs le 19 octobre à Cupertino",
+      "date": "2011-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-un-dernier-hommage-a-jobs-le-19-octobre-a-cupertino/",
+      "site": "mg"
+    },
+    {
+      "title": "iPhone 4S : un million de pré-commandes",
+      "date": "2011-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4s-un-million-de-pre-commandes/",
+      "site": "ig"
+    },
+    {
+      "title": "JailbreakMe peut à nouveau être utilisé",
+      "date": "2011-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/jailbreakme-peut-a-nouveau-etre-utilise/",
+      "site": "ig"
+    },
+    {
+      "title": "Les limites des applications Kindle Fire",
+      "date": "2011-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-limites-des-applications-kindle-fire/",
+      "site": "ig"
+    },
+    {
+      "title": "Questions sur le conseil d'administration d'Apple",
+      "date": "2011-10-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/questions-sur-le-conseil-dadministration-dapple/",
+      "site": "mg"
+    },
+    {
+      "title": "iTunes 10.5 est disponible",
+      "date": "2011-10-11",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/itunes-10-5-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Comment paramétrer et utiliser iCloud sur votre Mac",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/comment-parametrer-et-utiliser-icloud-sur-votre-mac/",
+      "site": "mg"
+    },
+    {
+      "title": "iCloud : iPhoto 9.2 et Aperture 3.2 sont disponibles",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/icloud-iphoto-9-2-et-aperture-3-2-sont-disponibles/",
+      "site": "mg"
+    },
+    {
+      "title": "Les alias Gmail dans Mail pour iPhone et iPad",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-alias-gmail-dans-mail-pour-iphone-et-ipad/",
+      "site": "ig"
+    },
+    {
+      "title": "Localiser mes amis est disponible",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/localiser-mes-amis-est-disponible/",
+      "site": "ig"
+    },
+    {
+      "title": "Propellerhead présente Reason 6, Reason Essentials et Balance",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/propellerhead-presente-reason-6-reason-essentials-et-balance/",
+      "site": "mg"
+    },
+    {
+      "title": "Une app pour les bandes-annonces iTunes",
+      "date": "2011-10-12",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/une-app-pour-les-bandes-annonces-itunes/",
+      "site": "ig"
+    },
+    {
+      "title": "Astuce : mettre le Kiosque dans un dossier",
+      "date": "2011-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/astuce-mettre-le-kiosque-dans-un-dossier/",
+      "site": "ig"
+    },
+    {
+      "title": "Créez un compte iCloud avec votre compte iTunes Store",
+      "date": "2011-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/creez-un-compte-icloud-avec-votre-compte-itunes-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Quanta : un nouvel accord de licence sur Android pour Microsoft",
+      "date": "2011-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quanta-un-nouvel-accord-de-licence-sur-android-pour-microsoft/",
+      "site": "ig"
+    },
+    {
+      "title": "Un brevet signé Jobs barre la route à Android en Australie ?",
+      "date": "2011-10-13",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/un-brevet-signe-jobs-barre-la-route-a-android-en-australie/",
+      "site": "mg"
+    },
+    {
+      "title": "Des rumeurs de nouveaux MacBook Pro",
+      "date": "2011-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/des-rumeurs-de-nouveaux-macbook-pro/",
+      "site": "mg"
+    },
+    {
+      "title": "iFixit : l'iPhone 4S, les puces à l'air",
+      "date": "2011-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ifixit-liphone-4s-les-puces-a-lair/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 4S : aperçu de Siri",
+      "date": "2011-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/iphone-4s-apercu-de-siri/",
+      "site": "ig"
+    },
+    {
+      "title": "iPhone 5 : pourquoi les fabricants de housses se sont plantés",
+      "date": "2011-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/iphone-5-pourquoi-les-fabricants-de-housses-se-sont-plantes/",
+      "site": "mg"
+    },
+    {
+      "title": "Les Apple Store ne remplaceront plus les iPhone aussi facilement",
+      "date": "2011-10-14",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/les-apple-store-ne-remplaceront-plus-les-iphone-aussi-facilement/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Lion premiers pas : un point sur les mises à jour",
+      "date": "2011-10-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-premiers-pas-un-point-sur-les-mises-a-jour/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple prête à licencier des brevets, mais pas à monnayer son look and feel",
+      "date": "2011-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-prete-a-licencier-des-brevets-mais-pas-a-monnayer-son-look-and-feel/",
+      "site": "mg"
+    },
+    {
+      "title": "Quand les mises à jour Apple mettent à mal l'infrastructure d'Internet",
+      "date": "2011-10-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/quand-les-mises-a-jour-apple-mettent-a-mal-linfrastructure-dinternet/",
+      "site": "ig"
+    },
+    {
+      "title": "Labo : test de l'iPhone 4S",
+      "date": "2011-10-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/labo-test-de-liphone-4s/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats Apple 2011 : tout ce qu'il faut savoir",
+      "date": "2011-10-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-2011-tout-ce-quil-faut-savoir/",
+      "site": "mg"
+    },
+    {
+      "title": "180 millions d'iBooks téléchargés",
+      "date": "2011-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/180-millions-dibooks-telecharges/",
+      "site": "ig"
+    },
+    {
+      "title": "Résultats Apple T4 2011 : quelques clefs pour comprendre",
+      "date": "2011-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-apple-t4-2011-quelques-clefs-pour-comprendre/",
+      "site": "mg"
+    },
+    {
+      "title": "Résultats trimestriels : le directeur financier d'Apple dénonce les rumeurs et les analystes",
+      "date": "2011-10-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/resultats-trimestriels-le-directeur-financier-dapple-denonce-les-rumeurs-et-les/",
+      "site": "mg"
+    },
+    {
+      "title": "De nouveaux processeurs ARM bas de gamme… et très haut de gamme",
+      "date": "2011-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/de-nouveaux-processeurs-arm-bas-de-gamme-et-tres-haut-de-gamme/",
+      "site": "ig"
+    },
+    {
+      "title": "OS X Lion n'en finit plus avec ses problèmes de WiFi",
+      "date": "2011-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/os-x-lion-nen-finit-plus-avec-ses-problemes-de-wifi/",
+      "site": "mg"
+    },
+    {
+      "title": "Un fichier Photoshop pour les concepteurs d'app iOS 5",
+      "date": "2011-10-20",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/un-fichier-photoshop-pour-les-concepteurs-dapp-ios-5/",
+      "site": "ig"
+    },
+    {
+      "title": "Le Kiosque prend le risque de parodier une publicité ratée d'Apple",
+      "date": "2011-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-kiosque-prend-le-risque-de-parodier-une-publicite-ratee-dapple/",
+      "site": "ig"
+    },
+    {
+      "title": "Nouveaux MacBook Pro le mois prochain, nouveaux Mac Pro en 2012",
+      "date": "2011-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouveaux-macbook-pro-le-mois-prochain-nouveaux-mac-pro-en-2012/",
+      "site": "mg"
+    },
+    {
+      "title": "Siri et l'accessibilité : oui, mais…",
+      "date": "2011-10-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/siri-et-laccessibilite-oui-mais/",
+      "site": "ig"
+    },
+    {
+      "title": "Housses iPhone 4 : attention à la compatibilité iPhone 4S",
+      "date": "2011-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/housses-iphone-4-attention-a-la-compatibilite-iphone-4s/",
+      "site": "ig"
+    },
+    {
+      "title": "iPad 3 : un connecteur dock plus petit ?",
+      "date": "2011-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/ipad-3-un-connecteur-dock-plus-petit/",
+      "site": "ig"
+    },
+    {
+      "title": "Le projet de TV Apple iCloud de Steve Jobs",
+      "date": "2011-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/le-projet-de-tv-apple-icloud-de-steve-jobs/",
+      "site": "ig"
+    },
+    {
+      "title": "Safari 5.1.1 : le retour du raccourci d'affichage des téléchargements",
+      "date": "2011-10-22",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/safari-5-1-1-le-retour-du-raccourci-daffichage-des-telechargements/",
+      "site": "mg"
+    },
+    {
+      "title": "Orange : le salut de Windows Phone passe par Nokia",
+      "date": "2011-10-23",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/orange-le-salut-de-windows-phone-passe-par-nokia/",
+      "site": "ig"
+    },
+    {
+      "title": "La moitié des fabricants Android payent des royalties à Microsoft",
+      "date": "2011-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-moitie-des-fabricants-android-payent-des-royalties-a-microsoft/",
+      "site": "ig"
+    },
+    {
+      "title": "Netflix débarquera au Royaume-Uni et en Irlande début 2012",
+      "date": "2011-10-24",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/netflix-debarquera-au-royaume-uni-et-en-irlande-debut-2012/",
+      "site": "ig"
+    },
+    {
+      "title": "Kodak tente de sauver les meubles",
+      "date": "2011-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/kodak-tente-de-sauver-les-meubles/",
+      "site": "mg"
+    },
+    {
+      "title": "OmniFocus : quelques précisions sur le geofencing",
+      "date": "2011-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/omnifocus-quelques-precisions-sur-le-geofencing/",
+      "site": "ig"
+    },
+    {
+      "title": "Siri pour commander le téléviseur Apple de demain ?",
+      "date": "2011-10-25",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/siri-pour-commander-le-televiseur-apple-de-demain/",
+      "site": "mg"
+    },
+    {
+      "title": "Apple Store : commandez sur le Web, retirez en magasin",
+      "date": "2011-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/apple-store-commandez-sur-le-web-retirez-en-magasin/",
+      "site": "mg"
+    },
+    {
+      "title": "La nouvelle Carte Musique : d'Internet aux grandes surfaces",
+      "date": "2011-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/la-nouvelle-carte-musique-dinternet-aux-grandes-surfaces/",
+      "site": "ig"
+    },
+    {
+      "title": "Lumia : Nokia annonce « les premiers vrais Windows Phone »",
+      "date": "2011-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/lumia-nokia-annonce-les-premiers-vrais-windows-phone/",
+      "site": "ig"
+    },
+    {
+      "title": "Oxygen 13.1 : support du XHTML5 et des fichiers ODD TEI",
+      "date": "2011-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/oxygen-13-1-support-du-xhtml5-et-des-fichiers-odd-tei/",
+      "site": "mg"
+    },
+    {
+      "title": "Régler les problèmes de FaceTime sur OS X Lion",
+      "date": "2011-10-26",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/regler-les-problemes-de-facetime-sur-os-x-lion/",
+      "site": "mg"
+    },
+    {
+      "title": "10-K : Apple en pleine croissance",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/10-k-apple-en-pleine-croissance/",
+      "site": "mg"
+    },
+    {
+      "title": "EasyBank X : gestion bancaire en 5.0",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/easybank-x-gestion-bancaire-en-5-0/",
+      "site": "mg"
+    },
+    {
+      "title": "HP conserve finalement sa division PC",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/hp-conserve-finalement-sa-division-pc/",
+      "site": "mg"
+    },
+    {
+      "title": "Nokia a débauché Richard Kerris",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/nokia-a-debauche-richard-kerris/",
+      "site": "ig"
+    },
+    {
+      "title": "Nouvel Obs' : Steve Jobs, les confidences du biographe",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/nouvel-obs-steve-jobs-les-confidences-du-biographe/",
+      "site": "mg"
+    },
+    {
+      "title": "Sony Ericsson n'est plus, vive Sony",
+      "date": "2011-10-27",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/sony-ericsson-nest-plus-vive-sony/",
+      "site": "ig"
+    },
+    {
+      "title": "Annemasse : des iPad aux élus pour remplacer le papier",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/annemasse-des-ipad-aux-elus-pour-remplacer-le-papier/",
+      "site": "ig"
+    },
+    {
+      "title": "L'ALAC devient open-source",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/lalac-devient-open-source/",
+      "site": "mg"
+    },
+    {
+      "title": "Le futur selon Microsoft (encore)",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/le-futur-selon-microsoft-encore/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour d'Aperture",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-daperture/",
+      "site": "mg"
+    },
+    {
+      "title": "Mise à jour pilotes imprimantes Epson et HP",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/mise-a-jour-pilotes-imprimantes-epson-et-hp/",
+      "site": "mg"
+    },
+    {
+      "title": "Motorola Mobility annonce 32 millions de dollars de pertes",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/ig/motorola-mobility-annonce-32-millions-de-dollars-de-pertes/",
+      "site": "ig"
+    },
+    {
+      "title": "Sparrow compatible iCloud et Growl",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/sparrow-compatible-icloud-et-growl/",
+      "site": "mg"
+    },
+    {
+      "title": "Tablette tactile : l'anatomie d'un SoC",
+      "date": "2011-10-28",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/tablette-tactile-lanatomie-dun-soc/",
+      "site": "mg"
+    },
+    {
+      "title": "Bientôt un self-service dans les Apple Store ?",
+      "date": "2011-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/bientot-un-self-service-dans-les-apple-store/",
+      "site": "mg"
+    },
+    {
+      "title": "Opera : vers un Web en forme de livre",
+      "date": "2011-10-31",
+      "source": "https://4rch1v3.z1nz0l1n.com/mg/opera-vers-un-web-en-forme-de-livre/",
+      "site": "mg"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}
