@@ -22,11 +22,11 @@ Ma première machine avec un clavier QWERTY, qui a motivé la création de [ma d
 {{< /piece >}}
 
 {{< piece date="2021-2025" title="iMac 24″ (M1)" images="tk-*" >}}
-Après trois confinements, la pandémie semblait ne plus en finir. J’ai installé mon bureau dans la cuisine, parce que pourquoi pas, et acheté cette machine, parce qu’elle était disponible dans un violet entre deux tons. En juin 2023, je l’ai ramenée au bureau, où elle est restée jusqu’à mon départ en septembre 2025, avant de partir en reprise. Promis, juré, craché, je ne rachèterai plus jamais d’iMac.
+Après trois confinements, la pandémie semblait ne plus en finir. J’ai installé mon bureau dans la cuisine, parce que pourquoi pas, et acheté cette machine, parce qu’elle était disponible dans un violet entre deux tons. En juin 2023, je l’ai ramenée au bureau, où elle est restée jusqu’à mon départ en septembre 2025, avant de partir en reprise. Promis, juré, craché, je n’achèterai plus jamais d’iMac.
 {{< /piece >}}
 
 {{< piece date="2021-2025 (PRO)" title="Mac mini (M1)" images="tk-*" >}}
-Nous avons eu besoin d’un nouveau serveur interne au moment même où Apple présentait le Mac mini M1. J’ai abandonné mon Mac mini 2018 sans regret. Je l’avais confié à une entreprise tourangelle pour qu’elle installe 2 To de stockage, mais elle a préféré griller ma carte mère. Heureusement que j’avais mon iMac 24″ M1 en attendant le remplacement ! <span class="ultime-mesquinerie">Elle est restée chez MacGeneration à mon départ en septembre 2025.</span>
+Nous avons eu besoin d’un nouveau serveur interne au moment même où Apple présentait le Mac mini M1. J’ai abandonné mon Mac mini 2018 sans regret. Je l’avais confié à une entreprise tourangelle pour qu’elle installe 2 To de stockage, mais elle a préféré griller ma carte mère. Heureusement que j’avais mon iMac 24″ M1 en attendant le remplacement ! <span class="ultime-mesquinerie">J’ai dû la laisser chez MacGeneration à mon départ en septembre 2025.</span>
 {{< /piece >}}
 
 {{< piece date="2020-2025" title="Intel NUC NUC8i3BEH" images="tk-*" >}}
