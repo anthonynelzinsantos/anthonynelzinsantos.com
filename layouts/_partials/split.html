@@ -1,0 +1,12 @@
+{{ $auto := and (.Resources.ByType "image") (not (.HasShortcode "piece")) }}
+{{ with .Content }}
+	<div class="split{{ if $auto }} split--illustrated{{ end }}">
+		<div class="split__body prose{{ if not $auto }} prose--blocks{{ end }}">{{ . }}</div>
+		{{ if $auto }}
+			{{ partial "gallery.html" (dict
+				"page" $
+				"id" "page"
+				"label" (printf "Photos : %s" $.Title)) }}
+		{{ end }}
+	</div>
+{{ end }}

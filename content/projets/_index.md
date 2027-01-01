@@ -2,6 +2,9 @@
 title: "Mes projets"
 summary: "Découvrez ce que je fabrique en dehors des heures ouvrables."
 description: "La curiosité est tout sauf un vilain défaut."
+cascade:
+  build:
+    publishResources: false
 projects:
   - name: "Z1NZ0L1N"
     what: "Mon blog en anglais."

@@ -9,7 +9,7 @@ My portfolio, in Hugo. No dependencies, no downloaded fonts, no build step beyon
 | Ma mission       | `/mission/`      | `content/mission.md`                 |
 | Mon parcours     | `/parcours/`     | `content/parcours.md` (front matter) |
 | Mes réalisations | `/realisations/` | `content/realisations/`              |
-| Mes projets      | `/projets/`      | `content/projets.md` (front matter)  |
+| Mes projets      | `/projets/`      | `content/projets/`                   |
 | Maintenant       | `/maintenant/`   | `content/maintenant/`                |
 | Mon atelier      | `/atelier/`      | `content/atelier/`                   |
 
@@ -127,6 +127,12 @@ Du texte sur cette machine.
 ```
 
 A page that uses `piece` doesn't also get the automatic gallery.
+
+## Projects
+
+Active projects are the `projects` list in `content/projets/_index.md`: name, one line, URL, logo (a file in `assets/`), years. They show on `/projets/` and on the homepage, and link straight to their site.
+
+Old projects get a folder each in `content/projets/`, with text and screenshots (JPEG or PNG, numbered in order). They only show on `/projets/`, sorted by `weight`, and the folder name is the URL. To archive a project, i remove it from the list and give it a folder. `exemple/` is a draft to copy.
 
 ## Deployment
 
