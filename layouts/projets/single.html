@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="page">
+	{{ partial "masthead.html" . }}
+
+	{{ partial "split.html" . }}
+
+	<nav class="siblings" aria-label="Autres projets">
+		{{/* Hugo’s « next » is the page listed before this one, hence the swap. */}}
+		{{ with .NextInSection }}<a class="siblings__prev" href="{{ .RelPermalink }}"><i>←</i>{{ .Title }}</a>{{ end }}
+		<a class="siblings__all" href="{{ .Parent.RelPermalink }}">Tous les projets</a>
+		{{ with .PrevInSection }}<a class="siblings__next" href="{{ .RelPermalink }}">{{ .Title }}<i>→</i></a>{{ end }}
+	</nav>
+</article>
+{{ end }}

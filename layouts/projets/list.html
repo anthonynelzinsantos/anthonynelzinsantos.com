@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article class="page">
+	{{ partial "masthead.html" . }}
+
+	{{ if .Params.projects }}
+		<section class="block">
+			<p class="label"><span>En cours</span></p>
+			{{ partial "active-projects.html" . }}
+		</section>
+	{{ end }}
+
+	{{ with .Pages.ByWeight }}
+		<section class="block">
+			<p class="label"><span>Avant</span></p>
+			<ol class="cards">
+				{{ range . }}
+					{{ partial "card.html" (dict
+						"url" .RelPermalink
+						"icon" .Params.icon
+						"meta" .Params.years
+						"title" .Title
+						"what" .Description
+						"where" .Params.context) }}
+				{{ end }}
+			</ol>
+		</section>
+	{{ end }}
+
+	{{ with .Content }}<div class="prose prose--note">{{ . }}</div>{{ end }}
+</article>
+{{ end }}

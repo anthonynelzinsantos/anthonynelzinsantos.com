@@ -1,0 +1,11 @@
+<ul class="cards">
+	{{ range .Params.projects }}
+		{{ partial "card.html" (dict
+			"url" .url
+			"icon" .icon
+			"meta" .years
+			"title" .name
+			"what" .what
+			"where" (replaceRE `^https?://|/$` "" .url)) }}
+	{{ end }}
+</ul>
