@@ -9,5 +9,5 @@ tally: {"articles":34}
 ---
 
 <!-- archive:début -->
-- j’ai publié trente-quatre articles sur _MacStyle_ et _MacGeneration_
+- j’ai publié trente-quatre articles sur [_MacStyle_](https://4rch1v3.z1nz0l1n.com/ms/) et _MacGeneration_
 <!-- archive:fin -->

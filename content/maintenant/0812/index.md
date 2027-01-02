@@ -9,5 +9,5 @@ tally: {"articles":9}
 ---
 
 <!-- archive:début -->
-- j’ai publié neuf articles sur [_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/) et _MacStyle_
+- j’ai publié neuf articles sur [_métro[zen]dodo_](https://4rch1v3.z1nz0l1n.com/mzd/) et [_MacStyle_](https://4rch1v3.z1nz0l1n.com/ms/)
 <!-- archive:fin -->

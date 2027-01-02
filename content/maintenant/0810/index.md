@@ -9,5 +9,5 @@ tally: {"articles":15}
 ---
 
 <!-- archive:début -->
-- j’ai publié quinze articles sur _MacStyle_
+- j’ai publié quinze articles sur [_MacStyle_](https://4rch1v3.z1nz0l1n.com/ms/)
 <!-- archive:fin -->
