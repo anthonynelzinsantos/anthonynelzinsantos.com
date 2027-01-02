@@ -1,0 +1,29 @@
+{
+  "books": [],
+  "albums": [],
+  "films": [],
+  "shows": [],
+  "contributions": [],
+  "articles": [
+    {
+      "title": "Actu stylée 5 - 23 oct.- 5 nov. 2007",
+      "date": "2007-11-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/actu-stylee-5-23-oct-5-nov-2007/",
+      "site": "ms"
+    },
+    {
+      "title": "Screencast 12 -L'alpha instantané (iWork '08)",
+      "date": "2007-11-15",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/screencast-12-lalpha-instantane-iwork-08/",
+      "site": "ms"
+    },
+    {
+      "title": "Actu stylée 5 - 5-19 nov. 2007",
+      "date": "2007-11-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/actu-stylee-5-5-19-nov-2007/",
+      "site": "ms"
+    }
+  ],
+  "architypes": [],
+  "episodes": []
+}

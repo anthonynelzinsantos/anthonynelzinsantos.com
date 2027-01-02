@@ -56,7 +56,7 @@ Last.fm and Letterboxd also take a full export (a CSV, a folder) as an argument,
 
 Things to know:
 
-- **Only Z1NZ0L1N articles are harvested.** Those from métro[zen]dodo, Cartel Mère, Moka Moka, MacGeneration, iGeneration and WatchGeneration were imported once, from [4RCH1V3](https://github.com/anthonynelzinsantos/4rch1v3.z1nz0l1n.com). MacStyle's come from a 2009 export, a 2010 copy of the site and Common Crawl, so some are missing.
+- **Only Z1NZ0L1N articles are harvested.** Those from métro[zen]dodo, Cartel Mère, Moka Moka, MacGeneration, iGeneration and WatchGeneration were imported once, from [4RCH1V3](https://github.com/anthonynelzinsantos/4rch1v3.z1nz0l1n.com). MacStyle's come from a 2009 export, a 2010 copy of the site, Common Crawl and the Wayback Machine, so some are missing.
 - **StoryGraph has no API.** Books only arrive from a CSV i pass by hand.
 - **Viaduct has no API either.** Trains arrive from a full CSV export i pass by hand. Lyon (Puschendorf and Langenzenn in 2003) and stops under two hours don't count as visits, and planned or undated trips are left out. To change a month's train line, i copy it below the generated block and edit it: mine then replaces the generated one. `villes` is filled in from the trips, and a higher number i typed stays.
 - **Serializd has no official API.** The harvester uses the one its own apps use, so it can break without notice. It logs seasons: a month says "j’ai vu la saison 2 de _Severance_", a season marked as a rewatch says "j’ai revu", and the counter counts shows, not seasons.
