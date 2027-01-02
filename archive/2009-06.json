@@ -6,9 +6,21 @@
   "contributions": [],
   "articles": [
     {
+      "title": "Alors, c’est quoi Twitter ?",
+      "date": "2009-06-01",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/alors-cest-quoi-twitter/",
+      "site": "ms"
+    },
+    {
       "title": "TheMacBundles, et un nouveau bundle de logiciels Mac !",
       "date": "2009-06-01",
       "source": "http://macstyle.fr/node/1936",
+      "site": "ms"
+    },
+    {
+      "title": "Désactiver le trackpad multi-touch dans Photoshop",
+      "date": "2009-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/desactiver-le-trackpad-multi-touch-dans-photoshop/",
       "site": "ms"
     },
     {
@@ -24,6 +36,18 @@
       "site": "ms"
     },
     {
+      "title": "Le live de la keynote Apple de la WWDC du 8 juin : en direct live vidéo !!",
+      "date": "2009-06-02",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/le-live-de-la-keynote-apple-de-la-wwdc-du-8-juin-en-direct-live-video/",
+      "site": "ms"
+    },
+    {
+      "title": "[MàJ] Opéra 10 : en bêta, mais avec le turbo",
+      "date": "2009-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/opera-10-en-beta-mais-avec-le-turbo/",
+      "site": "ms"
+    },
+    {
       "title": "Des signatures différentes dans chaque courrier électronique avec Mail.app",
       "date": "2009-06-03",
       "source": "http://macstyle.fr/node/1942",
@@ -36,9 +60,45 @@
       "site": "ms"
     },
     {
+      "title": "TextEdit : plus riche qu’il n’y paraît !",
+      "date": "2009-06-03",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/textedit-plus-riche-quil-ny-parait/",
+      "site": "ms"
+    },
+    {
+      "title": "Maximiser une fenêtre sous OS X : RightZoom",
+      "date": "2009-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/maximiser-une-fenetre-sous-os-x-rightzoom/",
+      "site": "ms"
+    },
+    {
+      "title": "WWDC : MacStyle et Proporta mettent en jeu 10 cadeaux !",
+      "date": "2009-06-04",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/wwdc-macstyle-et-proporta-mettent-en-jeu-10-cadeaux/",
+      "site": "ms"
+    },
+    {
+      "title": "[MàJ] Home, le film écolo, bien pensant et gratuit de YAB, sort aujourd’hui",
+      "date": "2009-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/home-le-film-ecolo-bien-pensant-et-gratuit-de-yab-sort-aujourdhui/",
+      "site": "ms"
+    },
+    {
+      "title": "#41 – Avant le week-end…",
+      "date": "2009-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/41-avant-le-week-end/",
+      "site": "ms"
+    },
+    {
       "title": "Gérer films, séries et émissions de télévision, et clips musicaux dans iTunes",
       "date": "2009-06-05",
       "source": "http://macstyle.fr/screencasts/g%C3%A9rer-films-s%C3%A9ries-et-%C3%A9missions-de-t%C3%A9l%C3%A9vision-et-clips-musicaux-dans-itunes",
+      "site": "ms"
+    },
+    {
+      "title": "Les nouveautés (subtiles) d'iTunes 8.2",
+      "date": "2009-06-05",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/les-nouveautes-subtiles-ditunes-82/",
       "site": "ms"
     },
     {
@@ -54,6 +114,12 @@
       "site": "ms"
     },
     {
+      "title": "Votre Dock : 2D ou 3D ?",
+      "date": "2009-06-06",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/votre-dock-2d-ou-3d/",
+      "site": "ms"
+    },
+    {
       "title": "#1 - La sélection Iconpaper du mois de Juin 2009",
       "date": "2009-06-07",
       "source": "http://macstyle.fr/trouvailles/1-la-s%C3%A9lection-iconpaper-du-mois-de-juin-2009",
@@ -66,6 +132,12 @@
       "site": "ms"
     },
     {
+      "title": "Retour sur ce live vidéo de la WWDC 2009",
+      "date": "2009-06-08",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/retour-sur-ce-live-video-de-la-wwdc-2009/",
+      "site": "ms"
+    },
+    {
       "title": "WWDC 2009 : les rumeurs exclusives (ou presque)",
       "date": "2009-06-08",
       "source": "http://macstyle.fr/node/1957",
@@ -75,6 +147,12 @@
       "title": "QuickNote : la prise de notes rapide sur mac !",
       "date": "2009-06-09",
       "source": "http://macstyle.fr/petits-logiciels/quicknote-la-prise-de-notes-rapide-sur-mac",
+      "site": "ms"
+    },
+    {
+      "title": "[WWDC 09] Et les remerciements…",
+      "date": "2009-06-10",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/wwdc-09-et-les-remerciements/",
       "site": "ms"
     },
     {
@@ -156,6 +234,12 @@
       "site": "ms"
     },
     {
+      "title": "[WWDC 2009] Le fond d’écran de Snow Leopard",
+      "date": "2009-06-16",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/wwdc-2009-le-fond-decran-de-snow-leopard/",
+      "site": "ms"
+    },
+    {
       "title": "Quand ASLManager est à 100%...",
       "date": "2009-06-16",
       "source": "http://macstyle.fr/node/1976",
@@ -180,9 +264,21 @@
       "site": "ms"
     },
     {
+      "title": "Equilibrio pour iPhone : le test",
+      "date": "2009-06-17",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/equilibrio-pour-iphone-le-test/",
+      "site": "ms"
+    },
+    {
       "title": "Mixvibes fête la musique",
       "date": "2009-06-17",
       "source": "http://macstyle.fr/musique/mixvibes-f%C3%AAte-la-musique",
+      "site": "ms"
+    },
+    {
+      "title": "Fast Dial, Top Sites pour Firefox",
+      "date": "2009-06-18",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/fast-dial-top-sites-pour-firefox/",
       "site": "ms"
     },
     {
@@ -204,9 +300,21 @@
       "site": "ms"
     },
     {
+      "title": "#43 – Avant le week-end…",
+      "date": "2009-06-19",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/43-avant-le-week-end/",
+      "site": "ms"
+    },
+    {
       "title": "Booter depuis la carte SD des MacBook Pro 2009",
       "date": "2009-06-19",
       "source": "http://macstyle.fr/macstyle/booter-depuis-la-carte-sd-des-macbook-pro-2009",
+      "site": "ms"
+    },
+    {
+      "title": "[iPhone] L’OS 3.0 et les podcasts : des avancées bienvenues",
+      "date": "2009-06-21",
+      "source": "https://4rch1v3.z1nz0l1n.com/ms/iphone-los-30-et-les-podcasts-des-avancees-bienvenues/",
       "site": "ms"
     },
     {

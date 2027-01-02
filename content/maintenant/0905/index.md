@@ -5,9 +5,9 @@ monthName: "mai"
 year: 2009
 date: "2009-05-01T12:00:00.000Z"
 month: "2009-05"
-tally: {"articles":16}
+tally: {"articles":48}
 ---
 
 <!-- archive:début -->
-- j’ai publié seize articles sur [_MacStyle_](https://4rch1v3.z1nz0l1n.com/ms/)
+- j’ai publié quarante-huit articles sur [_MacStyle_](https://4rch1v3.z1nz0l1n.com/ms/)
 <!-- archive:fin -->
